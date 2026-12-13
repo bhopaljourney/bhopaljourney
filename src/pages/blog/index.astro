@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const posts = Object.values(import.meta.glob('./*.md', { eager: true }));
+---
+
+<BaseLayout
+  title="Taxi Bhopal Travel Blog & Guides | Bhopal Journey"
+  description="Read Bhopal travel guides, Bhopal to Ujjain highway route tips, and wedding car rental advice written by the Bhopal Journey team."
+  keywords="bhopal travel blog, taxi bhopal guides, bhopal to ujjain taxi guide, wedding car rental tips bhopal, madhya pradesh road trips"
+  lang="en-IN"
+  image="/images/blog-bhopal-to-ujjain-highway.webp"
+>
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Bhopal Journey Travel Blog</h1>
+        <p>Practical guides written for families and travelers starting their journey from Bhopal.</p>
+      </div>
+      <div class="grid-3">
+        {posts.map((post: any) => (
+          <a href={post.url} class="card">
+            {post.frontmatter.image && (
+              <img
+                src={post.frontmatter.image}
+                alt={post.frontmatter.imageAlt || `${post.frontmatter.title} - Bhopal Journey`}
+                title={post.frontmatter.imageTitle || post.frontmatter.title}
+                class="card-img"
+                loading="lazy"
+              />
+            )}
+            <div class="card-body">
+              <span style="font-size:0.8rem;color:#94a3b8;">{post.frontmatter.pubDate}</span>
+              <h3 style="margin-top:4px;">{post.frontmatter.title}</h3>
+              <p style="color:#94a3b8;font-size:0.9rem;margin-top:6px;">{post.frontmatter.description}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const faqs = [
+  {
+    q: "Do you offer self-drive cars in Bhopal?",
+    a: "No. Bhopal Journey provides 100% chauffeur-driven cars only. Every booking includes a verified, experienced local driver so you can travel safely without worrying about traffic or routes."
+  },
+  {
+    q: "Do you provide one-way taxi drops?",
+    a: "We specialize in round-trip outstation packages, Bhopal local hourly packages (8 Hr / 12 Hr), corporate rentals, and wedding/event cars rather than hurried one-way drops."
+  },
+  {
+    q: "Since when has Bhopal Journey been operating?",
+    a: "Bhopal Journey has been serving families, tourists, and corporate travelers in Bhopal since 2023 from our base near Minal Residency and Ayodhya Bypass."
+  },
+  {
+    q: "How is outstation taxi fare calculated from Bhopal?",
+    a: "Outstation round trips are billed per kilometer based on vehicle category (Dzire, Ertiga, Innova Crysta, Fortuner, or Tempo Traveller) with a standard daily minimum km policy. Toll, state tax, and parking are charged at actuals."
+  },
+  {
+    q: "How early should I book a decorated wedding car in Bhopal?",
+    a: "During peak wedding season, we recommend booking 2 to 3 weeks in advance to lock in your preferred Fortuner, Audi, BMW, or Mercedes along with fresh flower or ribbon decoration."
+  },
+  {
+    q: "How quickly is my booking confirmed?",
+    a: "Call +91 92384 34963 or send your trip details on WhatsApp. We share the exact package quote immediately and confirm your car and driver details before pickup."
+  },
+  {
+    q: "Which destinations can I visit from Bhopal?",
+    a: "Popular routes include Ujjain Mahakaleshwar, Omkareshwar, Sanchi, Bhimbetka, Pachmarhi, Indore, Jabalpur, Maihar, Khajuraho, and all-India round trips."
+  },
+  {
+    q: "Are your drivers experienced for night and family travel?",
+    a: "Yes. All our chauffeurs are local, background-verified, and experienced on Madhya Pradesh and national highways for safe family and corporate travel."
+  }
+];
+---
+
+<BaseLayout
+  title="Taxi Bhopal FAQs | Booking, Fare & Wedding Car Questions — Bhopal Journey"
+  description="Answers to common questions about Bhopal Journey Taxi Bhopal rates, round-trip packages, toll & parking rules, wedding car decoration, and 24/7 booking."
+  keywords="taxi bhopal faq, bhopal car rental questions, bhopal outstation taxi fare, wedding car booking bhopal, bhopal journey faq"
+  lang="en-IN"
+  image="/images/hero-bhopal-lake-taxi.webp"
+  faqItems={faqs}
+>
+  <section class="section">
+    <div class="container">
+      <div class="section-head" style="text-align:center;max-width:700px;margin:0 auto 30px;">
+        <span class="badge" style="margin-bottom:10px;">Helpful Answers</span>
+        <h1>Frequently Asked Questions</h1>
+        <p>Everything you need to know before booking your Taxi Bhopal round trip or wedding car.</p>
+      </div>
+
+      <div class="faq-list">
+        {faqs.map((item, idx) => (
+          <details class="faq-item" open={idx === 0}>
+            <summary>{item.q}</summary>
+            <div class="faq-ans">{item.a}</div>
+          </details>
+        ))}
+      </div>
+
+      <div class="cta-banner" style="max-width:860px;margin:34px auto 0;">
+        <div>
+          <h2 style="font-size:1.35rem;margin-bottom:4px;">Still Have a Question?</h2>
+          <p style="color:#cbd5e1;font-size:0.92rem;">Call or WhatsApp our Bhopal team 24/7 on +91 92384 34963.</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="tel:+919238434963" class="btn btn-accent">Call Now</a>
+          <a href="https://wa.me/919238434963" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

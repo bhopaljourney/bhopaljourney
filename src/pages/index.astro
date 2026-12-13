@@ -1,0 +1,326 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const blogFiles = Object.values(import.meta.glob('./blog/*.md', { eager: true }));
+const fleet = [
+  {
+    name: "Swift Dzire / Honda Amaze",
+    category: "sedan",
+    seats: "4+1 Seater AC Sedan",
+    img: "/images/fleet-swift-dzire-bhopal.webp",
+    alt: "Swift Dzire and Honda Amaze Sedan Taxi Bhopal by Bhopal Journey",
+    title: "Book Swift Dzire or Honda Amaze Sedan — Bhopal Journey Taxi Bhopal",
+    local: "₹1,800 (8 Hr / 80 Km)",
+    outstation: "₹11/km (Round Trip)",
+    wedding: "₹4,500+ (Decorated)"
+  },
+  {
+    name: "Maruti Ertiga",
+    category: "suv",
+    seats: "6+1 Seater AC Family MUV",
+    img: "/images/fleet-maruti-ertiga-bhopal.webp",
+    alt: "Maruti Ertiga 7 Seater Family Taxi Bhopal for Outstation Trips - Bhopal Journey",
+    title: "Book Maruti Ertiga 7-Seater Taxi Bhopal — Bhopal Journey",
+    local: "₹2,400 (8 Hr / 80 Km)",
+    outstation: "₹14/km (Round Trip)",
+    wedding: "₹5,500+ (Decorated)"
+  },
+  {
+    name: "Toyota Innova Crysta",
+    category: "suv",
+    seats: "6/7+1 Premium SUV",
+    img: "/images/fleet-innova-crysta-bhopal.webp",
+    alt: "Toyota Innova Crysta Chauffeur-Driven Car Rental in Bhopal - Bhopal Journey",
+    title: "Hire Toyota Innova Crysta in Bhopal — Bhopal Journey Taxi Bhopal",
+    local: "₹3,200 (8 Hr / 80 Km)",
+    outstation: "₹18/km (Round Trip)",
+    wedding: "₹7,500+ (Decorated)"
+  },
+  {
+    name: "Toyota Fortuner",
+    category: "luxury",
+    seats: "VIP Wedding & Corporate SUV",
+    img: "/images/fleet-toyota-fortuner-bhopal.webp",
+    alt: "Toyota Fortuner Decorated Wedding and VIP Car Rental Bhopal - Bhopal Journey",
+    title: "Book Toyota Fortuner Wedding Car in Bhopal — Bhopal Journey",
+    local: "₹6,500 (8 Hr / 80 Km)",
+    outstation: "₹32/km (Round Trip)",
+    wedding: "₹12,000+ (Decorated)"
+  },
+  {
+    name: "Audi / BMW / Mercedes",
+    category: "luxury",
+    seats: "Luxury Wedding & VIP Sedan",
+    img: "/images/fleet-wedding-luxury-sedan-bhopal.webp",
+    alt: "Luxury Audi BMW Mercedes Wedding Car Rental in Bhopal - Bhopal Journey",
+    title: "Hire Luxury Wedding Cars in Bhopal — Bhopal Journey",
+    local: "On Request",
+    outstation: "Custom Package",
+    wedding: "₹18,000+ (Decorated)"
+  },
+  {
+    name: "Tempo Traveller (12/17 Seater)",
+    category: "group",
+    seats: "Group, Family & Baraat Tours",
+    img: "/images/fleet-tempo-traveller-bhopal.webp",
+    alt: "12 and 17 Seater AC Tempo Traveller Rental in Bhopal - Bhopal Journey",
+    title: "Book Tempo Traveller for Group Tours in Bhopal — Bhopal Journey",
+    local: "₹4,500 (8 Hr / 80 Km)",
+    outstation: "₹24/km (Round Trip)",
+    wedding: "₹8,500+ (Baraat/Guests)"
+  }
+];
+---
+
+<BaseLayout
+  title="Taxi Bhopal | Bhopal Journey Chauffeur-Driven Car Rental Since 2023"
+  description="Trusted Taxi Bhopal service since 2023. Book clean chauffeur-driven Swift Dzire, Ertiga, Innova Crysta, Fortuner wedding cars, and Tempo Travellers for Bhopal, MP & all-India round trips."
+  keywords="taxi bhopal, bhopal taxi service, bhopal journey, car rental bhopal, bhopal local taxi, outstation taxi bhopal, wedding car rental bhopal, innova crysta bhopal, tempo traveller bhopal"
+  lang="en-IN"
+  image="/images/hero-bhopal-lake-taxi.webp"
+>
+  <!-- Hero Section -->
+  <section class="hero" id="inquiry">
+    <div class="container hero-grid">
+      <div>
+        <div style="margin-bottom:14px;">
+          <span class="badge">★ 4.9 Rated on Google • Serving Bhopal Since 2023</span>
+          <p style="margin:8px 0 0;font-size:0.8rem;color:#fb923c;letter-spacing:0.13em;font-weight:700;">EXPLORE • EXPERIENCE • ENJOY</p>
+        </div>
+
+        <h1>Trusted Taxi Bhopal Service for Comfortable Round Trips</h1>
+        <p>
+          Discover the beauty, culture, and unforgettable moments of Bhopal without worrying about traffic or parking. Since 2023, Bhopal Journey has helped families, corporate guests, and wedding hosts travel comfortably with clean AC cars and polite local drivers.
+        </p>
+        <div class="hero-cta-row">
+          <a href="tel:+919238434963" class="btn btn-accent">📞 Call +91 92384 34963</a>
+          <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20need%20a%20Taxi%20Bhopal%20quote." target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp Booking</a>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h2>Get Your Instant Trip Quote</h2>
+        <form id="waForm" class="form-group">
+          <input type="text" id="name" placeholder="Your Full Name" required autocomplete="name" />
+          <input type="email" id="email" placeholder="Email Address" required autocomplete="email" />
+          <input type="tel" id="mobile" inputmode="tel" placeholder="Mobile / WhatsApp Number" required autocomplete="tel" />
+          <textarea id="message" rows="3" placeholder="Tell us your travel date, destination & preferred car" required></textarea>
+          <button type="submit" class="btn btn-accent" style="padding:13px;">Send Inquiry on WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why People Ride With Us -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Why Families & Travelers Choose Bhopal Journey</h2>
+        <p>Started in 2023 near Minal Residency, we keep car travel in Bhopal honest, punctual, and relaxed.</p>
+      </div>
+      <div class="grid-4">
+        <div class="feature-card">
+          <span class="badge">Since 2023</span>
+          <h3>Local Bhopal Roots</h3>
+          <p>Our drivers know Bhopal lanes, Bhojtal routes, and Madhya Pradesh highways inside out.</p>
+        </div>
+        <div class="feature-card">
+          <span class="badge">Chauffeur-Driven</span>
+          <h3>No Rushed Drops</h3>
+          <p>We focus on dedicated round trips, local packages, and events—never self-drive or hurried one-way cabs.</p>
+        </div>
+        <div class="feature-card">
+          <span class="badge">Clean Fleet</span>
+          <h3>Well-Kept AC Cars</h3>
+          <p>Every sedan, Innova Crysta, Fortuner, and Tempo Traveller is cleaned and inspected before pickup.</p>
+        </div>
+        <div class="feature-card">
+          <span class="badge">24/7 Support</span>
+          <h3>Direct Human Help</h3>
+          <p>Talk directly to our Bhopal team on +91 92384 34963 for clear package rates and quick confirmation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fleet & Rental Packages -->
+  <section class="section" id="fleet">
+    <div class="container">
+      <div class="section-head">
+        <h2>Our Taxi Bhopal Fleet & Rental Packages</h2>
+        <p>Pick the car that fits your group. Indicative chauffeur-driven rates (toll, parking & state tax extra as applicable).</p>
+      </div>
+
+      <div class="tabs" id="fleetTabs">
+        <button class="tab-btn active" data-filter="all">All Fleet</button>
+        <button class="tab-btn" data-filter="sedan">Sedans</button>
+        <button class="tab-btn" data-filter="suv">SUVs & MUVs</button>
+        <button class="tab-btn" data-filter="luxury">Wedding & Luxury</button>
+        <button class="tab-btn" data-filter="group">Group Travel</button>
+      </div>
+
+      <div class="grid-3" id="fleetGrid">
+        {fleet.map((car) => (
+          <div class="card fleet-item" data-category={car.category}>
+            <img src={car.img} alt={car.alt} title={car.title} class="card-img" loading="lazy" />
+            <div class="card-body">
+              <span style="font-size:0.8rem;color:#fb923c;font-weight:600;">{car.seats}</span>
+              <h3>{car.name}</h3>
+              <ul class="rate-list">
+                <li><span>Local Package</span><strong>{car.local}</strong></li>
+                <li><span>Outstation</span><strong>{car.outstation}</strong></li>
+                <li><span>Wedding/Event</span><strong>{car.wedding}</strong></li>
+              </ul>
+              <div class="card-actions">
+                <a
+                  href={`https://wa.me/919238434963?text=${encodeURIComponent(`Hello Bhopal Journey, I want to book ${car.name} (Taxi Bhopal).`)}`}
+                  target="_blank" rel="noopener" class="btn btn-wa" style="font-size:0.82rem;padding:9px;"
+                >WhatsApp</a>
+                <button class="btn btn-outline quote-btn" data-car={car.name} style="font-size:0.82rem;padding:9px;">Select Quote</button>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Google My Business Section (Verified Live Profile — No Fake Reviews) -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="gmb-box">
+        <div>
+          <span class="badge">Verified Google Business Profile</span>
+          <h2 style="font-size:1.75rem;margin:10px 0 8px;">Bhopal Journey on Google</h2>
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+            <strong style="font-size:1.55rem;">4.9</strong>
+            <span class="stars">★★★★★</span>
+            <span style="color:#94a3b8;font-size:0.9rem;">(18 Verified Google Reviews • Open 24 Hours)</span>
+          </div>
+          <p style="color:#cbd5e1;margin-bottom:16px;" class="wrap-anywhere">
+            📍 Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, MP 462041<br />
+            📞 <a href="tel:+919238434963" style="color:#fff;font-weight:700;">+91 92384 34963</a> &nbsp;|&nbsp; ✉️ Info.bhopaljourney@gmail.com
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener" class="btn btn-accent">Read All 18 Google Reviews ★</a>
+            <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener" class="btn btn-outline">Get Directions</a>
+            <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener" class="btn btn-outline">Write a Review</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="gmb-highlights">
+            <div class="gmb-stat-card">
+              <strong>4.9 ★ Rating</strong>
+              <span>Verified customer reviews directly on Google Business Profile.</span>
+            </div>
+            <div class="gmb-stat-card">
+              <strong>Open 24 Hours</strong>
+              <span>Day & night dispatch across Bhopal, MP & all-India round trips.</span>
+            </div>
+            <div class="gmb-stat-card">
+              <strong>Serving Since 2023</strong>
+              <span>Trusted local base at Raj Business Park 3, Minal Gate 02.</span>
+            </div>
+            <div class="gmb-stat-card">
+              <strong>Chauffeur-Driven</strong>
+              <span>Clean AC sedans, Innova Crysta, decorated wedding cars & Tempo Travellers.</span>
+            </div>
+          </div>
+
+          <!--
+            OPTIONAL LIVE AUTO-SYNC WIDGET SLOT:
+            Paste your Trustindex.io / Elfsight widget script below using Place ID: ChIJydQNxWdpfDkRzZh23fo0JYw
+          -->
+          <div id="google-reviews-widget" class="gmb-live-note">
+            <strong style="color:#fb923c;">Authentic Google Reviews Only:</strong>
+            Tap <strong>"Read All 18 Google Reviews"</strong> to inspect real customer feedback directly on Google Maps.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Blog Guides -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head" style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;">
+        <div>
+          <h2>Bhopal Travel Guides & Blog</h2>
+          <p>Helpful highway routes, temple trip tips, and wedding car checklists.</p>
+        </div>
+        <a href="/blog" class="btn btn-outline">View All Posts →</a>
+      </div>
+
+      <div class="grid-3">
+        {blogFiles.map((post: any) => (
+          <a href={post.url} class="card">
+            {post.frontmatter.image && (
+              <img
+                src={post.frontmatter.image}
+                alt={post.frontmatter.imageAlt || `${post.frontmatter.title} - Bhopal Journey`}
+                title={post.frontmatter.imageTitle || post.frontmatter.title}
+                class="card-img"
+                loading="lazy"
+              />
+            )}
+            <div class="card-body">
+              <span style="font-size:0.8rem;color:#94a3b8;">{post.frontmatter.pubDate}</span>
+              <h3 style="margin-top:4px;">{post.frontmatter.title}</h3>
+              <p style="color:#94a3b8;font-size:0.9rem;margin-top:6px;">{post.frontmatter.description}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA -->
+  <section class="section" style="padding-top:10px;">
+    <div class="container">
+      <div class="cta-banner">
+        <div>
+          <h2 style="font-size:1.55rem;margin-bottom:6px;">Ready to Book Your Next Taxi Bhopal Ride?</h2>
+          <p style="color:#cbd5e1;font-size:0.95rem;">Call +91 92384 34963 or message us on WhatsApp for transparent round-trip and wedding car packages.</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="tel:+919238434963" class="btn btn-accent">Call Now</a>
+          <a href="https://wa.me/919238434963" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.querySelectorAll('#fleetTabs .tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#fleetTabs .tab-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.fleet-item').forEach((card) => {
+          const cat = card.getAttribute('data-category');
+          (card as HTMLElement).style.display = (filter === 'all' || cat === filter) ? 'block' : 'none';
+        });
+      });
+    });
+
+    document.querySelectorAll('.quote-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const car = btn.getAttribute('data-car');
+        const msg = document.getElementById('message') as HTMLTextAreaElement;
+        if (msg) msg.value = `I would like a Taxi Bhopal quote for ${car} (Chauffeur-Driven).`;
+        document.getElementById('inquiry')?.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    document.getElementById('waForm')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = (document.getElementById('name') as HTMLInputElement).value;
+      const email = (document.getElementById('email') as HTMLInputElement).value;
+      const mobile = (document.getElementById('mobile') as HTMLInputElement).value;
+      const message = (document.getElementById('message') as HTMLTextAreaElement).value;
+      const text = `New Taxi Bhopal Inquiry - Bhopal Journey%0AName: ${name}%0AEmail: ${email}%0AMobile: ${mobile}%0AMessage: ${message}`;
+      window.open(`https://wa.me/919238434963?text=${text}`, '_blank');
+    });
+  </script>
+</BaseLayout>
