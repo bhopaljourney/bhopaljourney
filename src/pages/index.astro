@@ -11,7 +11,7 @@ const fleet = [
     alt: "Swift Dzire and Honda Amaze Sedan Taxi Bhopal by Bhopal Journey",
     title: "Book Swift Dzire or Honda Amaze Sedan — Bhopal Journey Taxi Bhopal",
     local: "₹1,800 (8 Hr / 80 Km)",
-    outstation: "₹11/km ( Trip)",
+    outstation: "₹11/km (Trip)",
     wedding: "₹4,500+ (Decorated)"
   },
   {
@@ -22,7 +22,7 @@ const fleet = [
     alt: "Maruti Ertiga 7 Seater Family Taxi Bhopal for Outstation Trips - Bhopal Journey",
     title: "Book Maruti Ertiga 7-Seater Taxi Bhopal — Bhopal Journey",
     local: "₹2,400 (8 Hr / 80 Km)",
-    outstation: "₹14/km ( Trip)",
+    outstation: "₹14/km (Trip)",
     wedding: "₹5,500+ (Decorated)"
   },
   {
@@ -33,7 +33,7 @@ const fleet = [
     alt: "Toyota Innova Crysta Chauffeur-Driven Car Rental in Bhopal - Bhopal Journey",
     title: "Hire Toyota Innova Crysta in Bhopal — Bhopal Journey Taxi Bhopal",
     local: "₹3,200 (8 Hr / 80 Km)",
-    outstation: "₹18/km ( Trip)",
+    outstation: "₹18/km (Trip)",
     wedding: "₹7,500+ (Decorated)"
   },
   {
@@ -44,7 +44,7 @@ const fleet = [
     alt: "Toyota Fortuner Decorated Wedding and VIP Car Rental Bhopal - Bhopal Journey",
     title: "Book Toyota Fortuner Wedding Car in Bhopal — Bhopal Journey",
     local: "₹6,500 (8 Hr / 80 Km)",
-    outstation: "₹32/km ( Trip)",
+    outstation: "₹32/km (Trip)",
     wedding: "₹12,000+ (Decorated)"
   },
   {
@@ -66,7 +66,7 @@ const fleet = [
     alt: "12 and 17 Seater AC Tempo Traveller Rental in Bhopal - Bhopal Journey",
     title: "Book Tempo Traveller for Group Tours in Bhopal — Bhopal Journey",
     local: "₹4,500 (8 Hr / 80 Km)",
-    outstation: "₹24/km ( Trip)",
+    outstation: "₹24/km (Trip)",
     wedding: "₹8,500+ (Baraat/Guests)"
   }
 ];
@@ -81,16 +81,26 @@ const fleet = [
 >
   <!-- Hero Section -->
   <section class="hero" id="inquiry">
+    <img
+      src="/images/hero-bhopal-lake-taxi.webp"
+      alt="Bhopal Upper Lake taxi service by Bhopal Journey"
+      class="hero-bg-img"
+      width="1200"
+      height="675"
+      loading="eager"
+      decoding="async"
+      fetchpriority="high"
+    />
     <div class="container hero-grid">
       <div>
         <div style="margin-bottom:14px;">
           <span class="badge">★ 4.9 Rated on Google • Serving Bhopal Since 2023</span>
-          <p style="margin:8px 0 0;font-size:0.8rem;color:#fb923c;letter-spacing:0.13em;font-weight:700;">EXPLORE • EXPERIENCE • ENJOY</p>
+          <p style="margin:8px 0 0;font-size:0.8rem;color:#fdba74;letter-spacing:0.13em;font-weight:700;">EXPLORE • EXPERIENCE • ENJOY</p>
         </div>
 
         <h1>Taxi Service in Bhopal | Trusted & Comfortable Rides</h1>
         <p>
-          Explore Bhopal’s lakes, heritage, and hidden gems without stressing over traffic or parking Since 2023 Bhopal Journey has provided a reliable taxi service in Bhopal for local families corporate guests and wedding hosts—offering spotless AC cars and polite drivers who know every corner of the city.
+          Explore Bhopal’s lakes, heritage, and hidden gems without stressing over traffic or parking. Since 2023, Bhopal Journey has provided a reliable taxi service in Bhopal for local families, corporate guests, and wedding hosts—offering spotless AC cars and polite drivers who know every corner of the city.
         </p>
         <div class="hero-cta-row">
           <a href="tel:+919238434963" class="btn btn-accent">📞 Call +91 92384 34963</a>
@@ -102,7 +112,6 @@ const fleet = [
         <h2>Get Your Instant Trip Quote</h2>
         <form id="waForm" class="form-group">
           <input type="text" id="name" placeholder="Your Full Name" required autocomplete="name" />
-      
           <input type="tel" id="mobile" inputmode="tel" placeholder="Mobile / WhatsApp Number" required autocomplete="tel" />
           <textarea id="message" rows="3" placeholder="Tell us your travel date, destination & preferred car" required></textarea>
           <button type="submit" class="btn btn-accent" style="padding:13px;">Send Inquiry on WhatsApp</button>
@@ -162,9 +171,9 @@ const fleet = [
       <div class="grid-3" id="fleetGrid">
         {fleet.map((car) => (
           <div class="card fleet-item" data-category={car.category}>
-            <img src={car.img} alt={car.alt} title={car.title} class="card-img" loading="lazy" />
+            <img src={car.img} alt={car.alt} title={car.title} class="card-img" width="640" height="400" loading="lazy" decoding="async" />
             <div class="card-body">
-              <span style="font-size:0.8rem;color:#fb923c;font-weight:600;">{car.seats}</span>
+              <span style="font-size:0.8rem;color:#fdba74;font-weight:700;">{car.seats}</span>
               <h3>{car.name}</h3>
               <ul class="rate-list">
                 <li><span>Local Package</span><strong>{car.local}</strong></li>
@@ -185,7 +194,7 @@ const fleet = [
     </div>
   </section>
 
-  <!-- Google My Business Section (Verified Live Profile — No Fake Reviews) -->
+  <!-- Google My Business Section -->
   <section class="section" id="reviews">
     <div class="container">
       <div class="gmb-box">
@@ -195,16 +204,16 @@ const fleet = [
           <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
             <strong style="font-size:1.55rem;">4.9</strong>
             <span class="stars">★★★★★</span>
-            <span style="color:#94a3b8;font-size:0.9rem;">(18 Verified Google Reviews • Open 24 Hours)</span>
+            <span style="color:#cbd5e1;font-size:0.9rem;">(18 Verified Google Reviews • Open 24 Hours)</span>
           </div>
-          <p style="color:#cbd5e1;margin-bottom:16px;" class="wrap-anywhere">
+          <p style="color:#e2e8f0;margin-bottom:16px;" class="wrap-anywhere">
             📍 Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, MP 462041<br />
             📞 <a href="tel:+919238434963" style="color:#fff;font-weight:700;">+91 92384 34963</a> &nbsp;|&nbsp; ✉️ Info.bhopaljourney@gmail.com
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:10px;">
-            <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener" class="btn btn-accent">Read All 18 Google Reviews ★</a>
-            <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener" class="btn btn-outline">Get Directions</a>
-            <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener" class="btn btn-outline">Write a Review</a>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener" class="btn btn-accent" style="padding:10px 13px;font-size:0.84rem;white-space:nowrap;">Read All 18 Google Reviews ★</a>
+            <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener" class="btn btn-outline" style="padding:10px 12px;font-size:0.84rem;white-space:nowrap;">Get Directions</a>
+            <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener" class="btn btn-outline" style="padding:10px 12px;font-size:0.84rem;white-space:nowrap;">Write a Review</a>
           </div>
         </div>
 
@@ -228,12 +237,8 @@ const fleet = [
             </div>
           </div>
 
-          <!--
-            OPTIONAL LIVE AUTO-SYNC WIDGET SLOT:
-            Paste your Trustindex.io / Elfsight widget script below using Place ID: ChIJydQNxWdpfDkRzZh23fo0JYw
-          -->
           <div id="google-reviews-widget" class="gmb-live-note">
-            <strong style="color:#fb923c;">Authentic Google Reviews Only:</strong>
+            <strong style="color:#fdba74;">Authentic Google Reviews Only:</strong>
             Tap <strong>"Read All 18 Google Reviews"</strong> to inspect real customer feedback directly on Google Maps.
           </div>
         </div>
@@ -261,13 +266,16 @@ const fleet = [
                 alt={post.frontmatter.imageAlt || `${post.frontmatter.title} - Bhopal Journey`}
                 title={post.frontmatter.imageTitle || post.frontmatter.title}
                 class="card-img"
+                width="640"
+                height="400"
                 loading="lazy"
+                decoding="async"
               />
             )}
             <div class="card-body">
-              <span style="font-size:0.8rem;color:#94a3b8;">{post.frontmatter.pubDate}</span>
+              <span style="font-size:0.8rem;color:#cbd5e1;">{post.frontmatter.pubDate}</span>
               <h3 style="margin-top:4px;">{post.frontmatter.title}</h3>
-              <p style="color:#94a3b8;font-size:0.9rem;margin-top:6px;">{post.frontmatter.description}</p>
+              <p style="color:#cbd5e1;font-size:0.9rem;margin-top:6px;">{post.frontmatter.description}</p>
             </div>
           </a>
         ))}
@@ -281,7 +289,7 @@ const fleet = [
       <div class="cta-banner">
         <div>
           <h2 style="font-size:1.55rem;margin-bottom:6px;">Ready to Book Your Next Taxi Bhopal Ride?</h2>
-          <p style="color:#cbd5e1;font-size:0.95rem;">Call +91 92384 34963 or message us on WhatsApp for transparent -trip and wedding car packages.</p>
+          <p style="color:#e2e8f0;font-size:0.95rem;">Call +91 92384 34963 or message us on WhatsApp for transparent round-trip and wedding car packages.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
           <a href="tel:+919238434963" class="btn btn-accent">Call Now</a>
@@ -292,35 +300,46 @@ const fleet = [
   </section>
 
   <script>
-    document.querySelectorAll('#fleetTabs .tab-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('#fleetTabs .tab-btn').forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.getAttribute('data-filter');
-        document.querySelectorAll('.fleet-item').forEach((card) => {
-          const cat = card.getAttribute('data-category');
-          (card as HTMLElement).style.display = (filter === 'all' || cat === filter) ? 'block' : 'none';
+    const initBhopalJourneyHome = () => {
+      const tabs = document.querySelectorAll('#fleetTabs .tab-btn');
+      const items = document.querySelectorAll('.fleet-item');
+      tabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          tabs.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.getAttribute('data-filter');
+          items.forEach((card) => {
+            const cat = card.getAttribute('data-category');
+            (card as HTMLElement).style.display =
+              filter === 'all' || cat === filter ? 'block' : 'none';
+          });
         });
       });
-    });
 
-    document.querySelectorAll('.quote-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const car = btn.getAttribute('data-car');
-        const msg = document.getElementById('message') as HTMLTextAreaElement;
-        if (msg) msg.value = `I would like a Taxi Bhopal quote for ${car} (Chauffeur-Driven).`;
-        document.getElementById('inquiry')?.scrollIntoView({ behavior: 'smooth' });
+      document.querySelectorAll('.quote-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const car = btn.getAttribute('data-car') || '';
+          const msg = document.getElementById('message') as HTMLTextAreaElement | null;
+          if (msg) msg.value = `I would like a Taxi Bhopal quote for ${car} (Chauffeur-Driven).`;
+          document.getElementById('inquiry')?.scrollIntoView({ behavior: 'smooth' });
+        });
       });
-    });
 
-    document.getElementById('waForm')?.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = (document.getElementById('name') as HTMLInputElement).value;
-      
-      const mobile = (document.getElementById('mobile') as HTMLInputElement).value;
-      const message = (document.getElementById('message') as HTMLTextAreaElement).value;
-      const text = `New Taxi Bhopal Inquiry - Bhopal Journey%0AName: ${name}%0AMobile: ${mobile}%0AMessage: ${message}`;
-      window.open(`https://wa.me/919238434963?text=${text}`, '_blank');
-    });
+      const waForm = document.getElementById('waForm') as HTMLFormElement | null;
+      waForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = encodeURIComponent((document.getElementById('name') as HTMLInputElement).value.trim());
+        const mobile = encodeURIComponent((document.getElementById('mobile') as HTMLInputElement).value.trim());
+        const message = encodeURIComponent((document.getElementById('message') as HTMLTextAreaElement).value.trim());
+        const text = `New Taxi Bhopal Inquiry - Bhopal Journey%0AName: ${name}%0AMobile: ${mobile}%0AMessage: ${message}`;
+        window.open(`https://wa.me/919238434963?text=${text}`, '_blank', 'noopener');
+      });
+    };
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initBhopalJourneyHome, { once: true });
+    } else {
+      initBhopalJourneyHome();
+    }
   </script>
 </BaseLayout>

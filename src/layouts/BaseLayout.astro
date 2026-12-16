@@ -22,6 +22,7 @@ const isBlog = Boolean(frontmatter);
 const siteBase = (Astro.site || 'https://bhopaljourney.com').toString().replace(/\/$/, '');
 const canonicalURL = new URL(Astro.url.pathname, siteBase).href;
 const absoluteImage = pageImage.startsWith('http') ? pageImage : `${siteBase}${pageImage}`;
+const isHomePage = Astro.url.pathname === '/' && !isBlog;
 
 const phoneDisplay = "+91 92384 34963";
 const phoneTel = "tel:+919238434963";
@@ -29,7 +30,6 @@ const waUrl = "https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20w
 const email = "Info.bhopaljourney@gmail.com";
 const gmbUrl = "https://share.google/QNOc57c1OLOaUMtsv";
 
-// Update these 4 URLs with your exact official handles
 const instagramUrl = "https://www.instagram.com/bhopaljourney";
 const facebookUrl = "https://www.facebook.com/bhopaljourney";
 const youtubeUrl = "https://www.youtube.com/@bhopaljourney";
@@ -123,8 +123,10 @@ const faqSchema = faqItems.length > 0
   <link rel="canonical" href={canonicalURL} />
   <link rel="icon" type="image/webp" href="/favicon.webp" />
   <link rel="sitemap" href="/sitemap-index.xml" />
+  {isHomePage && (
+    <link rel="preload" as="image" href="/images/hero-bhopal-lake-taxi.webp" fetchpriority="high" />
+  )}
 
-  <!-- Open Graph / WhatsApp & Facebook Preview -->
   <meta property="og:locale" content="en_IN" />
   <meta property="og:site_name" content="Bhopal Journey" />
   <meta property="og:type" content={isBlog ? "article" : "website"} />
@@ -133,7 +135,6 @@ const faqSchema = faqItems.length > 0
   <meta property="og:image" content={absoluteImage} />
   <meta property="og:url" content={canonicalURL} />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={pageTitle} />
   <meta name="twitter:description" content={pageDescription} />
@@ -147,7 +148,6 @@ const faqSchema = faqItems.length > 0
   <header class="site-header">
     <div class="top-strip">
       <div class="container">
-        <!-- Mobile Persistent Contact Strip -->
         <div class="top-strip-mobile-only">
           <a href={phoneTel} class="top-phone-pill" aria-label="Call Bhopal Journey">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
@@ -156,7 +156,6 @@ const faqSchema = faqItems.length > 0
           <span class="open-24-pill"><span class="pulse-dot"></span>24/7 Open</span>
         </div>
 
-        <!-- Desktop Top Bar -->
         <div class="desktop-only-strip">
           <span>Serving Bhopal Since 2023 • Chauffeur-Driven Round Trips & Wedding Cars</span>
           <div class="top-right">
@@ -168,20 +167,19 @@ const faqSchema = faqItems.length > 0
             <a href={`mailto:${email}`}>{email}</a>
             <div class="social-row">
               <a href={instagramUrl} target="_blank" rel="noopener" class="social-icon ig" aria-label="Bhopal Journey Instagram" title="Follow Bhopal Journey on Instagram">
-                <svg viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm4.25 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.25-2.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm4.25 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.25-2.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg>
               </a>
               <a href={facebookUrl} target="_blank" rel="noopener" class="social-icon fb" aria-label="Bhopal Journey Facebook" title="Follow Bhopal Journey on Facebook">
-                <svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.7v3h2.6v8h3.2z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.7v3h2.6v8h3.2z"/></svg>
               </a>
               <a href={youtubeUrl} target="_blank" rel="noopener" class="social-icon yt" aria-label="Bhopal Journey YouTube" title="Watch Bhopal Journey on YouTube">
-                <svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.2 28.4 28.4 0 0 0 2 12a28.4 28.4 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.3-1.6.4-3.2.4-4.8s-.1-3.2-.4-4.8zM10 15.1V8.9l5.2 3.1-5.2 3.1z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.2 28.4 28.4 0 0 0 2 12a28.4 28.4 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.3-1.6.4-3.2.4-4.8s-.1-3.2-.4-4.8zM10 15.1V8.9l5.2 3.1-5.2 3.1z"/></svg>
               </a>
               <a href={justdialUrl} target="_blank" rel="noopener" class="social-icon jd" aria-label="Bhopal Journey Justdial" title="Bhopal Journey Taxi Bhopal on Justdial">Jd</a>
             </div>
           </div>
         </div>
       </div>
-    </div>
     </div>
 
     <div class="container nav-inner">
@@ -193,6 +191,7 @@ const faqSchema = faqItems.length > 0
           class="brand-logo-img"
           width="44"
           height="44"
+          decoding="async"
         />
         <span class="brand-text">
           <span class="brand-title">BHOPAL<span>JOURNEY</span></span>
@@ -240,6 +239,7 @@ const faqSchema = faqItems.length > 0
           style="width:38px;height:38px;"
           width="38"
           height="38"
+          loading="lazy"
         />
         <span class="brand-title" style="font-size:1.05rem;">BHOPAL<span>JOURNEY</span></span>
       </a>
@@ -251,14 +251,14 @@ const faqSchema = faqItems.length > 0
     <a href="/about" class="nav-item">About Us (Since 2023)</a>
     <a href="/services" class="nav-item">Services</a>
     <a href="/blog" class="nav-item">Travel Blog</a>
-    <a href="/blog/bhopal-to-ujjain-taxi-guide" class="nav-item" style="padding-left:14px;font-size:0.88rem;color:#94a3b8;">↳ Bhopal to Ujjain Guide</a>
-    <a href="/blog/wedding-car-rental-bhopal" class="nav-item" style="padding-left:14px;font-size:0.88rem;color:#94a3b8;">↳ Wedding Car Rental</a>
+    <a href="/blog/bhopal-to-ujjain-taxi-guide" class="nav-item" style="padding-left:14px;font-size:0.88rem;color:#cbd5e1;">↳ Bhopal to Ujjain Guide</a>
+    <a href="/blog/wedding-car-rental-bhopal" class="nav-item" style="padding-left:14px;font-size:0.88rem;color:#cbd5e1;">↳ Wedding Car Rental</a>
     <a href="/faq" class="nav-item">FAQ</a>
     <a href="/contact" class="nav-item">Contact Us</a>
-    <a href={gmbUrl} target="_blank" rel="noopener" class="nav-item" style="color:#fb923c;">Google Business Profile ★</a>
+    <a href={gmbUrl} target="_blank" rel="noopener" class="nav-item" style="color:#fdba74;">Google Business Profile ★</a>
 
     <div style="margin-top:8px;">
-      <p style="font-size:0.8rem;color:#94a3b8;margin-bottom:8px;">Connect with Bhopal Journey:</p>
+      <p style="font-size:0.82rem;color:#cbd5e1;margin-bottom:8px;">Connect with Bhopal Journey:</p>
       <div class="social-row">
         <a href={instagramUrl} target="_blank" rel="noopener" class="social-icon ig" title="Instagram">IG</a>
         <a href={facebookUrl} target="_blank" rel="noopener" class="social-icon fb" title="Facebook">FB</a>
@@ -272,12 +272,12 @@ const faqSchema = faqItems.length > 0
     {isBlog ? (
       <div class="container">
         <article class="prose">
-          <p style="font-size:0.85rem;color:#94a3b8;">
+          <p style="font-size:0.85rem;color:#cbd5e1;">
             <a href="/">Home</a> / <a href="/blog">Blog</a>
           </p>
           <h1>{pageTitle}</h1>
           {frontmatter?.pubDate && (
-            <p style="font-size:0.85rem;color:#94a3b8;">Published: {frontmatter.pubDate} • Bhopal Journey (Est. 2023)</p>
+            <p style="font-size:0.85rem;color:#cbd5e1;">Published: {frontmatter.pubDate} • Bhopal Journey (Est. 2023)</p>
           )}
           {frontmatter?.image && (
             <img
@@ -285,10 +285,11 @@ const faqSchema = faqItems.length > 0
               alt={frontmatter.imageAlt || `${pageTitle} - Bhopal Journey Taxi Bhopal`}
               title={frontmatter.imageTitle || `${pageTitle} | Bhopal Journey`}
               class="featured-img"
+              loading="lazy"
             />
           )}
           <slot />
-          <div style="margin-top:30px;padding:20px;background:#142647;border:1px solid rgba(249,115,22,0.3);border-radius:12px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;">
+          <div style="margin-top:30px;padding:20px;background:#142647;border:1px solid rgba(249,115,22,0.4);border-radius:12px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;">
             <div>
               <strong style="font-size:1.05rem;">Planning a Trip from Bhopal?</strong>
               <p style="margin:4px 0 0;font-size:0.9rem;">Call {phoneDisplay} for instant Taxi Bhopal round-trip package rates.</p>
@@ -319,8 +320,8 @@ const faqSchema = faqItems.length > 0
             loading="lazy"
           />
           <div class="brand-title" style="margin-bottom:4px;">BHOPAL<span>JOURNEY</span></div>
-          <p style="font-size:0.75rem;color:#fb923c;letter-spacing:0.1em;font-weight:700;margin-bottom:8px;">EXPLORE • EXPERIENCE • ENJOY (EST. 2023)</p>
-          <p style="color:#94a3b8;font-size:0.9rem;">Chauffeur-driven round-trip packages, family tours, corporate travel, and decorated wedding cars across Bhopal, Madhya Pradesh & All-India.</p>
+          <p style="font-size:0.75rem;color:#fdba74;letter-spacing:0.1em;font-weight:700;margin-bottom:8px;">EXPLORE • EXPERIENCE • ENJOY (EST. 2023)</p>
+          <p style="color:#cbd5e1;font-size:0.9rem;">Chauffeur-driven round-trip packages, family tours, corporate travel, and decorated wedding cars across Bhopal, Madhya Pradesh & All-India.</p>
         </div>
 
         <div>
@@ -342,7 +343,7 @@ const faqSchema = faqItems.length > 0
             <li>Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, MP 462041</li>
             <li>Phone: <a href={phoneTel} style="color:#fff;font-weight:600;">{phoneDisplay}</a></li>
             <li>Email: <a href={`mailto:${email}`}>{email}</a></li>
-            <li><a href={gmbUrl} target="_blank" rel="noopener" style="color:#fb923c;">★ Google Business Profile (4.9/5)</a></li>
+            <li><a href={gmbUrl} target="_blank" rel="noopener" style="color:#fdba74;">★ Google Business Profile (4.9/5)</a></li>
           </ul>
           <div class="social-row" style="margin-top:12px;">
             <a href={instagramUrl} target="_blank" rel="noopener" class="social-icon ig" title="Bhopal Journey Instagram">IG</a>
@@ -366,19 +367,27 @@ const faqSchema = faqItems.length > 0
   </div>
 
   <script>
-    const openBtn = document.getElementById('openDrawer');
-    const closeBtn = document.getElementById('closeDrawer');
-    const drawer = document.getElementById('mobileDrawer');
-    const backdrop = document.getElementById('drawerBackdrop');
+    const initDrawer = () => {
+      const openBtn = document.getElementById('openDrawer');
+      const closeBtn = document.getElementById('closeDrawer');
+      const drawer = document.getElementById('mobileDrawer');
+      const backdrop = document.getElementById('drawerBackdrop');
 
-    function toggleDrawer(show) {
-      drawer?.classList.toggle('open', show);
-      backdrop?.classList.toggle('open', show);
-      document.body.classList.toggle('drawer-open', show);
+      function toggleDrawer(show: boolean) {
+        drawer?.classList.toggle('open', show);
+        backdrop?.classList.toggle('open', show);
+        document.body.classList.toggle('drawer-open', show);
+      }
+      openBtn?.addEventListener('click', () => toggleDrawer(true));
+      closeBtn?.addEventListener('click', () => toggleDrawer(false));
+      backdrop?.addEventListener('click', () => toggleDrawer(false));
+    };
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initDrawer, { once: true });
+    } else {
+      initDrawer();
     }
-    openBtn?.addEventListener('click', () => toggleDrawer(true));
-    closeBtn?.addEventListener('click', () => toggleDrawer(false));
-    backdrop?.addEventListener('click', () => toggleDrawer(false));
   </script>
 </body>
 </html>
