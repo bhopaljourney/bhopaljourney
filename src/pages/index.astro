@@ -102,7 +102,7 @@ const fleet = [
         <h2>Get Your Instant Trip Quote</h2>
         <form id="waForm" class="form-group">
           <input type="text" id="name" placeholder="Your Full Name" required autocomplete="name" />
-          <input type="email" id="email" placeholder="Email Address" required autocomplete="email" />
+      
           <input type="tel" id="mobile" inputmode="tel" placeholder="Mobile / WhatsApp Number" required autocomplete="tel" />
           <textarea id="message" rows="3" placeholder="Tell us your travel date, destination & preferred car" required></textarea>
           <button type="submit" class="btn btn-accent" style="padding:13px;">Send Inquiry on WhatsApp</button>
@@ -316,10 +316,10 @@ const fleet = [
     document.getElementById('waForm')?.addEventListener('submit', (e) => {
       e.preventDefault();
       const name = (document.getElementById('name') as HTMLInputElement).value;
-      const email = (document.getElementById('email') as HTMLInputElement).value;
+      
       const mobile = (document.getElementById('mobile') as HTMLInputElement).value;
       const message = (document.getElementById('message') as HTMLTextAreaElement).value;
-      const text = `New Taxi Bhopal Inquiry - Bhopal Journey%0AName: ${name}%0AEmail: ${email}%0AMobile: ${mobile}%0AMessage: ${message}`;
+      const text = `New Taxi Bhopal Inquiry - Bhopal Journey%0AName: ${name}%0AMobile: ${mobile}%0AMessage: ${message}`;
       window.open(`https://wa.me/919238434963?text=${text}`, '_blank');
     });
   </script>
