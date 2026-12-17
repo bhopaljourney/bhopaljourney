@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+const aboutImg = "/images/about-bhopal-journey-chauffeur.webp";
 ---
 
 <BaseLayout
@@ -7,17 +8,22 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   description="Started in 2023 in Bhopal, Bhopal Journey provides clean chauffeur-driven cars for local sightseeing, Madhya Pradesh outstation round trips, corporate travel, and weddings."
   keywords="about bhopal journey, taxi bhopal since 2023, chauffeur driven car rental bhopal, minal residency taxi bhopal, reliable taxi service bhopal"
   lang="en-IN"
-  image="/images/about-bhopal-journey-chauffeur.webp"
+  image={aboutImg}
 >
   <div class="container">
-    <div class="prose">
-      <span class="badge" style="margin-bottom:12px;">Serving Bhopal Since 2023</span>
+    <article class="prose">
+      <span class="badge prose-badge">Serving Bhopal Since 2023</span>
       <h1>Started in Bhopal in 2023 — Built on Simple Promises</h1>
       <img
-        src="/images/about-bhopal-journey-chauffeur.webp"
+        src={aboutImg}
         alt="Uniformed Bhopal Journey Chauffeur Welcoming Passenger by Upper Lake Bhopal - Taxi Bhopal Since 2023"
         title="About Bhopal Journey — Professional Chauffeur-Driven Taxi Bhopal Service"
         class="featured-img"
+        width="960"
+        height="540"
+        loading="eager"
+        decoding="sync"
+        fetchpriority="high"
       />
       <p>
         Finding a dependable <strong>Taxi Bhopal</strong> service should never feel stressful. When we started Bhopal Journey in 2023 near Minal Residency and Ayodhya Bypass, our goal was simple: offer clean AC cars, courteous local drivers, and honest round-trip pricing so families and visitors can actually enjoy the road.
@@ -31,6 +37,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <li><strong>Polite Local Chauffeurs:</strong> Experienced drivers who respect family privacy, highway safety, and your schedule.</li>
         <li><strong>Clear Communication:</strong> Direct booking and transparent quotes on +91 92384 34963 with no surprise last-minute charges.</li>
       </ul>
-    </div>
+    </article>
   </div>
 </BaseLayout>

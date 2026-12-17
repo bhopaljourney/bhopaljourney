@@ -20,7 +20,10 @@ NH-52 (via Sehore, Ashta, aur Dewas) sabse smooth aur fast 4-lane route hai. Sub
     src="/images/fleet-innova-crysta-bhopal.webp"
     alt="Toyota Innova Crysta 7 Seater SUV for Bhopal to Ujjain Family Taxi Trip - Bhopal Journey"
     title="Book Innova Crysta for Bhopal to Ujjain Round Trip — Bhopal Journey"
+    width="640"
+    height="360"
     loading="lazy"
+    decoding="async"
   />
   <figcaption>Spacious Innova Crysta and Ertiga options for relaxed Bhopal to Ujjain family trips</figcaption>
 </figure>

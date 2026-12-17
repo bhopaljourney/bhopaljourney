@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 
+const faqImg = "/images/hero-bhopal-lake-taxi.webp";
+
 const faqs = [
   {
     q: "Do you offer self-drive cars in Bhopal?",
@@ -38,17 +40,17 @@ const faqs = [
 ---
 
 <BaseLayout
-  title="Taxi Bhopal FAQs | Booking, Fare & Wedding Car Questions — Bhopal Journey"
-  description="Answers to common questions about Bhopal Journey Taxi Bhopal rates, round-trip packages, toll & parking rules, wedding car decoration, and 24/7 booking."
+  title="Taxi Bhopal FAQs | Booking, Fare &amp; Wedding Car Questions — Bhopal Journey"
+  description="Answers to common questions about Bhopal Journey Taxi Bhopal rates, round-trip packages, toll &amp; parking rules, wedding car decoration, and 24/7 booking."
   keywords="taxi bhopal faq, bhopal car rental questions, bhopal outstation taxi fare, wedding car booking bhopal, bhopal journey faq"
   lang="en-IN"
-  image="/images/hero-bhopal-lake-taxi.webp"
+  image={faqImg}
   faqItems={faqs}
 >
   <section class="section">
     <div class="container">
-      <div class="section-head" style="text-align:center;max-width:700px;margin:0 auto 30px;">
-        <span class="badge" style="margin-bottom:10px;">Helpful Answers</span>
+      <div class="section-head faq-head-center">
+        <span class="badge prose-badge">Helpful Answers</span>
         <h1>Frequently Asked Questions</h1>
         <p>Everything you need to know before booking your Taxi Bhopal round trip or wedding car.</p>
       </div>
@@ -62,14 +64,14 @@ const faqs = [
         ))}
       </div>
 
-      <div class="cta-banner" style="max-width:860px;margin:34px auto 0;">
+      <div class="cta-banner faq-cta-banner">
         <div>
-          <h2 style="font-size:1.35rem;margin-bottom:4px;">Still Have a Question?</h2>
-          <p style="color:#cbd5e1;font-size:0.92rem;">Call or WhatsApp our Bhopal team 24/7 on +91 92384 34963.</p>
+          <h2 class="faq-cta-heading">Still Have a Question?</h2>
+          <p class="cta-sub">Call or WhatsApp our Bhopal team 24/7 on +91 92384 34963.</p>
         </div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <div class="cta-actions">
           <a href="tel:+919238434963" class="btn btn-accent">Call Now</a>
-          <a href="https://wa.me/919238434963" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp</a>
+          <a href="https://wa.me/919238434963" target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp</a>
         </div>
       </div>
     </div>

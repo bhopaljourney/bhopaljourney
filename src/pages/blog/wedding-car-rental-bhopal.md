@@ -22,7 +22,10 @@ Shaadi ke peak season me Bhopal me well-maintained luxury car aur experienced, u
     src="/images/fleet-toyota-fortuner-bhopal.webp"
     alt="White Toyota Fortuner VIP SUV Parked Outside Heritage Palace Venue in Bhopal - Bhopal Journey"
     title="Book Toyota Fortuner for Bhopal Weddings & VIP Events — Bhopal Journey"
+    width="640"
+    height="360"
     loading="lazy"
+    decoding="async"
   />
   <figcaption>Toyota Fortuner and luxury sedans available with fresh floral decoration across Bhopal</figcaption>
 </figure>

@@ -493,3 +493,19 @@ body.drawer-open { overflow: hidden; }
     contain-intrinsic-size: auto 520px;
   }
 }
+
+.prose-badge { margin-bottom: 12px; }
+.faq-head-center { text-align: center; max-width: 700px; margin: 0 auto 30px; }
+.faq-cta-banner { max-width: 860px; margin: 34px auto 0; }
+.faq-cta-heading { font-size: 1.35rem; margin-bottom: 4px; }
+.contact-cards-row { margin-bottom: 28px; }
+.contact-phone-link { color: #ffffff; font-weight: 700; }
+.contact-wa-link { color: #4ade80; font-weight: 700; }
+.contact-email-link { color: #fb923c; }
+.contact-side-card { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
+.contact-side-heading { font-size: 1.5rem; margin-bottom: 8px; }
+.contact-side-desc { margin-bottom: 16px; }
+.contact-gmb-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.contact-social-heading { margin-bottom: 10px; }
+.contact-social-btn { padding: 8px 12px; font-size: 0.84rem; }
+.contact-hours-note { font-size: 0.85rem; color: #cbd5e1; }

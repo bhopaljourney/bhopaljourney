@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+const servicesImg = "/images/services-bhopal-airport-fleet.webp";
 ---
 
 <BaseLayout
@@ -7,29 +8,34 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   description="Book chauffeur-driven Taxi Bhopal packages for local sightseeing, MP & all-India round trips, corporate mobility, airport pickups, and decorated wedding cars."
   keywords="taxi bhopal services, bhopal local sightseeing taxi, bhopal outstation round trip car, decorated wedding cars bhopal, raja bhoj airport taxi bhopal, corporate car rental bhopal"
   lang="en-IN"
-  image="/images/services-bhopal-airport-fleet.webp"
+  image={servicesImg}
 >
   <div class="container">
-    <div class="prose">
-      <span class="badge" style="margin-bottom:12px;">Chauffeur-Driven Packages</span>
-      <h1>Our Taxi Bhopal & Car Rental Services</h1>
+    <article class="prose">
+      <span class="badge prose-badge">Chauffeur-Driven Packages</span>
+      <h1>Our Taxi Bhopal &amp; Car Rental Services</h1>
       <img
-        src="/images/services-bhopal-airport-fleet.webp"
+        src={servicesImg}
         alt="Bhopal Journey Chauffeur-Driven Sedan and Innova Fleet Outside Airport Terminal - Taxi Bhopal"
-        title="Bhopal Journey Taxi Bhopal Fleet — Airport, Local, Outstation & Wedding Services"
+        title="Bhopal Journey Taxi Bhopal Fleet — Airport, Local, Outstation &amp; Wedding Services"
         class="featured-img"
+        width="800"
+        height="450"
+        loading="eager"
+        decoding="sync"
+        fetchpriority="high"
       />
-      <h2>1. Bhopal Local Sightseeing & City Packages</h2>
+      <h2>1. Bhopal Local Sightseeing &amp; City Packages</h2>
       <p>Book an 8 Hr / 80 Km or 12 Hr / 120 Km chauffeur-driven package for business meetings, hospital visits, shopping, or relaxed sightseeing around Bhojtal (Upper Lake), Tribal Museum, Van Vihar, and Sanchi.</p>
 
-      <h2>2. Madhya Pradesh & All-India Round Trips</h2>
+      <h2>2. Madhya Pradesh &amp; All-India Round Trips</h2>
       <p>Travel comfortably from Bhopal to Ujjain Mahakal, Omkareshwar, Pachmarhi, Indore, Jabalpur, Kanha, Khajuraho, and pan-India destinations with highway-experienced drivers.</p>
 
-      <h2>3. Decorated Wedding & VIP Event Cars</h2>
+      <h2>3. Decorated Wedding &amp; VIP Event Cars</h2>
       <p>Arrive in style with fresh-flower or ribbon-decorated Fortuner, Audi, BMW, and Mercedes sedans. We also coordinate Innova Crysta and 12/17-seater Tempo Travellers for baraat and wedding guests across Bhopal.</p>
 
-      <h2>4. Corporate & Airport Pickups</h2>
+      <h2>4. Corporate &amp; Airport Pickups</h2>
       <p>Punctual chauffeur-driven cars for Raja Bhoj Airport pickups, client visits, and multi-day executive schedules in Bhopal.</p>
-    </div>
+    </article>
   </div>
 </BaseLayout>
