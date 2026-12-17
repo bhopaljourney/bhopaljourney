@@ -4,32 +4,37 @@ const contactImg = "/images/services-bhopal-airport-fleet.webp";
 ---
 
 <BaseLayout
-  title="Contact Bhopal Journey | 24/7 Taxi Bhopal Booking &amp; Support"
-  description="Contact Bhopal Journey on +91 92384 34963 or Info.bhopaljourney@gmail.com for instant Taxi Bhopal quotes, wedding cars, and outstation round trips."
-  keywords="contact bhopal journey, taxi bhopal phone number, book taxi bhopal 24/7, bhopal journey minal residency, bhopal car rental whatsapp"
+  title="Contact Bhopal Journey | 24/7 Taxi Service in Bhopal &amp; Cab Booking"
+  description="Contact Bhopal Journey (Est. 2023) at +91 92384 34963 or Info.bhopaljourney@gmail.com for 24/7 taxi service in Bhopal, local cab packages, outstation round trips, route-based one-way drops &amp; wedding cars."
+  keywords="Contact Bhopal Journey, Bhopal Journey phone number, taxi service in Bhopal contact, Bhopal taxi booking WhatsApp, car rental Minal Residency Bhopal, 24/7 cab service Bhopal"
   lang="en-IN"
   image={contactImg}
 >
   <section class="section">
     <div class="container">
       <div class="section-head">
-        <span class="badge prose-badge">24/7 Booking Desk • Est. 2023</span>
-        <h1>Contact Bhopal Journey</h1>
-        <p>Reach out by phone, WhatsApp, email, or visit our Google Business Profile for fast Taxi Bhopal quotes.</p>
+        <span class="badge prose-badge">24/7 Bhopal Dispatch Desk • Serving Since 2023</span>
+        <h1>Contact Bhopal Journey — 24/7 Taxi Service in Bhopal</h1>
+        <p style="text-align: justify;">
+          Need a clean, chauffeur-driven cab in Bhopal or planning an outstation trip across Madhya Pradesh? Connect directly with our local team at <strong>Bhopal Journey</strong> (Minal Residency, Ayodhya Bypass) by phone, WhatsApp, or email for instant fare quotes on local hourly packages, round trips, route-dependent one-way drops, and decorated wedding cars.
+        </p>
       </div>
 
       <div class="grid-4 contact-cards-row">
         <div class="feature-card">
           <h3>📞 Call 24/7</h3>
           <p><a href="tel:+919238434963" class="contact-phone-link">+91 92384 34963</a></p>
+          <p style="font-size:0.84rem;margin-top:4px;">Direct human booking desk — no call center delays.</p>
         </div>
         <div class="feature-card">
-          <h3>💬 WhatsApp</h3>
-          <p><a href="https://wa.me/919238434963" target="_blank" rel="noopener noreferrer" class="contact-wa-link">Chat for Instant Quote</a></p>
+          <h3>💬 WhatsApp Booking</h3>
+          <p><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20need%20a%20taxi%20quote%20in%20Bhopal." target="_blank" rel="noopener noreferrer" class="contact-wa-link">Chat for Instant Quote</a></p>
+          <p style="font-size:0.84rem;margin-top:4px;">Fast fare breakup &amp; route availability confirmation.</p>
         </div>
         <div class="feature-card">
           <h3>✉️ Official Email</h3>
           <p class="wrap-anywhere"><a href="mailto:Info.bhopaljourney@gmail.com" class="contact-email-link">Info.bhopaljourney@gmail.com</a></p>
+          <p style="font-size:0.84rem;margin-top:4px;">For corporate bookings &amp; wedding fleet itineraries.</p>
         </div>
         <div class="feature-card">
           <h3>📍 Bhopal Office</h3>
@@ -37,45 +42,51 @@ const contactImg = "/images/services-bhopal-airport-fleet.webp";
         </div>
       </div>
 
-      <div class="grid-2">
+      <div class="grid-2" style="margin-bottom: 28px;">
         <div class="form-card">
           <h2>Send a Trip Inquiry</h2>
+          <p style="color:var(--muted);font-size:0.9rem;margin-bottom:14px;">
+            Share your pickup point, travel date, and preferred car — our team replies promptly on WhatsApp.
+          </p>
           <form id="contactForm" class="form-group">
             <label for="cName" class="sr-only">Your Full Name</label>
             <input type="text" id="cName" placeholder="Your Full Name" required autocomplete="name" />
 
             <label for="cEmail" class="sr-only">Email Address</label>
-            <input type="email" id="cEmail" placeholder="Email Address" required autocomplete="email" />
+            <input type="email" id="cEmail" placeholder="Email Address (Optional or Official)" required autocomplete="email" />
 
-            <label for="cMobile" class="sr-only">Mobile Number</label>
-            <input type="tel" id="cMobile" inputmode="tel" placeholder="Mobile Number" required autocomplete="tel" />
+            <label for="cMobile" class="sr-only">Mobile or WhatsApp Number</label>
+            <input type="tel" id="cMobile" inputmode="tel" placeholder="Mobile / WhatsApp Number" required autocomplete="tel" />
 
             <label for="cService" class="sr-only">Select Service Type</label>
             <select id="cService" required>
-              <option value="Bhopal Local Package">Bhopal Local Sightseeing / City Package</option>
-              <option value="MP &amp; All-India Round Trip">MP &amp; All-India Outstation Round Trip</option>
-              <option value="Wedding / VIP Decorated Car">Decorated Wedding / Event Car</option>
-              <option value="Corporate / Airport Transfer">Corporate / Airport Transfer</option>
-              <option value="Tempo Traveller Group Tour">Tempo Traveller Group Tour</option>
+              <option value="Bhopal Local Sightseeing / Hourly Package">Bhopal Local Sightseeing / Hourly Package</option>
+              <option value="MP &amp; All-India Outstation Round Trip">MP &amp; All-India Outstation Round Trip</option>
+              <option value="One-Way Drop (Subject to Route Availability)">One-Way Drop (Local or Outstation — Route Dependent)</option>
+              <option value="Decorated Wedding / VIP Event Car">Decorated Wedding / VIP Event Car</option>
+              <option value="Raja Bhoj Airport / Railway Station Transfer">Raja Bhoj Airport / Railway Station Transfer</option>
+              <option value="Tempo Traveller Group Tour">Tempo Traveller Group Tour (12/17 Seater)</option>
             </select>
 
             <label for="cMsg" class="sr-only">Travel Dates, Pickup Area, Destination and Car Choice</label>
-            <textarea id="cMsg" rows="4" placeholder="Travel dates, pickup area in Bhopal, destination &amp; car choice" required></textarea>
+            <textarea id="cMsg" rows="4" placeholder="Travel date, pickup area in Bhopal, destination &amp; preferred car (Dzire, Ertiga, Innova Crysta, Fortuner, Tempo Traveller)" required></textarea>
 
-            <button type="submit" class="btn btn-accent form-submit-btn">Send on WhatsApp</button>
+            <button type="submit" class="btn btn-accent form-submit-btn">Send Inquiry on WhatsApp</button>
           </form>
         </div>
 
         <div class="feature-card contact-side-card">
           <div>
-            <span class="badge prose-badge">Verified Business</span>
-            <h2 class="contact-side-heading">Find Us Online</h2>
-            <p class="contact-side-desc">Check our verified 4.9★ Google reviews, directions, and social updates across platforms.</p>
+            <span class="badge prose-badge">Verified Google Business Profile • 4.9 ★</span>
+            <h2 class="contact-side-heading">Bhopal Pickup Coverage &amp; Online Profiles</h2>
+            <p class="contact-side-desc" style="text-align: justify;">
+              We provide doorstep pickups across Minal Residency, Ayodhya Bypass, MP Nagar, Arera Colony, Kolar Road, Bawadia Kalan, Shyamla Hills, Hoshangabad Road, Raja Bhoj Airport, Rani Kamlapati Station, and Bhopal Junction.
+            </p>
             <div class="contact-gmb-actions">
-              <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Google Directions</a>
-              <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Write a Review</a>
+              <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Google Maps Directions</a>
+              <a href="https://share.google/QNOc57c1OLOaUMtsv" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Read / Write Google Review ★</a>
             </div>
-            <h3 class="contact-social-heading">Social Media &amp; Justdial</h3>
+            <h3 class="contact-social-heading">Connect on Social Media &amp; Justdial</h3>
             <div class="social-row">
               <a href="https://www.instagram.com/bhopaljourney" target="_blank" rel="noopener noreferrer" class="btn btn-outline contact-social-btn">Instagram</a>
               <a href="https://www.facebook.com/bhopaljourney" target="_blank" rel="noopener noreferrer" class="btn btn-outline contact-social-btn">Facebook</a>
@@ -83,22 +94,34 @@ const contactImg = "/images/services-bhopal-airport-fleet.webp";
               <a href="https://www.justdial.com/Bhopal/Bhopal-Journey" target="_blank" rel="noopener noreferrer" class="btn btn-outline contact-social-btn">Justdial</a>
             </div>
           </div>
-          <p class="contact-hours-note">Open 24 Hours (Monday – Sunday) • Serving Bhopal Since 2023</p>
+          <p class="contact-hours-note">Open 24 Hours (Monday – Sunday) • Chauffeur-Driven Only • Serving Bhopal Since 2023</p>
         </div>
       </div>
     </div>
   </section>
 
   <script>
-    document.getElementById('contactForm')?.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = (document.getElementById('cName') as HTMLInputElement | null)?.value.trim() || '';
-      const email = (document.getElementById('cEmail') as HTMLInputElement | null)?.value.trim() || '';
-      const mobile = (document.getElementById('cMobile') as HTMLInputElement | null)?.value.trim() || '';
-      const service = (document.getElementById('cService') as HTMLSelectElement | null)?.value || '';
-      const msg = (document.getElementById('cMsg') as HTMLTextAreaElement | null)?.value.trim() || '';
-      const text = `Contact Page Inquiry - Bhopal Journey\nName: ${name}\nEmail: ${email}\nMobile: ${mobile}\nService: ${service}\nDetails: ${msg}`;
-      window.open(`https://wa.me/919238434963?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
-    });
+    const form = document.getElementById('contactForm');
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = (document.getElementById('cName') as HTMLInputElement | null)?.value.trim() || '';
+        const email = (document.getElementById('cEmail') as HTMLInputElement | null)?.value.trim() || '';
+        const mobile = (document.getElementById('cMobile') as HTMLInputElement | null)?.value.trim() || '';
+        const service = (document.getElementById('cService') as HTMLSelectElement | null)?.value || '';
+        const msg = (document.getElementById('cMsg') as HTMLTextAreaElement | null)?.value.trim() || '';
+
+        const lines = [
+          'Contact Page Inquiry - Bhopal Journey',
+          'Name: ' + name,
+          'Email: ' + email,
+          'Mobile: ' + mobile,
+          'Service: ' + service,
+          'Details: ' + msg
+        ];
+        const url = 'https://wa.me/919238434963?text=' + encodeURIComponent(lines.join('\n'));
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+    }
   </script>
 </BaseLayout>

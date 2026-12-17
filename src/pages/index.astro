@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const blogFiles = Object.values(import.meta.glob('./blog/*.md', { eager: true }));
 const fleet = [
   {
     name: "Swift Dzire / Honda Amaze",
@@ -88,10 +87,10 @@ const fleet = [
           <p style="margin:8px 0 0;font-size:0.8rem;color:#fb923c;letter-spacing:0.13em;font-weight:700;">EXPLORE • EXPERIENCE • ENJOY</p>
         </div>
 
-        <h1>Taxi Service in Bhopal | Trusted & Comfortable Rides</h1>
+        <h1>Taxi Service in Bhopal | Trusted &amp; Comfortable Rides</h1>
         <p>
-
-Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab services, outstation taxi bookings, and airport transfers with comfortable cars and experienced drivers. Enjoy affordable fares, timely pickups, and a smooth travel experience every time.        </p>
+          Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab services, outstation taxi bookings, and airport transfers with comfortable cars and experienced drivers. Enjoy affordable fares, timely pickups, and a smooth travel experience every time.
+        </p>
         <div class="hero-cta-row">
           <a href="tel:+919238434963" class="btn btn-accent">📞 Call +91 92384 34963</a>
           <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20need%20a%20Taxi%20Bhopal%20quote." target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp Booking</a>
@@ -102,7 +101,6 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
         <h2>Get Your Instant Trip Quote</h2>
         <form id="waForm" class="form-group">
           <input type="text" id="name" placeholder="Your Full Name" required autocomplete="name" />
-      
           <input type="tel" id="mobile" inputmode="tel" placeholder="Mobile / WhatsApp Number" required autocomplete="tel" />
           <textarea id="message" rows="3" placeholder="Tell us your travel date, destination & preferred car" required></textarea>
           <button type="submit" class="btn btn-accent" style="padding:13px;">Send Inquiry on WhatsApp</button>
@@ -115,7 +113,7 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
   <section class="section">
     <div class="container">
       <div class="section-head">
-        <h2>Why Families & Travelers Choose Bhopal Journey</h2>
+        <h2>Why Families &amp; Travelers Choose Bhopal Journey</h2>
         <p>Started in 2023 near Minal Residency, we keep car travel in Bhopal honest, punctual, and relaxed.</p>
       </div>
       <div class="grid-4">
@@ -147,8 +145,8 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
   <section class="section" id="fleet">
     <div class="container">
       <div class="section-head">
-        <h2>Our Taxi Bhopal Fleet & Rental Packages</h2>
-        <p>Pick the car that fits your group. Indicative chauffeur-driven rates (toll, parking & state tax extra as applicable).</p>
+        <h2>Our Taxi Bhopal Fleet &amp; Rental Packages</h2>
+        <p>Pick the car that fits your group. Indicative chauffeur-driven rates (toll, parking &amp; state tax extra as applicable).</p>
       </div>
 
       <div class="tabs" id="fleetTabs" aria-label="Filter Fleet by Category">
@@ -176,7 +174,7 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
                   href={`https://wa.me/919238434963?text=${encodeURIComponent(`Hello Bhopal Journey, I want to book ${car.name} (Taxi Bhopal).`)}`}
                   target="_blank" rel="noopener" class="btn btn-wa" style="font-size:0.82rem;padding:9px;"
                 >WhatsApp</a>
-                <button class="btn btn-outline quote-btn" data-car={car.name} style="font-size:0.82rem;padding:9px;">Select Quote</button>
+                <button type="button" class="btn btn-outline quote-btn" data-car={car.name} style="font-size:0.82rem;padding:9px;">Select Quote</button>
               </div>
             </div>
           </div>
@@ -185,7 +183,7 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
     </div>
   </section>
 
-  <!-- Google My Business Section (Verified Live Profile — No Fake Reviews) -->
+  <!-- Google My Business Section -->
   <section class="section" id="reviews">
     <div class="container">
       <div class="gmb-box">
@@ -216,7 +214,7 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
             </div>
             <div class="gmb-stat-card">
               <strong>Open 24 Hours</strong>
-              <span>Day & night dispatch across Bhopal, MP & all-India trips.</span>
+              <span>Day &amp; night dispatch across Bhopal, MP &amp; all-India trips.</span>
             </div>
             <div class="gmb-stat-card">
               <strong>Serving Since 2023</strong>
@@ -224,53 +222,15 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
             </div>
             <div class="gmb-stat-card">
               <strong>Chauffeur-Driven</strong>
-              <span>Clean AC sedans, Innova Crysta, decorated wedding cars & Tempo Travellers.</span>
+              <span>Clean AC sedans, Innova Crysta, decorated wedding cars &amp; Tempo Travellers.</span>
             </div>
           </div>
 
-          <!--
-            OPTIONAL LIVE AUTO-SYNC WIDGET SLOT:
-            Paste your Trustindex.io / Elfsight widget script below using Place ID: ChIJydQNxWdpfDkRzZh23fo0JYw
-          -->
           <div id="google-reviews-widget" class="gmb-live-note">
             <strong style="color:#fb923c;">Authentic Google Reviews Only:</strong>
             Tap <strong>"Read All 18 Google Reviews"</strong> to inspect real customer feedback directly on Google Maps.
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Latest Blog Guides -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head" style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;">
-        <div>
-          <h2>Bhopal Travel Guides & Blog</h2>
-          <p>Helpful highway routes, temple trip tips, and wedding car checklists.</p>
-        </div>
-        <a href="/blog" class="btn btn-outline">View All Posts →</a>
-      </div>
-
-      <div class="grid-3">
-        {blogFiles.map((post: any) => (
-          <a href={post.url} class="card">
-            {post.frontmatter.image && (
-              <img
-                src={post.frontmatter.image}
-                alt={post.frontmatter.imageAlt || `${post.frontmatter.title} - Bhopal Journey`}
-                title={post.frontmatter.imageTitle || post.frontmatter.title}
-                class="card-img"
-                loading="lazy"
-              />
-            )}
-            <div class="card-body">
-              <span style="font-size:0.8rem;color:#94a3b8;">{post.frontmatter.pubDate}</span>
-              <h3 style="margin-top:4px;">{post.frontmatter.title}</h3>
-              <p style="color:#94a3b8;font-size:0.9rem;margin-top:6px;">{post.frontmatter.description}</p>
-            </div>
-          </a>
-        ))}
       </div>
     </div>
   </section>
@@ -281,7 +241,7 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
       <div class="cta-banner">
         <div>
           <h2 style="font-size:1.55rem;margin-bottom:6px;">Ready to Book Your Next Taxi Bhopal Ride?</h2>
-          <p style="color:#cbd5e1;font-size:0.95rem;">Call +91 92384 34963 or message us on WhatsApp for transparent -trip and wedding car packages.</p>
+          <p style="color:#cbd5e1;font-size:0.95rem;">Call +91 92384 34963 or message us on WhatsApp for transparent trip and wedding car packages.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
           <a href="tel:+919238434963" class="btn btn-accent">Call Now</a>
@@ -292,14 +252,17 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
   </section>
 
   <script>
-    document.querySelectorAll('#fleetTabs .tab-btn').forEach((btn) => {
+    const tabButtons = Array.from(document.querySelectorAll('#fleetTabs .tab-btn'));
+    const fleetCards = Array.from(document.querySelectorAll('.fleet-item')) as HTMLElement[];
+
+    tabButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('#fleetTabs .tab-btn').forEach((b) => b.classList.remove('active'));
+        tabButtons.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.getAttribute('data-filter');
-        document.querySelectorAll('.fleet-item').forEach((card) => {
+        fleetCards.forEach((card) => {
           const cat = card.getAttribute('data-category');
-          (card as HTMLElement).style.display = (filter === 'all' || cat === filter) ? 'block' : 'none';
+          card.style.display = (filter === 'all' || cat === filter) ? 'block' : 'none';
         });
       });
     });
@@ -307,7 +270,7 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
     document.querySelectorAll('.quote-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         const car = btn.getAttribute('data-car');
-        const msg = document.getElementById('message') as HTMLTextAreaElement;
+        const msg = document.getElementById('message') as HTMLTextAreaElement | null;
         if (msg) msg.value = `I would like a Taxi Bhopal quote for ${car} (Chauffeur-Driven).`;
         document.getElementById('inquiry')?.scrollIntoView({ behavior: 'smooth' });
       });
@@ -316,11 +279,10 @@ Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab s
     document.getElementById('waForm')?.addEventListener('submit', (e) => {
       e.preventDefault();
       const name = (document.getElementById('name') as HTMLInputElement).value;
-      
       const mobile = (document.getElementById('mobile') as HTMLInputElement).value;
       const message = (document.getElementById('message') as HTMLTextAreaElement).value;
-      const text = `New Taxi Bhopal Inquiry - Bhopal Journey%0AName: ${name}%0AMobile: ${mobile}%0AMessage: ${message}`;
-      window.open(`https://wa.me/919238434963?text=${text}`, '_blank');
+      const text = `New Taxi Bhopal Inquiry - Bhopal Journey%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(mobile)}%0AMessage: ${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/919238434963?text=${text}`, '_blank', 'noopener');
     });
   </script>
 </BaseLayout>

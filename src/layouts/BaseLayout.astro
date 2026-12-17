@@ -126,7 +126,6 @@ const faqSchema = faqItems.length > 0
   <link rel="icon" type="image/webp" href="/favicon.webp" />
   <link rel="sitemap" href="/sitemap-index.xml" />
 
-  <!-- Open Graph / WhatsApp & Facebook Preview -->
   <meta property="og:locale" content="en_IN" />
   <meta property="og:site_name" content="Bhopal Journey" />
   <meta property="og:type" content={isBlog ? "article" : "website"} />
@@ -135,7 +134,6 @@ const faqSchema = faqItems.length > 0
   <meta property="og:image" content={absoluteImage} />
   <meta property="og:url" content={canonicalURL} />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={pageTitle} />
   <meta name="twitter:description" content={pageDescription} />
@@ -207,9 +205,9 @@ const faqSchema = faqItems.length > 0
         <li><a href="/about">About</a></li>
         <li><a href="/services">Services</a></li>
         <li class="dropdown">
-          <a href="/blog">Blog ▾</a>
+          <a href="/travelogue">blog▾</a>
           <div class="dropdown-menu">
-            <a href="/blog">All Travel Guides</a>
+            <a href="/travelogue">All Travel Guides</a>
             <a href="/blog/bhopal-to-ujjain-taxi-guide">Bhopal to Ujjain Taxi Guide</a>
             <a href="/blog/wedding-car-rental-bhopal">Wedding Car Rental Bhopal</a>
           </div>
@@ -252,7 +250,7 @@ const faqSchema = faqItems.length > 0
     <a href="/#fleet" class="nav-item">Fleet & Packages</a>
     <a href="/about" class="nav-item">About Us (Since 2023)</a>
     <a href="/services" class="nav-item">Services</a>
-    <a href="/blog" class="nav-item">Travel Blog</a>
+    <a href="/travelogue" class="nav-item">Travel Blog</a>
     <a href="/blog/bhopal-to-ujjain-taxi-guide" class="nav-item drawer-sub-item">↳ Bhopal to Ujjain Guide</a>
     <a href="/blog/wedding-car-rental-bhopal" class="nav-item drawer-sub-item">↳ Wedding Car Rental</a>
     <a href="/faq" class="nav-item">FAQ</a>
@@ -275,7 +273,7 @@ const faqSchema = faqItems.length > 0
       <div class="container">
         <article class="prose">
           <p class="prose-breadcrumb">
-            <a href="/">Home</a> / <a href="/blog">Blog</a>
+            <a href="/">Home</a> / <a href="/travelogue">Blog</a>
           </p>
           <h1>{pageTitle}</h1>
           {frontmatter?.pubDate && (
@@ -337,7 +335,7 @@ const faqSchema = faqItems.length > 0
             <li><a href="/#fleet">Fleet & Packages</a></li>
             <li><a href="/about">About Us (Since 2023)</a></li>
             <li><a href="/services">Our Services</a></li>
-            <li><a href="/blog">Travel Blog</a></li>
+            <li><a href="/travelogue">Travel Blog</a></li>
             <li><a href="/faq">FAQ</a></li>
             <li><a href="/contact">Contact Us</a></li>
           </ul>

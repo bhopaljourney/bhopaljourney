@@ -1,0 +1,170 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const allPosts = Object.values(import.meta.glob('./blog/*.md', { eager: true })) as any[];
+
+// Latest post ko sabse upar rakhne ke liye sorting
+const sortedPosts = allPosts
+  .map((post, idx) => ({ post, idx }))
+  .sort((a, b) => {
+    const timeA = new Date(a.post.frontmatter?.pubDate || 0).getTime();
+    const timeB = new Date(b.post.frontmatter?.pubDate || 0).getTime();
+
+    if (timeB !== timeA) return timeB - timeA;
+
+    const orderA = Number(a.post.frontmatter?.featuredOrder || 0);
+    const orderB = Number(b.post.frontmatter?.featuredOrder || 0);
+    if (orderB !== orderA) return orderB - orderA;
+
+    return b.idx - a.idx;
+  })
+  .map((item) => item.post);
+
+const pageSize = 6;
+const totalPosts = sortedPosts.length;
+const totalPages = Math.max(1, Math.ceil(totalPosts / pageSize));
+const initialPosts = sortedPosts.slice(0, pageSize);
+
+const formatDate = (dateStr?: string) => {
+  if (!dateStr) return '';
+  return dateStr.split('T')[0];
+};
+---
+
+<BaseLayout
+  title="Taxi Bhopal Travelogue & Route Guides | Bhopal Journey"
+  description="Read Bhopal travel guides, Bhopal to Ujjain highway route tips, and wedding car rental advice written by the Bhopal Journey team."
+  keywords="bhopal travel blog, taxi bhopal guides, bhopal to ujjain taxi guide, wedding car rental tips bhopal, madhya pradesh road trips"
+  lang="en-IN"
+  image="/images/blog-bhopal-to-ujjain-highway.webp"
+>
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Bhopal Journey Travelogue</h1>
+        <p>
+          Practical guides written for families and travelers starting their journey from Bhopal.
+          <span id="page-counter" style="display:block;font-size:0.88rem;color:#94a3b8;margin-top:4px;">
+            Showing 1–{Math.min(pageSize, totalPosts)} of {totalPosts} guides (Page 1 of {totalPages})
+          </span>
+        </p>
+      </div>
+
+      <div id="travelogue-grid" class="grid-3">
+        {sortedPosts.map((post: any, index: number) => (
+          <a
+            href={post.url}
+            class="card travelogue-card"
+            data-index={index}
+            style={index >= pageSize ? 'display:none;' : undefined}
+          >
+            {post.frontmatter.image && (
+              <img
+                src={post.frontmatter.image}
+                alt={post.frontmatter.imageAlt || `${post.frontmatter.title} - Bhopal Journey`}
+                title={post.frontmatter.imageTitle || post.frontmatter.title}
+                class="card-img"
+                loading="lazy"
+              />
+            )}
+            <div class="card-body">
+              <span style="font-size:0.8rem;color:#94a3b8;">{formatDate(post.frontmatter.pubDate)}</span>
+              <h3 style="margin-top:4px;">{post.frontmatter.title}</h3>
+              <p style="color:#94a3b8;font-size:0.9rem;margin-top:6px;">{post.frontmatter.description}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      {totalPages > 1 && (
+        <nav
+          id="travelogue-pagination"
+          aria-label="Travelogue pagination"
+          style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:2.5rem;"
+        >
+          <button id="prev-page-btn" type="button" class="btn btn-outline" disabled style="opacity:0.45;">
+            ← Previous 6
+          </button>
+
+          <div id="page-numbers" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">
+            {Array.from({ length: totalPages }, (_, i) => i + 1).map((num) => (
+              <button
+                type="button"
+                data-page={num}
+                class={num === 1 ? 'btn btn-accent page-num-btn' : 'btn btn-outline page-num-btn'}
+                style="min-width:42px;text-align:center;padding:8px 12px;"
+              >
+                {num}
+              </button>
+            ))}
+          </div>
+
+          <button id="next-page-btn" type="button" class="btn btn-accent">
+            Next 6 →
+          </button>
+        </nav>
+      )}
+    </div>
+  </section>
+
+  <script define:vars={{ pageSize, totalPosts, totalPages }}>
+    let currentPage = 1;
+    const cards = Array.from(document.querySelectorAll('.travelogue-card'));
+    const prevBtn = document.getElementById('prev-page-btn');
+    const nextBtn = document.getElementById('next-page-btn');
+    const numBtns = Array.from(document.querySelectorAll('.page-num-btn'));
+    const counter = document.getElementById('page-counter');
+
+    function renderPage(page) {
+      currentPage = Math.min(Math.max(1, page), totalPages);
+      const start = (currentPage - 1) * pageSize;
+      const end = Math.min(start + pageSize, totalPosts);
+
+      cards.forEach((card, idx) => {
+        card.style.display = idx >= start && idx < end ? '' : 'none';
+      });
+
+      if (counter) {
+        counter.textContent = `Showing ${start + 1}–${end} of ${totalPosts} guides (Page ${currentPage} of ${totalPages})`;
+      }
+
+      if (prevBtn) {
+        prevBtn.disabled = currentPage === 1;
+        prevBtn.style.opacity = currentPage === 1 ? '0.45' : '1';
+      }
+
+      if (nextBtn) {
+        nextBtn.disabled = currentPage === totalPages;
+        nextBtn.style.opacity = currentPage === totalPages ? '0.45' : '1';
+      }
+
+      numBtns.forEach((btn) => {
+        const p = Number(btn.dataset.page);
+        if (p === currentPage) {
+          btn.classList.remove('btn-outline');
+          btn.classList.add('btn-accent');
+        } else {
+          btn.classList.remove('btn-accent');
+          btn.classList.add('btn-outline');
+        }
+      });
+    }
+
+    prevBtn?.addEventListener('click', () => {
+      renderPage(currentPage - 1);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    nextBtn?.addEventListener('click', () => {
+      renderPage(currentPage + 1);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    numBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        renderPage(Number(btn.dataset.page));
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  </script>
+</BaseLayout>

@@ -1,41 +1,159 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-const servicesImg = "/images/services-bhopal-airport-fleet.webp";
+
+const serviceList = [
+  {
+    badge: "City & Sightseeing",
+    title: "Bhopal Local Sightseeing & Hourly Cab Packages",
+    desc: "Need a clean car for half-day work, hospital visits, shopping, or relaxed sightseeing around Bhopal? Book flexible 8 Hr / 80 Km or 12 Hr / 120 Km chauffeur-driven packages—or point-to-point local drops depending on route availability.",
+    points: [
+      { label: "Sightseeing Coverage", value: "Bhojtal, Van Vihar, Tribal Museum & Kerwa" },
+      { label: "Dedicated Chauffeur", value: "Waits outside every stop, no rush" },
+      { label: "Available Cars", value: "Dzire, Amaze, Ertiga & Innova Crysta" }
+    ],
+    ctaText: "Book Local Cab",
+    waMsg: "Hello Bhopal Journey, I want to book a Bhopal local taxi package."
+  },
+  {
+    badge: "Round-Trip & Select One-Way",
+    title: "Madhya Pradesh & All-India Outstation Taxi",
+    desc: "Plan family temple trips, weekend hill-station breaks, or multi-city tours from Bhopal with experienced highway drivers. While dedicated round-trip packages are our core specialty, one-way drops are also available on select routes subject to route and vehicle availability.",
+    points: [
+      { label: "Popular Routes", value: "Ujjain, Omkareshwar, Pachmarhi & Sanchi" },
+      { label: "Transparent Billing", value: "Clear per-km rate + actual toll/parking" },
+      { label: "One-Way Check", value: "Available on select routes — call to confirm" }
+    ],
+    ctaText: "Get Outstation Quote",
+    waMsg: "Hello Bhopal Journey, I need an outstation taxi quote from Bhopal."
+  },
+  {
+    badge: "Shaadi & VIP Fleet",
+    title: "Decorated Wedding & Event Car Rental in Bhopal",
+    desc: "Make baraat entries, bridal pickups, and guest logistics effortless with well-kept luxury cars and uniformed chauffeurs. Choose fresh marigold and rose floral decoration or sleek ribbon styling.",
+    points: [
+      { label: "VIP & Bridal Cars", value: "Fortuner, Audi, BMW & Mercedes" },
+      { label: "Guest Shuttles", value: "Innova Crysta, Ertiga & Tempo Traveller" },
+      { label: "Venue Coverage", value: "All Bhopal marriage gardens & hotels" }
+    ],
+    ctaText: "Book Wedding Car",
+    waMsg: "Hello Bhopal Journey, I want to inquire about decorated wedding car rental in Bhopal."
+  },
+  {
+    badge: "Airport, Station & Business",
+    title: "Raja Bhoj Airport Transfers & Corporate Mobility",
+    desc: "Count on on-time pickups and drops for Raja Bhoj Airport (BHO), Rani Kamlapati Railway Station, Bhopal Junction, and full-day executive meetings across the city.",
+    points: [
+      { label: "Flight & Train Timing", value: "24/7 early-morning & late-night pickups" },
+      { label: "Executive Comfort", value: "Clean, odor-free AC sedans & SUVs" },
+      { label: "Local Dispatch", value: "Minal Residency, Ayodhya Bypass base" }
+    ],
+    ctaText: "Book Airport / Corporate Ride",
+    waMsg: "Hello Bhopal Journey, I need an airport transfer or corporate cab in Bhopal."
+  }
+];
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "AutoRental",
+  "name": "Bhopal Journey",
+  "url": "https://bhopaljourney.com/services",
+  "telephone": "+91-92384-34963",
+  "email": "Info.bhopaljourney@gmail.com",
+  "foundingDate": "2023",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Raj Business Park 3, Minal Residency",
+    "addressLocality": "Bhopal",
+    "addressRegion": "Madhya Pradesh",
+    "postalCode": "462023",
+    "addressCountry": "IN"
+  },
+  "areaServed": ["Bhopal", "Ujjain", "Indore", "Omkareshwar", "Pachmarhi", "Sanchi", "Madhya Pradesh", "India"],
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  }
+};
 ---
 
 <BaseLayout
-  title="Taxi Bhopal Services | Local, Outstation & Wedding Cars — Bhopal Journey"
-  description="Book chauffeur-driven Taxi Bhopal packages for local sightseeing, MP & all-India round trips, corporate mobility, airport pickups, and decorated wedding cars."
-  keywords="taxi bhopal services, bhopal local sightseeing taxi, bhopal outstation round trip car, decorated wedding cars bhopal, raja bhoj airport taxi bhopal, corporate car rental bhopal"
+  title="Bhopal Journey Services | Bhopal Taxi, Outstation & Wedding Cars"
+  description="Explore chauffeur-driven taxi services in Bhopal by Bhopal Journey (Est. 2023): local packages, MP & All-India round trips, route-dependent one-way drops, airport transfers & decorated wedding cars."
+  keywords="Bhopal Journey services, Bhopal taxi, taxi service in Bhopal, Bhopal local cab package, outstation taxi Bhopal, one way taxi Bhopal, wedding car rental Bhopal, Raja Bhoj airport taxi Bhopal"
   lang="en-IN"
-  image={servicesImg}
+  image="/images/services-bhopal-airport-fleet.webp"
 >
-  <div class="container">
-    <article class="prose">
-      <span class="badge prose-badge">Chauffeur-Driven Packages</span>
-      <h1>Our Taxi Bhopal &amp; Car Rental Services</h1>
-      <img
-        src={servicesImg}
-        alt="Bhopal Journey Chauffeur-Driven Sedan and Innova Fleet Outside Airport Terminal - Taxi Bhopal"
-        title="Bhopal Journey Taxi Bhopal Fleet — Airport, Local, Outstation &amp; Wedding Services"
-        class="featured-img"
-        width="800"
-        height="450"
-        loading="eager"
-        decoding="sync"
-        fetchpriority="high"
-      />
-      <h2>1. Bhopal Local Sightseeing &amp; City Packages</h2>
-      <p>Book an 8 Hr / 80 Km or 12 Hr / 120 Km chauffeur-driven package for business meetings, hospital visits, shopping, or relaxed sightseeing around Bhojtal (Upper Lake), Tribal Museum, Van Vihar, and Sanchi.</p>
+  <script type="application/ld+json" set:html={JSON.stringify(localBusinessSchema)} />
 
-      <h2>2. Madhya Pradesh &amp; All-India Round Trips</h2>
-      <p>Travel comfortably from Bhopal to Ujjain Mahakal, Omkareshwar, Pachmarhi, Indore, Jabalpur, Kanha, Khajuraho, and pan-India destinations with highway-experienced drivers.</p>
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge prose-badge">Serving Bhopal Since 2023 • 100% Chauffeur-Driven</span>
+        <h1>Taxi Services in Bhopal — Local, Outstation &amp; Wedding Fleet</h1>
+        <p class="service-intro">
+          At <strong>Bhopal Journey</strong>, every ride is handled by a polite, route-experienced local driver in a clean, inspected AC vehicle. Whether you need an hourly city cab, a multi-day Madhya Pradesh round trip, a route-based one-way drop, or a decorated wedding car, we keep pricing clear and pickups punctual.
+        </p>
+      </div>
 
-      <h2>3. Decorated Wedding &amp; VIP Event Cars</h2>
-      <p>Arrive in style with fresh-flower or ribbon-decorated Fortuner, Audi, BMW, and Mercedes sedans. We also coordinate Innova Crysta and 12/17-seater Tempo Travellers for baraat and wedding guests across Bhopal.</p>
+      <!-- Quick Availability Banner -->
+      <div class="cta-banner" style="margin-bottom: 28px;">
+        <div>
+          <h2 class="cta-heading">Round-Trip Specialists • Select One-Way Routes Available</h2>
+          <p class="cta-sub">Both local drops and outstation one-way bookings depend on route &amp; fleet schedule — call or WhatsApp to confirm instantly.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="tel:+919238434963" class="btn btn-accent">Call +91 92384 34963</a>
+          <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20want%20to%20check%20taxi%20availability." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Dispatch</a>
+        </div>
+      </div>
 
-      <h2>4. Corporate &amp; Airport Pickups</h2>
-      <p>Punctual chauffeur-driven cars for Raja Bhoj Airport pickups, client visits, and multi-day executive schedules in Bhopal.</p>
-    </article>
-  </div>
-</BaseLayout>
+      <!-- 4 Service Cards -->
+      <div class="grid-2" style="margin-bottom: 28px;">
+        {serviceList.map((srv) => (
+          <article class="feature-card service-card">
+            <div>
+              <span class="badge">{srv.badge}</span>
+              <h2 class="service-card-title">{srv.title}</h2>
+              <p class="service-card-desc">{srv.desc}</p>
+              <ul class="rate-list">
+                {srv.points.map((pt) => (
+                  <li>
+                    <span>{pt.label}</span>
+                    <strong>{pt.value}</strong>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a
+                href={`https://wa.me/919238434963?text=${encodeURIComponent(srv.waMsg)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-wa card-action-btn"
+              >
+                {srv.ctaText}
+              </a>
+              <a href="/#fleet" class="btn btn-outline card-action-btn">View Cars &amp; Rates</a>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <!-- Round-Trip & One-Way Policy Breakdown -->
+      <div class="feature-card policy-card" style="margin-bottom: 28px; border-color: var(--border-strong);">
+        <h2 style="font-size:1.45rem;margin-bottom:16px;">How Round-Trip &amp; One-Way Bookings Work at Bhopal Journey</h2>
+        <div class="grid-3">
+          <div>
+            <h3 style="color:var(--accent-soft);">1. Dedicated Round Trips (Primary)</h3>
+            <p class="policy-copy">Ideal for temple darshan, family vacations, weddings, and multi-stop business tours. Your chauffeur stays with your group from Bhopal pickup until safe return.</p>
+          </div>
+          <div>
+            <h3 style="color:var(--accent-soft);">2. Route-Dependent One-Way Drops</h3>
+            <p class="policy-copy">Need a single-side drop within Bhopal or to an outstation city like Indore, Ujjain, or nearby hubs? One-way availability depends on the specific route and date—message us for quick confirmation.</p>
+          </div>
+          <div>
+            <h3 style="color:var(--accent-soft);">3. Honest, Upfront Fare Breakup</h3>
+            <p class="policy-copy">Before your trip starts, we share the exact vehicle
