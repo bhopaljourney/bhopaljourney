@@ -453,3 +453,10 @@ body.drawer-open { overflow: hidden; }
 }
 .gmb-stat-card strong { display: block; color: #ffffff; font-size: 1.05rem; margin-bottom: 4px; }
 .gmb-stat-card span { color: var(--muted); font-size: 0.86rem; line-height: 1.45; display: block; }
+
+@supports (content-visibility: auto) {
+  .section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 600px;
+  }
+}
