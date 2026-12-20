@@ -202,10 +202,27 @@ const faqSchema = faqItems.length > 0
       <ul class="nav-links">
         <li><a href="/">Home</a></li>
         <li><a href="/#fleet">Fleet</a></li>
+        <li class="dropdown">
+          <a href="/services#bhopal-areas">Areas ▾</a>
+          <div class="dropdown-menu dropdown-areas">
+            <a href="/taxi-in/mp-nagar/">Taxi in MP Nagar</a>
+            <a href="/taxi-in/arera-colony/">Taxi in Arera Colony</a>
+            <a href="/taxi-in/kolar-road/">Taxi in Kolar Road</a>
+            <a href="/taxi-in/minal-residency/">Taxi in Minal Residency</a>
+            <a href="/taxi-in/ayodhya-bypass-anand-nagar/">Ayodhya Bypass &amp; Anand Nagar</a>
+            <a href="/taxi-in/berkheda-bhel/">Berkheda &amp; BHEL</a>
+            <a href="/taxi-in/shahpura-gulmohar/">Shahpura &amp; Gulmohar</a>
+            <a href="/taxi-in/hoshangabad-road/">Hoshangabad Road &amp; Misrod</a>
+            <a href="/taxi-in/habibganj-rani-kamlapati/">Habibganj / Rani Kamlapati Station</a>
+            <a href="/taxi-in/bhopal-junction-hamidia-road/">Bhopal Junction Station</a>
+            <a href="/taxi-in/airport-lalghati/">Raja Bhoj Airport &amp; Lalghati</a>
+            <a href="/services#bhopal-areas" class="dropdown-all-link">View All 21 Bhopal Areas →</a>
+          </div>
+        </li>
         <li><a href="/about">About</a></li>
         <li><a href="/services">Services</a></li>
         <li class="dropdown">
-          <a href="/travelogue">blog▾</a>
+          <a href="/travelogue">Travel Blog ▾</a>
           <div class="dropdown-menu">
             <a href="/travelogue">All Travel Guides</a>
             <a href="/blog/bhopal-to-ujjain-taxi-guide">Bhopal to Ujjain Taxi Guide</a>
@@ -238,7 +255,7 @@ const faqSchema = faqItems.length > 0
           class="brand-logo-img drawer-logo-img"
           width="38"
           height="38"
-          loading="lazy"
+          loading="eager"
           decoding="async"
         />
         <span class="brand-title drawer-brand-title">BHOPAL<span>JOURNEY</span></span>
@@ -248,6 +265,11 @@ const faqSchema = faqItems.length > 0
 
     <a href="/" class="nav-item">Home</a>
     <a href="/#fleet" class="nav-item">Fleet & Packages</a>
+    <a href="/services#bhopal-areas" class="nav-item">Bhopal Service Areas (21)</a>
+    <a href="/taxi-in/mp-nagar/" class="nav-item drawer-sub-item">↳ MP Nagar &amp; Arera Colony</a>
+    <a href="/taxi-in/minal-residency/" class="nav-item drawer-sub-item">↳ Minal Residency &amp; Ayodhya Bypass</a>
+    <a href="/taxi-in/kolar-road/" class="nav-item drawer-sub-item">↳ Kolar Road &amp; Shahpura</a>
+    <a href="/taxi-in/airport-lalghati/" class="nav-item drawer-sub-item">↳ Raja Bhoj Airport &amp; Stations</a>
     <a href="/about" class="nav-item">About Us (Since 2023)</a>
     <a href="/services" class="nav-item">Services</a>
     <a href="/travelogue" class="nav-item">Travel Blog</a>
@@ -260,10 +282,10 @@ const faqSchema = faqItems.length > 0
     <div class="drawer-social-wrap">
       <p class="drawer-social-label">Connect with Bhopal Journey:</p>
       <div class="social-row">
-        <a href={instagramUrl} target="_blank" rel="noopener noreferrer" class="social-icon ig" title="Instagram">IG</a>
-        <a href={facebookUrl} target="_blank" rel="noopener noreferrer" class="social-icon fb" title="Facebook">FB</a>
-        <a href={youtubeUrl} target="_blank" rel="noopener noreferrer" class="social-icon yt" title="YouTube">YT</a>
-        <a href={justdialUrl} target="_blank" rel="noopener noreferrer" class="social-icon jd" title="Justdial">Jd</a>
+        <a href={instagramUrl} target="_blank" rel="noopener noreferrer" class="social-icon ig" aria-label="Instagram" title="Instagram">IG</a>
+        <a href={facebookUrl} target="_blank" rel="noopener noreferrer" class="social-icon fb" aria-label="Facebook" title="Facebook">FB</a>
+        <a href={youtubeUrl} target="_blank" rel="noopener noreferrer" class="social-icon yt" aria-label="YouTube" title="YouTube">YT</a>
+        <a href={justdialUrl} target="_blank" rel="noopener noreferrer" class="social-icon jd" aria-label="Justdial" title="Justdial">Jd</a>
       </div>
     </div>
   </nav>
@@ -329,7 +351,7 @@ const faqSchema = faqItems.length > 0
         </div>
 
         <div>
-          <h2 class="footer-heading">Quick Links</h2>
+          <p class="footer-heading">Quick Links</p>
           <ul>
             <li><a href="/">Home</a></li>
             <li><a href="/#fleet">Fleet & Packages</a></li>
@@ -342,7 +364,40 @@ const faqSchema = faqItems.length > 0
         </div>
 
         <div>
-          <h2 class="footer-heading">Contact & Follow Us</h2>
+          <p class="footer-heading">Service Areas in Bhopal</p>
+          <ul>
+            <li><a href="/taxi-in/mp-nagar/">Taxi in MP Nagar</a></li>
+            <li><a href="/taxi-in/arera-colony/">Taxi in Arera Colony</a></li>
+            <li><a href="/taxi-in/kolar-road/">Taxi in Kolar Road</a></li>
+            <li><a href="/taxi-in/danish-kunj-chuna-bhatti/">Danish Kunj &amp; Chuna Bhatti</a></li>
+            <li><a href="/taxi-in/minal-residency/">Taxi in Minal Residency</a></li>
+            <li><a href="/taxi-in/ayodhya-bypass-anand-nagar/">Ayodhya Bypass &amp; Anand Nagar</a></li>
+            <li><a href="/taxi-in/berkheda-bhel/">Berkheda &amp; BHEL</a></li>
+            <li><a href="/taxi-in/aiims-saket-nagar-govindpura/">AIIMS, Saket Nagar &amp; Govindpura</a></li>
+            <li><a href="/taxi-in/ashoka-garden/">Ashoka Garden</a></li>
+            <li><a href="/taxi-in/semra-kalan/">Semra Kalan</a></li>
+            <li><a href="/taxi-in/karond-chouraha/">Karond Chouraha</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading">More Bhopal Locations</p>
+          <ul>
+            <li><a href="/taxi-in/shahpura-gulmohar/">Shahpura &amp; Gulmohar</a></li>
+            <li><a href="/taxi-in/hoshangabad-road/">Hoshangabad Road &amp; Misrod</a></li>
+            <li><a href="/taxi-in/new-market-tt-nagar/">New Market &amp; TT Nagar</a></li>
+            <li><a href="/taxi-in/neelbad-ratibad-bhadbhada/">Neelbad, Ratibad &amp; Bhadbhada</a></li>
+            <li><a href="/taxi-in/kohefiza-idgah-hills/">Kohefiza &amp; Idgah Hills</a></li>
+            <li><a href="/taxi-in/bairagarh-sant-hirdaram-nagar/">Bairagarh</a></li>
+            <li><a href="/taxi-in/gandhi-nagar-bhopal/">Gandhi Nagar &amp; Airport Road</a></li>
+            <li><a href="/taxi-in/habibganj-rani-kamlapati/">Habibganj / Rani Kamlapati</a></li>
+            <li><a href="/taxi-in/bhopal-junction-hamidia-road/">Bhopal Junction Station</a></li>
+            <li><a href="/taxi-in/airport-lalghati/">Raja Bhoj Airport Taxi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading">Contact & Follow Us</p>
           <ul>
             <li>Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, MP 462041</li>
             <li>Phone: <a href={phoneTel} class="footer-phone-link">{phoneDisplay}</a></li>
@@ -350,10 +405,10 @@ const faqSchema = faqItems.length > 0
             <li><a href={gmbUrl} target="_blank" rel="noopener noreferrer" class="footer-gmb-link">★ Google Business Profile (4.9/5)</a></li>
           </ul>
           <div class="social-row footer-social-row">
-            <a href={instagramUrl} target="_blank" rel="noopener noreferrer" class="social-icon ig" title="Bhopal Journey Instagram">IG</a>
-            <a href={facebookUrl} target="_blank" rel="noopener noreferrer" class="social-icon fb" title="Bhopal Journey Facebook">FB</a>
-            <a href={youtubeUrl} target="_blank" rel="noopener noreferrer" class="social-icon yt" title="Bhopal Journey YouTube">YT</a>
-            <a href={justdialUrl} target="_blank" rel="noopener noreferrer" class="social-icon jd" title="Bhopal Journey Justdial">Jd</a>
+            <a href={instagramUrl} target="_blank" rel="noopener noreferrer" class="social-icon ig" aria-label="Instagram" title="Bhopal Journey Instagram">IG</a>
+            <a href={facebookUrl} target="_blank" rel="noopener noreferrer" class="social-icon fb" aria-label="Facebook" title="Bhopal Journey Facebook">FB</a>
+            <a href={youtubeUrl} target="_blank" rel="noopener noreferrer" class="social-icon yt" aria-label="YouTube" title="Bhopal Journey YouTube">YT</a>
+            <a href={justdialUrl} target="_blank" rel="noopener noreferrer" class="social-icon jd" aria-label="Justdial" title="Bhopal Journey Justdial">Jd</a>
           </div>
         </div>
       </div>
@@ -370,13 +425,13 @@ const faqSchema = faqItems.length > 0
     <a href="/#inquiry" class="btn btn-outline">Get Quote</a>
   </div>
 
-  <script>
+  <script is:inline>
     const openBtn = document.getElementById('openDrawer');
     const closeBtn = document.getElementById('closeDrawer');
     const drawer = document.getElementById('mobileDrawer');
     const backdrop = document.getElementById('drawerBackdrop');
 
-    function toggleDrawer(show: boolean) {
+    function toggleDrawer(show) {
       drawer?.classList.toggle('open', show);
       backdrop?.classList.toggle('open', show);
       document.body.classList.toggle('drawer-open', show);

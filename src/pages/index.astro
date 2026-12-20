@@ -10,7 +10,7 @@ const fleet = [
     alt: "Swift Dzire and Honda Amaze Sedan Taxi Bhopal by Bhopal Journey",
     title: "Book Swift Dzire or Honda Amaze Sedan — Bhopal Journey Taxi Bhopal",
     local: "₹1,800 (8 Hr / 80 Km)",
-    outstation: "₹11/km ( Trip)",
+    outstation: "₹11/km (Round Trip)",
     wedding: "₹4,500+ (Decorated)"
   },
   {
@@ -21,7 +21,7 @@ const fleet = [
     alt: "Maruti Ertiga 7 Seater Family Taxi Bhopal for Outstation Trips - Bhopal Journey",
     title: "Book Maruti Ertiga 7-Seater Taxi Bhopal — Bhopal Journey",
     local: "₹2,400 (8 Hr / 80 Km)",
-    outstation: "₹14/km ( Trip)",
+    outstation: "₹14/km (Round Trip)",
     wedding: "₹5,500+ (Decorated)"
   },
   {
@@ -32,7 +32,7 @@ const fleet = [
     alt: "Toyota Innova Crysta Chauffeur-Driven Car Rental in Bhopal - Bhopal Journey",
     title: "Hire Toyota Innova Crysta in Bhopal — Bhopal Journey Taxi Bhopal",
     local: "₹3,200 (8 Hr / 80 Km)",
-    outstation: "₹18/km ( Trip)",
+    outstation: "₹18/km (Round Trip)",
     wedding: "₹7,500+ (Decorated)"
   },
   {
@@ -43,7 +43,7 @@ const fleet = [
     alt: "Toyota Fortuner Decorated Wedding and VIP Car Rental Bhopal - Bhopal Journey",
     title: "Book Toyota Fortuner Wedding Car in Bhopal — Bhopal Journey",
     local: "₹6,500 (8 Hr / 80 Km)",
-    outstation: "₹32/km ( Trip)",
+    outstation: "₹32/km (Round Trip)",
     wedding: "₹12,000+ (Decorated)"
   },
   {
@@ -65,7 +65,7 @@ const fleet = [
     alt: "12 and 17 Seater AC Tempo Traveller Rental in Bhopal - Bhopal Journey",
     title: "Book Tempo Traveller for Group Tours in Bhopal — Bhopal Journey",
     local: "₹4,500 (8 Hr / 80 Km)",
-    outstation: "₹24/km ( Trip)",
+    outstation: "₹24/km (Round Trip)",
     wedding: "₹8,500+ (Baraat/Guests)"
   }
 ];
@@ -235,6 +235,31 @@ const fleet = [
     </div>
   </section>
 
+  <!-- Top Service Areas in Bhopal -->
+  <section class="section" id="areas">
+    <div class="container">
+      <div class="section-head">
+        <h2>Doorstep Taxi Pickup Across Bhopal</h2>
+        <p>24/7 chauffeur-driven cab service available across all major Bhopal localities, railway stations, and Raja Bhoj Airport.</p>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
+        <a href="/taxi-in/mp-nagar/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Taxi in MP Nagar</a>
+        <a href="/taxi-in/arera-colony/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Taxi in Arera Colony</a>
+        <a href="/taxi-in/kolar-road/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Taxi in Kolar Road</a>
+        <a href="/taxi-in/minal-residency/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Taxi in Minal Residency</a>
+        <a href="/taxi-in/ayodhya-bypass-anand-nagar/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Ayodhya Bypass &amp; Anand Nagar</a>
+        <a href="/taxi-in/berkheda-bhel/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Berkheda &amp; BHEL</a>
+        <a href="/taxi-in/shahpura-gulmohar/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Shahpura &amp; Gulmohar</a>
+        <a href="/taxi-in/hoshangabad-road/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Hoshangabad Road &amp; Misrod</a>
+        <a href="/taxi-in/habibganj-rani-kamlapati/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Habibganj / Rani Kamlapati Station</a>
+        <a href="/taxi-in/bhopal-junction-hamidia-road/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Bhopal Junction Station</a>
+        <a href="/taxi-in/airport-lalghati/" class="btn btn-outline" style="font-size:0.86rem;padding:8px 14px;">Raja Bhoj Airport &amp; Lalghati</a>
+        <a href="/services#bhopal-areas" class="btn btn-accent" style="font-size:0.86rem;padding:8px 14px;">View All 21 Bhopal Areas →</a>
+      </div>
+    </div>
+  </section>
+
   <!-- Bottom CTA -->
   <section class="section" style="padding-top:10px;">
     <div class="container">
@@ -251,9 +276,9 @@ const fleet = [
     </div>
   </section>
 
-  <script>
+  <script is:inline>
     const tabButtons = Array.from(document.querySelectorAll('#fleetTabs .tab-btn'));
-    const fleetCards = Array.from(document.querySelectorAll('.fleet-item')) as HTMLElement[];
+    const fleetCards = Array.from(document.querySelectorAll('.fleet-item'));
 
     tabButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -270,7 +295,7 @@ const fleet = [
     document.querySelectorAll('.quote-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         const car = btn.getAttribute('data-car');
-        const msg = document.getElementById('message') as HTMLTextAreaElement | null;
+        const msg = document.getElementById('message');
         if (msg) msg.value = `I would like a Taxi Bhopal quote for ${car} (Chauffeur-Driven).`;
         document.getElementById('inquiry')?.scrollIntoView({ behavior: 'smooth' });
       });
@@ -278,9 +303,9 @@ const fleet = [
 
     document.getElementById('waForm')?.addEventListener('submit', (e) => {
       e.preventDefault();
-      const name = (document.getElementById('name') as HTMLInputElement).value;
-      const mobile = (document.getElementById('mobile') as HTMLInputElement).value;
-      const message = (document.getElementById('message') as HTMLTextAreaElement).value;
+      const name = document.getElementById('name').value;
+      const mobile = document.getElementById('mobile').value;
+      const message = document.getElementById('message').value;
       const text = `New Taxi Bhopal Inquiry - Bhopal Journey%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(mobile)}%0AMessage: ${encodeURIComponent(message)}`;
       window.open(`https://wa.me/919238434963?text=${text}`, '_blank', 'noopener');
     });

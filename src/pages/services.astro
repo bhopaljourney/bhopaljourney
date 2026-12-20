@@ -52,6 +52,55 @@ const serviceList = [
   }
 ];
 
+const areaZones = [
+  {
+    zone: "Central & Commercial Bhopal",
+    areas: [
+      { name: "Taxi in MP Nagar", href: "/taxi-in/mp-nagar/" },
+      { name: "Taxi in Arera Colony", href: "/taxi-in/arera-colony/" },
+      { name: "Taxi in New Market & TT Nagar", href: "/taxi-in/new-market-tt-nagar/" },
+      { name: "Taxi in Ashoka Garden", href: "/taxi-in/ashoka-garden/" }
+    ]
+  },
+  {
+    zone: "East & Bypass Corridors",
+    areas: [
+      { name: "Taxi in Minal Residency", href: "/taxi-in/minal-residency/" },
+      { name: "Ayodhya Bypass & Anand Nagar", href: "/taxi-in/ayodhya-bypass-anand-nagar/" },
+      { name: "Berkheda & BHEL", href: "/taxi-in/berkheda-bhel/" },
+      { name: "AIIMS Bhopal, Saket Nagar & Govindpura", href: "/taxi-in/aiims-saket-nagar-govindpura/" }
+    ]
+  },
+  {
+    zone: "South & Hoshangabad Road",
+    areas: [
+      { name: "Taxi in Kolar Road", href: "/taxi-in/kolar-road/" },
+      { name: "Danish Kunj & Chuna Bhatti", href: "/taxi-in/danish-kunj-chuna-bhatti/" },
+      { name: "Shahpura & Gulmohar", href: "/taxi-in/shahpura-gulmohar/" },
+      { name: "Hoshangabad Road & Misrod", href: "/taxi-in/hoshangabad-road/" }
+    ]
+  },
+  {
+    zone: "North, West & Resorts",
+    areas: [
+      { name: "Semra Kalan", href: "/taxi-in/semra-kalan/" },
+      { name: "Karond Chouraha", href: "/taxi-in/karond-chouraha/" },
+      { name: "Neelbad, Ratibad & Bhadbhada Road", href: "/taxi-in/neelbad-ratibad-bhadbhada/" },
+      { name: "Kohefiza & Idgah Hills", href: "/taxi-in/kohefiza-idgah-hills/" },
+      { name: "Bairagarh (Sant Hirdaram Nagar)", href: "/taxi-in/bairagarh-sant-hirdaram-nagar/" },
+      { name: "Gandhi Nagar & Airport Road", href: "/taxi-in/gandhi-nagar-bhopal/" }
+    ]
+  },
+  {
+    zone: "Railway Stations & Airport",
+    areas: [
+      { name: "Habibganj / Rani Kamlapati Station", href: "/taxi-in/habibganj-rani-kamlapati/" },
+      { name: "Bhopal Junction & Hamidia Road", href: "/taxi-in/bhopal-junction-hamidia-road/" },
+      { name: "Raja Bhoj Airport & Lalghati", href: "/taxi-in/airport-lalghati/" }
+    ]
+  }
+];
+
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "AutoRental",
@@ -63,10 +112,10 @@ const localBusinessSchema = {
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Raj Business Park 3, Minal Residency",
+    "streetAddress": "Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Minal Residency",
     "addressLocality": "Bhopal",
     "addressRegion": "Madhya Pradesh",
-    "postalCode": "462023",
+    "postalCode": "462041",
     "addressCountry": "IN"
   },
   "areaServed": ["Bhopal", "Ujjain", "Indore", "Omkareshwar", "Pachmarhi", "Sanchi", "Madhya Pradesh", "India"],
@@ -156,4 +205,35 @@ const localBusinessSchema = {
           </div>
           <div>
             <h3 style="color:var(--accent-soft);">3. Honest, Upfront Fare Breakup</h3>
-            <p class="policy-copy">Before your trip starts, we share the exact vehicle
+            <p class="policy-copy">Before your trip starts, we share the exact vehicle rate, driver allowance, and clear notes on toll, parking, or state permits so there are no last-minute surprises.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Complete 21-Area Bhopal Directory -->
+      <div id="bhopal-areas" class="feature-card" style="border-color: var(--border-strong);">
+        <div class="section-head" style="margin-bottom:18px;">
+          <h2 style="font-size:1.5rem;">All 21 Taxi Pickup Areas &amp; Transit Hubs in Bhopal</h2>
+          <p>Select your locality, railway station, or airport corridor for doorstep cab tariff details and instant WhatsApp booking.</p>
+        </div>
+
+        <div class="grid-3">
+          {areaZones.map((group) => (
+            <div class="feature-card" style="background: rgba(7, 17, 36, 0.55);">
+              <h3 style="color:var(--accent-soft);font-size:1.05rem;margin-bottom:10px;">{group.zone}</h3>
+              <ul class="rate-list" style="margin:0;">
+                {group.areas.map((area) => (
+                  <li>
+                    <a href={area.href} style="color:#ffffff;font-weight:600;width:100%;">
+                      {area.name} &rarr;
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
