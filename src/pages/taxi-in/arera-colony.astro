@@ -1,0 +1,294 @@
+---
+const pageTitle = "Taxi Service in Arera Colony Bhopal | Bhopal Journey";
+const pageDescription = "Book AC cabs in Arera Colony (E-1 to E-8), 10 No. Market & Bittan Market Bhopal for local sightseeing & outstation round trips. Call +91 92384 34963.";
+const canonicalUrl = "https://bhopaljourney.com/taxi-in/arera-colony/";
+---
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="content-language" content="en-IN" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={pageDescription} />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Bhopal Journey" />
+  <link rel="canonical" href={canonicalUrl} />
+  <link rel="icon" type="image/webp" href="/favicon.webp" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon.webp" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:site_name" content="Bhopal Journey" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={pageDescription} />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:image" content="https://bhopaljourney.com/images/hero-bhopal-lake-taxi.webp" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={pageDescription} />
+  <meta name="twitter:image" content="https://bhopaljourney.com/images/hero-bhopal-lake-taxi.webp" />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TaxiService",
+        "name": "Bhopal Journey — Taxi Service in Arera Colony Bhopal",
+        "url": canonicalUrl,
+        "telephone": "+919238434963",
+        "email": "Info.bhopaljourney@gmail.com",
+        "priceRange": "₹1,800 - ₹18,000",
+        "areaServed": [
+          { "@type": "Place", "name": "Arera Colony E-1 to E-8, Bhopal" },
+          { "@type": "Place", "name": "10 No. Market & Bittan Market, Bhopal" },
+          { "@type": "Place", "name": "Shahpura & Bansal Hospital, Bhopal" },
+          { "@type": "City", "name": "Bhopal" }
+        ],
+        "provider": {
+          "@type": "LocalBusiness",
+          "name": "Bhopal Journey",
+          "foundingDate": "2023",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency",
+            "addressLocality": "Bhopal",
+            "addressRegion": "MP",
+            "postalCode": "462041",
+            "addressCountry": "IN"
+          }
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which sectors of Arera Colony do you cover for doorstep cab pickup?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We cover all sectors from E-1 to E-8 Arera Colony, 10 No. Market, 11 No. Bus Stop, Bittan Market, Aura Mall, Shahpura, and Bansal Hospital with 24/7 doorstep pickup."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I book a decorated wedding car or Innova Crysta in Arera Colony?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Bhopal Journey offers decorated Swift Dzire, Innova Crysta, Toyota Fortuner, and Tempo Travellers for weddings, guest transfers, and family functions in Arera Colony."
+            }
+          }
+        ]
+      }
+    ]
+  })} />
+
+  <style>
+    :root { --bg: #071124; --surface: #0e1e3a; --surface-alt: #14284b; --border: rgba(148, 163, 184, 0.26); --text: #ffffff; --muted: #cbd5e1; --accent: #f97316; --accent-soft: #fdba74; --green: #22c55e; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding-bottom: 74px; }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+    .header { position: sticky; top: 0; z-index: 50; background: rgba(7, 17, 36, 0.96); border-bottom: 1px solid var(--border); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 12px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; }
+    .brand img { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--accent); }
+    .brand span { color: var(--accent); }
+    .header-btns { display: flex; gap: 8px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 16px; border-radius: 8px; font-weight: 700; font-size: 0.9rem; }
+    .btn-accent { background: var(--accent); color: #071124; }
+    .btn-wa { background: var(--green); color: #071124; }
+    .btn-outline { border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: #fff; }
+    .breadcrumb { font-size: 0.84rem; color: var(--muted); padding: 14px 0 0; }
+    .breadcrumb a { color: var(--accent-soft); }
+    .hero { padding: 26px 0 42px; }
+    .badge { display: inline-block; background: rgba(249, 115, 22, 0.18); color: var(--accent-soft); border: 1px solid rgba(249, 115, 22, 0.5); padding: 4px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; margin-bottom: 12px; }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.75rem); line-height: 1.18; margin-bottom: 14px; }
+    .hero-lead { color: #e2e8f0; font-size: 1.02rem; max-width: 780px; margin-bottom: 22px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .section { padding: 36px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: clamp(1.35rem, 2.8vw, 1.85rem); margin-bottom: 10px; }
+    .sub { color: var(--muted); margin-bottom: 22px; max-width: 740px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .card h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .tag { font-size: 0.78rem; color: var(--accent-soft); font-weight: 700; display: block; margin-bottom: 4px; }
+    .rate-list { list-style: none; margin: 12px 0 16px; font-size: 0.9rem; color: var(--muted); }
+    .rate-list li { display: flex; justify-content: space-between; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--border); }
+    .rate-list strong { color: #fff; }
+    .card-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .card-btns .btn { padding: 8px 10px; font-size: 0.82rem; }
+    .landmark-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; list-style: none; }
+    .landmark-list li { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; font-size: 0.92rem; color: #e2e8f0; }
+    details { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin-top: 10px; color: var(--muted); font-size: 0.94rem; }
+    .link-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 10px; list-style: none; }
+    .link-grid a { display: block; background: var(--surface-alt); border: 1px solid var(--border); padding: 10px 14px; border-radius: 8px; font-size: 0.9rem; color: #f1f5f9; }
+    .link-grid a:hover { border-color: var(--accent); color: var(--accent-soft); }
+    .footer { border-top: 1px solid var(--border); background: #040a16; padding: 28px 0; font-size: 0.88rem; color: var(--muted); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 14px; margin: 12px 0; }
+    .footer-links a { color: var(--accent-soft); }
+    .sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 60; background: #071124; border-top: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px 12px; }
+    @media (min-width: 768px) { .sticky-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="brand" title="Bhopal Journey Home">
+        <img src="/images/bhopal-journey-crest.webp" alt="Bhopal Journey Logo" width="40" height="40" />
+        <span>BHOPAL<span>JOURNEY</span></span>
+      </a>
+      <div class="header-btns">
+        <a href="tel:+919238434963" class="btn btn-accent">Call +91 92384 34963</a>
+        <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20want%20to%20book%20a%20taxi%20in%20Arera%20Colony%20Bhopal." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo; <a href="/services">Taxi Services</a> &rsaquo; <span>Taxi in Arera Colony Bhopal</span>
+      </nav>
+
+      <section class="hero">
+        <span class="badge">24/7 Chauffeur-Driven Cabs • Serving Bhopal Since 2023</span>
+        <h1>Taxi Service in Arera Colony Bhopal</h1>
+        <p class="hero-lead">
+          Looking for a dependable <strong>taxi service in Arera Colony Bhopal</strong>? Bhopal Journey offers well-maintained, chauffeur-driven AC sedans, family MUVs, and luxury wedding cars across <strong>E-1 to E-8 Arera Colony, 10 No. Market, Bittan Market, and Shahpura</strong>. Enjoy punctual airport pickups, 8-hour local city packages, and comfortable outstation round trips.
+        </p>
+        <div class="cta-row">
+          <a href="tel:+919238434963" class="btn btn-accent">Call +91 92384 34963</a>
+          <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20need%20a%20cab%20in%20Arera%20Colony%20Bhopal." target="_blank" rel="noopener noreferrer" class="btn btn-wa">Get Instant WhatsApp Quote</a>
+          <a href="/#fleet" class="btn btn-outline">View Complete Fleet</a>
+        </div>
+      </section>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <h2>Arera Colony Cab Tariff &amp; Rental Packages</h2>
+        <p class="sub">Chauffeur-driven local packages and round-trip outstation tariffs from Arera Colony (toll, parking &amp; state tax extra as actuals).</p>
+        <div class="grid-3">
+          <div class="card">
+            <span class="tag">4+1 Seater AC Sedan</span>
+            <h3>Swift Dzire / Honda Amaze</h3>
+            <ul class="rate-list">
+              <li><span>Local (8 Hr / 80 Km)</span><strong>₹1,800</strong></li>
+              <li><span>Outstation Round Trip</span><strong>₹11 / km</strong></li>
+              <li><span>Airport / Station Transfer</span><strong>Fixed Package</strong></li>
+            </ul>
+            <div class="card-btns">
+              <a href="tel:+919238434963" class="btn btn-accent">Call Sedan</a>
+              <a href="https://wa.me/919238434963?text=Book%20Swift%20Dzire%20%2F%20Amaze%20from%20Arera%20Colony%20Bhopal." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Sedan</a>
+            </div>
+          </div>
+          <div class="card">
+            <span class="tag">6+1 Seater Family MUV</span>
+            <h3>Maruti Ertiga</h3>
+            <ul class="rate-list">
+              <li><span>Local (8 Hr / 80 Km)</span><strong>₹2,400</strong></li>
+              <li><span>Outstation Round Trip</span><strong>₹14 / km</strong></li>
+              <li><span>Wedding Guest Pickup</span><strong>₹5,500+</strong></li>
+            </ul>
+            <div class="card-btns">
+              <a href="tel:+919238434963" class="btn btn-accent">Call Ertiga</a>
+              <a href="https://wa.me/919238434963?text=Book%20Maruti%20Ertiga%20from%20Arera%20Colony%20Bhopal." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Ertiga</a>
+            </div>
+          </div>
+          <div class="card">
+            <span class="tag">6/7+1 Premium SUV</span>
+            <h3>Toyota Innova Crysta</h3>
+            <ul class="rate-list">
+              <li><span>Local (8 Hr / 80 Km)</span><strong>₹3,200</strong></li>
+              <li><span>Outstation Round Trip</span><strong>₹18 / km</strong></li>
+              <li><span>VIP &amp; Wedding Car</span><strong>₹7,500+</strong></li>
+            </ul>
+            <div class="card-btns">
+              <a href="tel:+919238434963" class="btn btn-accent">Call Crysta</a>
+              <a href="https://wa.me/919238434963?text=Book%20Innova%20Crysta%20from%20Arera%20Colony%20Bhopal." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Crysta</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Doorstep Pickup Landmarks in Arera Colony</h2>
+        <p class="sub">Our local drivers know every lane and sector in Arera Colony for smooth, on-time home and hospital pickups:</p>
+        <ul class="landmark-list">
+          <li><strong>E-1 to E-4 Sectors:</strong> 10 No. Market, 7 No. Stop, BJP Office Road &amp; Campion School area</li>
+          <li><strong>E-5 to E-8 Sectors:</strong> Bittan Market, 11 No. Bus Stop, Trilanga &amp; Bawadia Kalan border</li>
+          <li><strong>Shahpura &amp; Aura Mall:</strong> Shahpura Lake, Manisha Market, Gulmohar &amp; Bansal Hospital pickups</li>
+          <li><strong>Rani Kamlapati Station Link:</strong> 10-minute quick access to Habibganj / Rani Kamlapati Railway Station</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Arera Colony Taxi Booking FAQs</h2>
+        <details open>
+          <summary>Can I book a full-day local cab in Arera Colony for shopping and sightseeing?</summary>
+          <p>Yes, our 8-hour / 80 km local package (starting at ₹1,800 for a Dzire/Amaze) is ideal for shopping around 10 No. Market, New Market, DB Mall, Upper Lake, and Van Vihar with a dedicated chauffeur.</p>
+        </details>
+        <details>
+          <summary>Do you offer decorated wedding cars in Arera Colony and Shahpura?</summary>
+          <p>Yes. We provide flower-decorated sedans, Innova Crysta, Fortuner, and Tempo Travellers for weddings in Arera Colony. Check our <a href="/blog/wedding-car-rental-bhopal" style="color:#fdba74;text-decoration:underline;">Wedding Car Rental Bhopal</a> guide for details.</p>
+        </details>
+        <details>
+          <summary>How much does an outstation round trip from Arera Colony to Ujjain cost?</summary>
+          <p>Outstation round trips start at ₹11/km for sedans, ₹14/km for Ertiga, and ₹18/km for Innova Crysta. Call +91 92384 34963 for an exact Ujjain Mahakal darshan package quote.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Explore Nearby Bhopal Pickup Areas &amp; Guides</h2>
+        <p class="sub">Book Bhopal Journey cabs across all major Bhopal localities and outstation routes:</p>
+        <ul class="link-grid">
+          <li><a href="/">Bhopal Journey Main Home</a></li>
+          <li><a href="/services">All Car Rental Services in Bhopal</a></li>
+          <li><a href="/taxi-in/mp-nagar/">Taxi Service in MP Nagar Bhopal</a></li>
+          <li><a href="/taxi-in/kolar-road/">Cab Booking in Kolar Road Bhopal</a></li>
+          <li><a href="/taxi-in/minal-residency/">Taxi in Minal Residency &amp; Ayodhya Bypass</a></li>
+          <li><a href="/taxi-in/airport-lalghati/">Raja Bhoj Airport &amp; Lalghati Taxi</a></li>
+          <li><a href="/blog/bhopal-to-ujjain-taxi-guide">Bhopal to Ujjain Outstation Cab Guide</a></li>
+          <li><a href="/blog/wedding-car-rental-bhopal">Luxury Wedding Car Rental in Bhopal</a></li>
+          <li><a href="/faq">Bhopal Taxi Fare &amp; Booking FAQ</a></li>
+          <li><a href="/contact">Contact Bhopal Journey Office</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <strong>Bhopal Journey</strong> — Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Minal Residency, Bhopal, MP 462041<br />
+      Phone: <a href="tel:+919238434963" style="color:#fff;font-weight:700;">+91 92384 34963</a> | Email: Info.bhopaljourney@gmail.com
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/about">About Us</a>
+        <a href="/services">Services</a>
+        <a href="/travelogue">Travel Blog</a>
+        <a href="/faq">FAQ</a>
+        <a href="/contact">Contact</a>
+        <a href="/sitemap-index.xml">Sitemap</a>
+      </div>
+      <div>&copy; 2023–2026 Bhopal Journey. Chauffeur-Driven Taxi Service in Bhopal.</div>
+    </div>
+  </footer>
+
+  <div class="sticky-bar">
+    <a href="tel:+919238434963" class="btn btn-accent">Call +91 92384 34963</a>
+    <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20want%20to%20book%20a%20taxi%20in%20Arera%20Colony%20Bhopal." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Booking</a>
+  </div>
+</body>
+</html>
