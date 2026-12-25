@@ -49,6 +49,20 @@ const serviceList = [
     ],
     ctaText: "Book Airport / Corporate Ride",
     waMsg: "Hello Bhopal Journey, I need an airport transfer or corporate cab in Bhopal."
+  },
+  {
+    badge: "5 AM Student Dispatch",
+    title: "Exam Center Taxi Service in Bhopal",
+    desc: "Avoid last-minute app waiting and cancellations on exam mornings. Pre-book punctual pickups from Rani Kamlapati, Bhopal Junction, hotels, and MP Nagar directly to TCS iON Ayodhya Bypass, Kokta, Raisen Road, and Kolar exam centers—plus return pickup after your shift.",
+    points: [
+      { label: "Exam Hubs Covered", value: "TCS iON Ayodhya Bypass, Kokta & Kolar" },
+      { label: "Advance Assurance", value: "Pre-assigned driver & safe bag keeping" },
+      { label: "Shift Support", value: "Early morning drop & return cab option" }
+    ],
+    ctaText: "Book Exam Cab",
+    waMsg: "Hello Bhopal Journey, I want to book an early morning exam center cab in Bhopal.",
+    detailsHref: "/exam-center-taxi-bhopal/",
+    detailsText: "View Details & Fares"
   }
 ];
 
@@ -131,7 +145,7 @@ const localBusinessSchema = {
 <BaseLayout
   title="Bhopal Journey Services | Bhopal Taxi, Outstation & Wedding Cars"
   description="Explore chauffeur-driven taxi services in Bhopal by Bhopal Journey (Est. 2023): local packages, MP & All-India round trips, route-dependent one-way drops, airport transfers & decorated wedding cars."
-  keywords="Bhopal Journey services, Bhopal taxi, taxi service in Bhopal, Bhopal local cab package, outstation taxi Bhopal, one way taxi Bhopal, wedding car rental Bhopal, Raja Bhoj airport taxi Bhopal"
+  keywords="Bhopal Journey services, Bhopal taxi, taxi service in Bhopal, exam center taxi Bhopal, Bhopal local cab package, outstation taxi Bhopal, one way taxi Bhopal, wedding car rental Bhopal, Raja Bhoj airport taxi Bhopal"
   lang="en-IN"
   image="/images/services-bhopal-airport-fleet.webp"
 >
@@ -159,7 +173,7 @@ const localBusinessSchema = {
         </div>
       </div>
 
-      <!-- 4 Service Cards -->
+      <!-- Service Cards -->
       <div class="grid-2" style="margin-bottom: 28px;">
         {serviceList.map((srv) => (
           <article class="feature-card service-card">
@@ -185,7 +199,12 @@ const localBusinessSchema = {
               >
                 {srv.ctaText}
               </a>
-              <a href="/#fleet" class="btn btn-outline card-action-btn">View Cars &amp; Rates</a>
+              <a
+                href={srv.detailsHref ?? "/#fleet"}
+                class="btn btn-outline card-action-btn"
+              >
+                {srv.detailsText ?? "View Cars & Rates"}
+              </a>
             </div>
           </article>
         ))}

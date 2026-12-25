@@ -1,0 +1,691 @@
+---
+const title = "Exam Center Taxi Service in Bhopal (5 AM Pickup) | TCS iON, Kokta & Ayodhya Bypass";
+const description = "Book reliable, pre-scheduled early morning cabs from Rani Kamlapati (Habibganj), Bhopal Junction, hotels, and MP Nagar directly to TCS iON Ayodhya Bypass, Kokta, Raisen Road & Kolar exam centers. Call +91 92384 34963.";
+const canonicalURL = "https://bhopaljourney.com/exam-center-taxi-bhopal/";
+
+const phoneDisplay = "+91 92384 34963";
+const phoneHref = "tel:+919238434963";
+const waHref = "https://wa.me/919238434963?text=Hi%20Bhopal%20Journey,%20I%20want%20to%20book%20an%20early%20morning%20exam%20center%20cab%20in%20Bhopal.";
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TaxiService",
+      "name": "Bhopal Journey - Exam Center Taxi Service",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://bhopaljourney.com/#organization",
+        "name": "Bhopal Journey",
+        "url": "https://bhopaljourney.com/",
+        "telephone": "+91-92384-34963",
+        "email": "Info.bhopaljourney@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency",
+          "addressLocality": "Bhopal",
+          "addressRegion": "Madhya Pradesh",
+          "postalCode": "462041",
+          "addressCountry": "IN"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "18"
+        },
+        "foundingDate": "2023"
+      },
+      "areaServed": { "@type": "City", "name": "Bhopal" },
+      "description": description,
+      "url": canonicalURL
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why should students avoid on-demand ride-hailing apps on exam day in Bhopal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "During early morning exam reporting hours, on-demand cab and bike-taxi apps frequently keep students waiting for driver allocation, show no nearby riders available, or cancel at the last minute. Advance booking with Bhopal Journey provides a pre-assigned driver and punctual doorstep pickup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I pre-book a 5:00 AM exam center cab and a return pickup after my exam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Bhopal Journey offers advance early morning pickups from 5:00 AM as well as scheduled return cab pickups after your exam shift back to Rani Kamlapati Station, Bhopal Junction, Raja Bhoj Airport, or your hotel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far is TCS iON Digital Zone Ayodhya Bypass from Bhopal Junction and Rani Kamlapati Station?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TCS iON Digital Zone on Ayodhya Bypass is approximately 11 km (about 25–30 minutes) from Bhopal Junction and roughly 14 km (about 30–35 minutes) from Rani Kamlapati Railway Station."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I keep my bag and mobile phone during the exam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you book a waiting or 8 Hr / 80 Km local rental package, your luggage, backpack, and phone remain safely inside your locked cab while you write your exam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can multiple exam candidates share one cab from the railway station?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Up to 4 candidates can share a Swift Dzire or Honda Amaze AC Sedan, and up to 6–7 candidates can share a Maruti Ertiga or Toyota Innova Crysta to split the fare."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonicalURL} />
+
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonicalURL} />
+  <meta property="og:type" content="website" />
+
+  <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />
+
+  <style>
+    :root {
+      --bg: #071124;
+      --panel: #0c1930;
+      --card: #0e1c36;
+      --card-alt: #132547;
+      --accent: #f97316;
+      --accent-hover: #ea580c;
+      --wa: #22c55e;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.62;
+      padding-bottom: 68px;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--muted);
+      padding: 6px 0;
+      text-align: right;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 17, 36, 0.96);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+    }
+
+    .nav-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-wrap { display: flex; flex-direction: column; }
+    .brand { font-size: 1.15rem; font-weight: 800; letter-spacing: 0.5px; }
+    .tagline {
+      display: inline-block;
+      margin-top: 2px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      background: var(--accent);
+      color: #071124;
+      padding: 1px 6px;
+      border-radius: 3px;
+      width: fit-content;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .nav-links a:hover { color: #fff; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: 7px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-call { background: var(--accent); color: #fff; }
+    .btn-call:hover { background: var(--accent-hover); }
+    .btn-wa { background: var(--wa); color: #052e16; }
+
+    .hero {
+      background:
+        radial-gradient(circle at 75% 45%, rgba(249, 115, 22, 0.14), transparent 45%),
+        linear-gradient(135deg, #09162d 0%, #0d1f3d 60%, #081326 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 44px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      padding: 5px 12px;
+      border-radius: 5px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.85rem, 3.4vw, 2.55rem);
+      line-height: 1.18;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 560px;
+      margin-bottom: 22px;
+      text-align: justify;
+    }
+
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .visual-card {
+      background: linear-gradient(160deg, #122647, #091426);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .route-nodes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .node {
+      background: rgba(7, 17, 36, 0.82);
+      border: 1px solid rgba(249, 115, 22, 0.45);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.78rem;
+    }
+
+    .node strong { display: block; color: #fff; }
+    .node span { color: var(--accent); font-size: 0.7rem; }
+
+    .fleet-preview {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .car-box {
+      background: #f8fafc;
+      color: #071124;
+      border-radius: 10px;
+      padding: 12px;
+      border-bottom: 4px solid #facc15;
+    }
+
+    .car-box .model { font-weight: 800; font-size: 0.92rem; }
+    .car-box .meta { font-size: 0.75rem; color: #334155; }
+
+    section.block { padding: 30px 0; }
+
+    h2 {
+      font-size: 1.32rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 10px; color: #fff; }
+
+    .body-text {
+      color: var(--muted);
+      font-size: 0.95rem;
+      text-align: justify;
+      margin-bottom: 12px;
+    }
+
+    .body-text:last-child { margin-bottom: 0; }
+
+    .card ul { list-style: none; }
+    .card li {
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 3px 0;
+    }
+    .card li::before { content: "• "; color: var(--accent); font-weight: 700; }
+
+    .price { color: var(--accent); font-weight: 800; font-size: 0.92rem; margin: 6px 0; }
+    .sub { color: var(--muted); font-size: 0.82rem; }
+
+    /* Distance Table */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card);
+      font-size: 0.9rem;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--card-alt);
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* FAQ Accordion */
+    details {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 10px;
+    }
+
+    summary {
+      font-weight: 700;
+      cursor: pointer;
+      color: #fff;
+      font-size: 0.95rem;
+    }
+
+    details p {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      text-align: justify;
+    }
+
+    .trust-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: var(--panel);
+      padding: 14px 0;
+      margin-top: 10px;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .trust-grid span { color: var(--accent); margin-right: 4px; }
+
+    footer {
+      padding: 24px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 10px;
+    }
+
+    .footer-links a:hover { color: var(--accent); }
+
+    .sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      z-index: 60;
+    }
+
+    .sticky-bar a { padding: 14px; text-align: center; font-weight: 800; font-size: 0.95rem; }
+    .sticky-call { background: var(--accent); color: #fff; }
+    .sticky-wa { background: var(--wa); color: #052e16; }
+
+    @media (max-width: 860px) {
+      .hero-grid, .grid-2, .grid-3 { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); text-align: left; }
+    }
+
+    @media (min-width: 768px) {
+      .sticky-bar { display: none; }
+      body { padding-bottom: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">★ 4.9 Rated on Google (18 Reviews) • Open 24/7</div>
+  </div>
+
+  <header>
+    <div class="container nav-row">
+      <div class="brand-wrap">
+        <a href="/" class="brand">BHOPAL JOURNEY</a>
+        <span class="tagline">EXPLORE • EXPERIENCE • ENJOY</span>
+      </div>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/#fleet">Fleet &amp; Packages</a>
+        <a href="/#areas">Service Areas</a>
+        <a href="/contact/">Contact Us</a>
+        <a href={phoneHref} class="btn btn-call">Call {phoneDisplay}</a>
+        <a href={waHref} class="btn btn-wa">WhatsApp Booking</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="pill">Punctual Exam Day Taxi Service in Bhopal | 5:00 AM Early Morning Assured Pickup</span>
+        <h1>Exam Center Taxi Service in Bhopal – Early Morning &amp; Assured Cab for Students</h1>
+        <p>
+          Reliable, pre-scheduled chauffeur-driven cabs from Rani Kamlapati (Habibganj), Bhopal Junction, hotels, and MP Nagar directly to TCS iON Ayodhya Bypass, Kokta, Raisen Road &amp; Kolar exam centers.
+        </p>
+        <div class="cta-row">
+          <a href={phoneHref} class="btn btn-call">📞 Book Early Morning Cab ({phoneDisplay})</a>
+          <a href={waHref} class="btn btn-wa">WhatsApp Exam Center Location</a>
+        </div>
+      </div>
+
+      <div class="visual-card" aria-hidden="true">
+        <div class="route-nodes">
+          <div class="node"><span>PICKUP HUB</span><strong>Rani Kamlapati Station</strong></div>
+          <div class="node"><span>PICKUP HUB</span><strong>Bhopal Junction</strong></div>
+          <div class="node"><span>EXAM ZONE</span><strong>TCS iON Ayodhya Bypass</strong></div>
+          <div class="node"><span>EXAM ZONE</span><strong>Kokta &amp; Kolar Road</strong></div>
+        </div>
+        <div class="fleet-preview">
+          <div class="car-box">
+            <div class="model">AC Sedan (Dzire / Amaze)</div>
+            <div class="meta">Clean AC • Boot space for bags</div>
+          </div>
+          <div class="car-box">
+            <div class="model">Family MUV (Ertiga)</div>
+            <div class="meta">6+1 Seater • Batch sharing</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- App Comparison & Student Support Section -->
+    <section class="block" id="why-prebook-exam-cab">
+      <h2>Why Relying on On-Demand Ride-Hailing Apps on Exam Day Is Risky</h2>
+      <div class="card">
+        <p class="body-text">
+          On exam mornings, depending on on-demand cab aggregators or bike-taxi apps often creates last-minute stress and unnecessary delays. During peak exam reporting hours, these app-based platforms frequently keep students waiting for driver allocation, show no nearby riders available, or cancel confirmed rides at the very last moment—forcing candidates to reach the exam gate right as it closes or even miss their exam altogether.
+        </p>
+        <p class="body-text">
+          To support students and parents on exam day, <strong>Bhopal Journey</strong> offers dedicated <strong>advance cab booking and punctual doorstep pickup</strong> so you reach your exam center at your exact scheduled time without last-minute uncertainty. Once your exam shift ends, pre-scheduled <strong>return cab booking</strong> is also available to drop you safely back at Rani Kamlapati Railway Station, Bhopal Junction, Raja Bhoj Airport, or your hotel.
+        </p>
+      </div>
+    </section>
+
+    <!-- Major Exam Centers -->
+    <section class="block">
+      <h2>Major Bhopal Exam Centers We Cover</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Ayodhya Bypass &amp; Kokta Zone</h3>
+          <ul>
+            <li>TCS iON Digital Zone (Ayodhya Bypass)</li>
+            <li>Kokta Transport Nagar Centers</li>
+            <li>Raisen Road &amp; Patel Nagar Venues</li>
+            <li>Minal Residency &amp; Anand Nagar</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Kolar Road &amp; BHEL Campuses</h3>
+          <ul>
+            <li>LNCT, SIRT, Oriental &amp; TIT Campuses</li>
+            <li>Govindpura &amp; Piplani Exam Hubs</li>
+            <li>Misrod &amp; Hoshangabad Road Institutes</li>
+            <li>Airport Road Exam Venues</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Station to Exam Center Distance & Travel Time Table -->
+    <section class="block" id="distance-guide">
+      <h2>Distance &amp; Travel Time from Bhopal Stations to Key Exam Hubs</h2>
+      <p class="body-text">
+        Approximate road distances and early morning drive times (actual duration varies slightly by shift traffic and gate location):
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Pickup Point</th>
+              <th>Exam Center / Zone</th>
+              <th>Approx. Distance</th>
+              <th>Est. Morning Travel Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bhopal Junction (Platform 1 / 6)</strong></td>
+              <td>TCS iON Digital Zone, Ayodhya Bypass</td>
+              <td>~11 km</td>
+              <td>25 – 30 mins</td>
+            </tr>
+            <tr>
+              <td><strong>Rani Kamlapati Station (Habibganj)</strong></td>
+              <td>TCS iON Digital Zone, Ayodhya Bypass</td>
+              <td>~14 km</td>
+              <td>30 – 35 mins</td>
+            </tr>
+            <tr>
+              <td><strong>Bhopal Junction / ISBT</strong></td>
+              <td>Kokta Transport Nagar &amp; Raisen Road Centers</td>
+              <td>~13 – 15 km</td>
+              <td>30 – 40 mins</td>
+            </tr>
+            <tr>
+              <td><strong>Rani Kamlapati Station / MP Nagar</strong></td>
+              <td>LNCT, Oriental &amp; Raisen Road Campuses</td>
+              <td>~12 – 15 km</td>
+              <td>25 – 35 mins</td>
+            </tr>
+            <tr>
+              <td><strong>Rani Kamlapati Station</strong></td>
+              <td>Kolar Road &amp; Misrod Exam Institutes</td>
+              <td>~10 – 14 km</td>
+              <td>25 – 35 mins</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Fleet & Rates -->
+    <section class="block" id="fleet">
+      <h2>Our Exam Day Fleet &amp; Rates (AC Cabs)</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>AC Sedan (Dzire / Amaze)</h3>
+          <div class="price">₹1,800 (8 Hr / 80 Km) | ₹11/km Outstation</div>
+          <div class="sub">Ideal for 1–3 candidates &amp; parents</div>
+        </div>
+        <div class="card">
+          <h3>Family MUV (Maruti Ertiga)</h3>
+          <div class="price">₹2,400 (8 Hr / 80 Km) | ₹14/km Outstation</div>
+          <div class="sub">6+1 Seater, Ideal for Group Sharing</div>
+        </div>
+        <div class="card">
+          <h3>Premium SUV (Innova Crysta)</h3>
+          <div class="price">₹3,200 (8 Hr / 80 Km) | ₹18/km Outstation</div>
+          <div class="sub">6/7 Seater, Maximum Comfort</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="block" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details open>
+        <summary>Why should students avoid on-demand ride-hailing apps on exam day in Bhopal?</summary>
+        <p>
+          During early morning exam reporting hours, on-demand cab and bike-taxi apps frequently keep students waiting for driver allocation, show no nearby riders available, or cancel at the last minute. Advance booking with Bhopal Journey provides a pre-assigned driver and punctual doorstep pickup.
+        </p>
+      </details>
+      <details>
+        <summary>Can I pre-book a 5:00 AM exam center cab and a return pickup after my exam?</summary>
+        <p>
+          Yes. Bhopal Journey offers advance early morning pickups from 5:00 AM as well as scheduled return cab pickups after your exam shift back to Rani Kamlapati Station, Bhopal Junction, Raja Bhoj Airport, or your hotel.
+        </p>
+      </details>
+      <details>
+        <summary>How far is TCS iON Digital Zone Ayodhya Bypass from Bhopal Junction and Rani Kamlapati Station?</summary>
+        <p>
+          TCS iON Digital Zone on Ayodhya Bypass is approximately 11 km (about 25–30 minutes) from Bhopal Junction and roughly 14 km (about 30–35 minutes) from Rani Kamlapati Railway Station.
+        </p>
+      </details>
+      <details>
+        <summary>Where can I keep my bag and mobile phone during the exam?</summary>
+        <p>
+          If you book a waiting or 8 Hr / 80 Km local rental package, your luggage, backpack, and phone remain safely inside your locked cab while you write your exam.
+        </p>
+      </details>
+      <details>
+        <summary>Can multiple exam candidates share one cab from the railway station?</summary>
+        <p>
+          Yes. Up to 4 candidates can share a Swift Dzire or Honda Amaze AC Sedan, and up to 6–7 candidates can share a Maruti Ertiga or Toyota Innova Crysta to split the fare.
+        </p>
+      </details>
+    </section>
+  </main>
+
+  <div class="trust-strip">
+    <div class="container trust-grid">
+      <div><span>✔</span>Pre-Assigned Driver at 5:00 AM</div>
+      <div><span>✔</span>Safe Baggage Keeping</div>
+      <div><span>✔</span>Return Pickup After Exam</div>
+      <div><span>✔</span>Transparent Fares &amp; GST Billing</div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/taxi-in/bhopal-junction/">Bhopal Junction</a>
+        <a href="/taxi-in/habibganj/">Rani Kamlapati</a>
+        <a href="/taxi-in/mp-nagar/">MP Nagar</a>
+        <a href="/taxi-in/kolar-road/">Kolar Road</a>
+        <a href="/contact/">Contact</a>
+      </div>
+      <p>Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, MP 462041</p>
+      <p>{phoneDisplay} • Info.bhopaljourney@gmail.com • © 2026 Bhopal Journey</p>
+    </div>
+  </footer>
+
+  <div class="sticky-bar">
+    <a href={phoneHref} class="sticky-call">📞 Call Now</a>
+    <a href={waHref} class="sticky-wa">💬 WhatsApp</a>
+  </div>
+
+</body>
+</html>
