@@ -2,8 +2,8 @@
 import '../styles/global.css';
 
 const {
-  title = "Taxi Bhopal | Bhopal Journey Chauffeur-Driven Car Rental Since 2023",
-  description = "Trusted Taxi Bhopal service since 2023. Book chauffeur-driven sedans, Innova Crysta, decorated wedding cars, and Tempo Travellers for Bhopal, MP & All-India round trips.",
+  title = "Taxi Bhopal | Bhopal Journey Chauffeur-Driven Car Rental",
+  description = "Trusted Taxi Bhopal service. Book chauffeur-driven sedans, Innova Crysta, decorated wedding cars, and Tempo Travellers for Bhopal, MP & All-India round trips.",
   keywords = "taxi bhopal, bhopal taxi service, car rental in bhopal, bhopal journey, chauffeur driven car bhopal, outstation taxi bhopal, wedding car rental bhopal, innova crysta rental bhopal",
   lang = "en-IN",
   robots = "index, follow",
@@ -55,11 +55,10 @@ const primarySchema = isBlog
     }
   : {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
+      "@type": ["TaxiService", "AutoRental", "LocalBusiness"],
       "name": "Bhopal Journey",
       "alternateName": "Taxi Bhopal - Bhopal Journey",
       "description": pageDescription,
-      "foundingDate": "2023",
       "telephone": "+919238434963",
       "email": email,
       "url": canonicalURL,
@@ -67,6 +66,11 @@ const primarySchema = isBlog
       "image": absoluteImage,
       "priceRange": "₹₹",
       "inLanguage": pageLang,
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "18"
+      },
       "areaServed": [
         { "@type": "City", "name": "Bhopal" },
         { "@type": "State", "name": "Madhya Pradesh" },
@@ -156,7 +160,7 @@ const faqSchema = faqItems.length > 0
         </div>
 
         <div class="desktop-only-strip">
-          <span>Serving Bhopal Since 2023 • Chauffeur-Driven Round Trips & Wedding Cars</span>
+          <span>Trusted Local Taxi Service in Bhopal • Chauffeur-Driven Round Trips &amp; Wedding Cars</span>
           <div class="top-right">
             <a href={phoneTel} class="top-phone-pill">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>
@@ -264,13 +268,13 @@ const faqSchema = faqItems.length > 0
     </div>
 
     <a href="/" class="nav-item">Home</a>
-    <a href="/#fleet" class="nav-item">Fleet & Packages</a>
+    <a href="/#fleet" class="nav-item">Fleet &amp; Packages</a>
     <a href="/services#bhopal-areas" class="nav-item">Bhopal Service Areas (21)</a>
     <a href="/taxi-in/mp-nagar/" class="nav-item drawer-sub-item">↳ MP Nagar &amp; Arera Colony</a>
     <a href="/taxi-in/minal-residency/" class="nav-item drawer-sub-item">↳ Minal Residency &amp; Ayodhya Bypass</a>
     <a href="/taxi-in/kolar-road/" class="nav-item drawer-sub-item">↳ Kolar Road &amp; Shahpura</a>
     <a href="/taxi-in/airport-lalghati/" class="nav-item drawer-sub-item">↳ Raja Bhoj Airport &amp; Stations</a>
-    <a href="/about" class="nav-item">About Us (Since 2023)</a>
+    <a href="/about" class="nav-item">About Us</a>
     <a href="/services" class="nav-item">Services</a>
     <a href="/travelogue" class="nav-item">Travel Blog</a>
     <a href="/blog/bhopal-to-ujjain-taxi-guide" class="nav-item drawer-sub-item">↳ Bhopal to Ujjain Guide</a>
@@ -299,7 +303,7 @@ const faqSchema = faqItems.length > 0
           </p>
           <h1>{pageTitle}</h1>
           {frontmatter?.pubDate && (
-            <p class="prose-meta">Published: {frontmatter.pubDate} • Bhopal Journey (Est. 2023)</p>
+            <p class="prose-meta">Published: {frontmatter.pubDate} • Bhopal Journey</p>
           )}
           {frontmatter?.image && (
             <img
@@ -346,16 +350,16 @@ const faqSchema = faqItems.length > 0
             decoding="async"
           />
           <div class="brand-title footer-brand-title">BHOPAL<span>JOURNEY</span></div>
-          <p class="footer-tagline">EXPLORE • EXPERIENCE • ENJOY (EST. 2023)</p>
-          <p class="footer-desc">Chauffeur-driven round-trip packages, family tours, corporate travel, and decorated wedding cars across Bhopal, Madhya Pradesh & All-India.</p>
+          <p class="footer-tagline">EXPLORE • EXPERIENCE • ENJOY</p>
+          <p class="footer-desc">Chauffeur-driven round-trip packages, family tours, corporate travel, and decorated wedding cars across Bhopal, Madhya Pradesh &amp; All-India.</p>
         </div>
 
         <div>
           <p class="footer-heading">Quick Links</p>
           <ul>
             <li><a href="/">Home</a></li>
-            <li><a href="/#fleet">Fleet & Packages</a></li>
-            <li><a href="/about">About Us (Since 2023)</a></li>
+            <li><a href="/#fleet">Fleet &amp; Packages</a></li>
+            <li><a href="/about">About Us</a></li>
             <li><a href="/services">Our Services</a></li>
             <li><a href="/travelogue">Travel Blog</a></li>
             <li><a href="/faq">FAQ</a></li>
@@ -397,7 +401,7 @@ const faqSchema = faqItems.length > 0
         </div>
 
         <div>
-          <p class="footer-heading">Contact & Follow Us</p>
+          <p class="footer-heading">Contact &amp; Follow Us</p>
           <ul>
             <li>Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, MP 462041</li>
             <li>Phone: <a href={phoneTel} class="footer-phone-link">{phoneDisplay}</a></li>
@@ -414,7 +418,7 @@ const faqSchema = faqItems.length > 0
       </div>
 
       <div class="copyright">
-        &copy; 2023–{new Date().getFullYear()} Bhopal Journey. Serving Bhopal with Pride. | <a href="/sitemap-index.xml">Sitemap</a>
+        &copy; {new Date().getFullYear()} Bhopal Journey. Serving Bhopal with Pride. | <a href="/sitemap-index.xml">Sitemap</a>
       </div>
     </div>
   </footer>

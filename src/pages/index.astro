@@ -7,8 +7,8 @@ const fleet = [
     category: "sedan",
     seats: "4+1 Seater AC Sedan",
     img: "/images/fleet-swift-dzire-bhopal.webp",
-    alt: "Swift Dzire and Honda Amaze Sedan Taxi Bhopal by Bhopal Journey",
-    title: "Book Swift Dzire or Honda Amaze Sedan — Bhopal Journey Taxi Bhopal",
+    alt: "Swift Dzire and Honda Amaze AC Sedan for Taxi Service in Bhopal",
+    title: "Book Swift Dzire or Honda Amaze Cab in Bhopal — Bhopal Journey",
     local: "₹1,800 (8 Hr / 80 Km)",
     outstation: "₹11/km (Round Trip)",
     wedding: "₹4,500+ (Decorated)"
@@ -18,8 +18,8 @@ const fleet = [
     category: "suv",
     seats: "6+1 Seater AC Family MUV",
     img: "/images/fleet-maruti-ertiga-bhopal.webp",
-    alt: "Maruti Ertiga 7 Seater Family Taxi Bhopal for Outstation Trips - Bhopal Journey",
-    title: "Book Maruti Ertiga 7-Seater Taxi Bhopal — Bhopal Journey",
+    alt: "Maruti Ertiga 7 Seater AC Cab for Outstation Trips from Bhopal",
+    title: "Book Maruti Ertiga 7-Seater Cab Service in Bhopal — Bhopal Journey",
     local: "₹2,400 (8 Hr / 80 Km)",
     outstation: "₹14/km (Round Trip)",
     wedding: "₹5,500+ (Decorated)"
@@ -29,8 +29,8 @@ const fleet = [
     category: "suv",
     seats: "6/7+1 Premium SUV",
     img: "/images/fleet-innova-crysta-bhopal.webp",
-    alt: "Toyota Innova Crysta Chauffeur-Driven Car Rental in Bhopal - Bhopal Journey",
-    title: "Hire Toyota Innova Crysta in Bhopal — Bhopal Journey Taxi Bhopal",
+    alt: "Toyota Innova Crysta Chauffeur-Driven Car Rental in Bhopal",
+    title: "Hire Toyota Innova Crysta Car Rental in Bhopal — Bhopal Journey",
     local: "₹3,200 (8 Hr / 80 Km)",
     outstation: "₹18/km (Round Trip)",
     wedding: "₹7,500+ (Decorated)"
@@ -40,8 +40,8 @@ const fleet = [
     category: "luxury",
     seats: "VIP Wedding & Corporate SUV",
     img: "/images/fleet-toyota-fortuner-bhopal.webp",
-    alt: "Toyota Fortuner Decorated Wedding and VIP Car Rental Bhopal - Bhopal Journey",
-    title: "Book Toyota Fortuner Wedding Car in Bhopal — Bhopal Journey",
+    alt: "Toyota Fortuner Decorated Wedding and VIP Car Rental in Bhopal",
+    title: "Book Toyota Fortuner Wedding Car Rental in Bhopal — Bhopal Journey",
     local: "₹6,500 (8 Hr / 80 Km)",
     outstation: "₹32/km (Round Trip)",
     wedding: "₹12,000+ (Decorated)"
@@ -51,8 +51,8 @@ const fleet = [
     category: "luxury",
     seats: "Luxury Wedding & VIP Sedan",
     img: "/images/fleet-wedding-luxury-sedan-bhopal.webp",
-    alt: "Luxury Audi BMW Mercedes Wedding Car Rental in Bhopal - Bhopal Journey",
-    title: "Hire Luxury Wedding Cars in Bhopal — Bhopal Journey",
+    alt: "Luxury Audi BMW Mercedes Wedding Car Rental in Bhopal",
+    title: "Hire Luxury Wedding Car Rental in Bhopal — Bhopal Journey",
     local: "On Request",
     outstation: "Custom Package",
     wedding: "₹18,000+ (Decorated)"
@@ -62,47 +62,83 @@ const fleet = [
     category: "group",
     seats: "Group, Family & Baraat Tours",
     img: "/images/fleet-tempo-traveller-bhopal.webp",
-    alt: "12 and 17 Seater AC Tempo Traveller Rental in Bhopal - Bhopal Journey",
-    title: "Book Tempo Traveller for Group Tours in Bhopal — Bhopal Journey",
+    alt: "12 and 17 Seater AC Tempo Traveller Rental in Bhopal",
+    title: "Book AC Tempo Traveller for Group Tours in Bhopal — Bhopal Journey",
     local: "₹4,500 (8 Hr / 80 Km)",
     outstation: "₹24/km (Round Trip)",
     wedding: "₹8,500+ (Baraat/Guests)"
   }
 ];
+
+const outstationRoutes = [
+  { route: "Bhopal to Ujjain (Mahakal Darshan)", distance: "~190 km (One Side)", dzire: "₹4,200 – ₹4,600", ertiga: "₹5,400 – ₹5,800", crysta: "₹6,800 – ₹7,400" },
+  { route: "Bhopal to Indore Airport / City", distance: "~195 km (One Side)", dzire: "₹4,300 – ₹4,700", ertiga: "₹5,500 – ₹5,900", crysta: "₹7,000 – ₹7,600" },
+  { route: "Bhopal to Pachmarhi Hill Station", distance: "~210 km (One Side)", dzire: "₹4,800 – ₹5,400", ertiga: "₹6,000 – ₹6,600", crysta: "₹7,600 – ₹8,400" },
+  { route: "Bhopal to Sanchi Stupa & Bhojpur", distance: "~50–80 km (Full Day)", dzire: "₹1,800 – ₹2,200", ertiga: "₹2,400 – ₹2,800", crysta: "₹3,200 – ₹3,800" },
+  { route: "Bhopal to Omkareshwar & Maheshwar", distance: "~260 km (One Side)", dzire: "₹5,800 – ₹6,400", ertiga: "₹7,300 – ₹8,000", crysta: "₹9,400 – ₹10,200" }
+];
+
+const homeFaqs = [
+  {
+    q: "How do I book a taxi or cab service in Bhopal with Bhopal Journey?",
+    a: "You can book a cab in Bhopal anytime by calling +91 92384 34963 or messaging us on WhatsApp with your pickup location, travel date, and car preference. Instant driver and vehicle confirmation is shared before pickup."
+  },
+  {
+    q: "What are the local car rental charges in Bhopal?",
+    a: "Our 8 Hours / 80 Km local chauffeur-driven car rental in Bhopal starts at ₹1,800 for a Swift Dzire or Honda Amaze AC Sedan, ₹2,400 for a Maruti Ertiga, and ₹3,200 for a Toyota Innova Crysta."
+  },
+  {
+    q: "Do you provide 24/7 Raja Bhoj Airport and railway station cab transfers?",
+    a: "Yes, we operate 24/7 pickup and drop cab services for Raja Bhoj Airport (BHO), Rani Kamlapati (Habibganj) Railway Station, and Bhopal Junction across all Bhopal localities including MP Nagar, Arera Colony, Kolar Road, and Minal Residency."
+  },
+  {
+    q: "Are your cabs provided with experienced drivers for outstation trips?",
+    a: "Yes, every booking comes with a polite, background-verified, and highway-experienced local chauffeur so families, senior citizens, and business travelers can enjoy a safe and relaxing journey."
+  },
+  {
+    q: "Can I book a corporate cab with GST billing in Bhopal?",
+    a: "Yes, we provide regular corporate taxi services and monthly car rentals with proper GST invoices for companies, offices, and industrial units in MP Nagar, Govindpura, and Mandideep."
+  },
+  {
+    q: "Which cars are available for wedding car rental in Bhopal?",
+    a: "For weddings, VIP guests, and baraat transfers in Bhopal, we offer flower-decorated Swift Dzire, Innova Crysta, Toyota Fortuner, luxury sedans (Audi, BMW, Mercedes), and 12/17-seater AC Tempo Travellers."
+  }
+];
 ---
 
 <BaseLayout
-  title="Taxi in Bhopal | Bhopal Journey Car Rental (Since 2023)"
-  description="Trusted taxi service in Bhopal by Bhopal Journey. Book clean chauffeur-driven Dzire, Ertiga, Innova Crysta, Fortuner & Tempo Travellers for all-India trips."
-  keywords="taxi bhopal, bhopal taxi service, bhopal journey, car rental bhopal, bhopal local taxi, outstation taxi bhopal, wedding car rental bhopal, innova crysta bhopal, tempo traveller bhopal"
+  title="Taxi Service in Bhopal | Cab & Car Rental @ ₹11/km – Bhopal Journey"
+  description="Book trusted taxi & cab service in Bhopal with Bhopal Journey. Chauffeur-driven car rental for Airport, local tours, weddings & Ujjain-Indore trips. Call 9238434963."
+  keywords="taxi service in bhopal, cab service in bhopal, car rental in bhopal, taxi bhopal, bhopal journey, bhopal local taxi, outstation taxi bhopal, wedding car rental bhopal, innova crysta bhopal, tempo traveller bhopal"
   lang="en-IN"
   image="/images/hero-bhopal-lake-taxi.webp"
+  faqItems={homeFaqs}
 >
   <!-- Hero Section -->
   <section class="hero" id="inquiry">
     <div class="container hero-grid">
       <div>
         <div style="margin-bottom:14px;">
-          <span class="badge">★ 4.9 Rated on Google • Serving Bhopal Since 2023</span>
+          <span class="badge">★ 4.9 Rated on Google • Trusted Local Cab Service</span>
           <p style="margin:8px 0 0;font-size:0.8rem;color:#fb923c;letter-spacing:0.13em;font-weight:700;">EXPLORE • EXPERIENCE • ENJOY</p>
         </div>
 
-        <h1>Taxi Service in Bhopal | Trusted &amp; Comfortable Rides</h1>
-        <p>
-          Looking for a reliable taxi service in Bhopal? Bhopal Journey offers local cab services, outstation taxi bookings, and airport transfers with comfortable cars and experienced drivers. Enjoy affordable fares, timely pickups, and a smooth travel experience every time.
+        <h1>Taxi &amp; Cab Service in Bhopal – Chauffeur-Driven Car Rental</h1>
+        <p style="text-align:justify;">
+          Looking for a reliable <strong>taxi service in Bhopal</strong>? <strong>Bhopal Journey</strong> provides 24/7 <strong>cab service and chauffeur-driven car rental in Bhopal</strong> for local city sightseeing, Raja Bhoj Airport and railway station transfers, corporate travel with GST billing, wedding cars, and outstation round trips across Madhya Pradesh and India. Enjoy transparent fares, well-kept AC cars, and experienced local drivers.
         </p>
         <div class="hero-cta-row">
           <a href="tel:+919238434963" class="btn btn-accent">📞 Call +91 92384 34963</a>
-          <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20need%20a%20Taxi%20Bhopal%20quote." target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp Booking</a>
+          <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20need%20a%20Taxi%20/%20Cab%20quote%20in%20Bhopal." target="_blank" rel="noopener" class="btn btn-wa">💬 WhatsApp Booking</a>
         </div>
       </div>
 
       <div class="form-card">
-        <h2>Get Your Instant Trip Quote</h2>
+        <h2>Get Your Instant Cab Quote</h2>
         <form id="waForm" class="form-group">
           <input type="text" id="name" placeholder="Your Full Name" required autocomplete="name" />
           <input type="tel" id="mobile" inputmode="tel" placeholder="Mobile / WhatsApp Number" required autocomplete="tel" />
-          <textarea id="message" rows="3" placeholder="Tell us your travel date, destination & preferred car" required></textarea>
+          <textarea id="message" rows="3" placeholder="Tell us your pickup area, travel date, destination & preferred car" required></textarea>
           <button type="submit" class="btn btn-accent" style="padding:13px;">Send Inquiry on WhatsApp</button>
         </form>
       </div>
@@ -114,28 +150,28 @@ const fleet = [
     <div class="container">
       <div class="section-head">
         <h2>Why Families &amp; Travelers Choose Bhopal Journey</h2>
-        <p>Started in 2023 near Minal Residency, we keep car travel in Bhopal honest, punctual, and relaxed.</p>
+        <p>Based near Minal Residency, we keep cab service and car rental in Bhopal honest, punctual, and comfortable.</p>
       </div>
       <div class="grid-4">
         <div class="feature-card">
-          <span class="badge">Since 2023</span>
-          <h3>Local Bhopal Roots</h3>
-          <p>Our drivers know Bhopal lanes, Bhojtal routes, and Madhya Pradesh highways inside out.</p>
+          <span class="badge">Local Expertise</span>
+          <h3>Bhopal Route Specialists</h3>
+          <p style="text-align:justify;">Our drivers know every Bhopal locality, Bhojtal sightseeing route, and Madhya Pradesh highway inside out.</p>
         </div>
         <div class="feature-card">
           <span class="badge">Chauffeur-Driven</span>
-          <h3>No Rushed Drops</h3>
-          <p>We focus on dedicated trips, local packages, and events—never self-drive or hurried one-way cabs.</p>
+          <h3>Dedicated Cab Service</h3>
+          <p style="text-align:justify;">We specialize in dedicated local car rental packages, airport transfers, outstation trips, and wedding events with verified drivers.</p>
         </div>
         <div class="feature-card">
           <span class="badge">Clean Fleet</span>
           <h3>Well-Kept AC Cars</h3>
-          <p>Every sedan, Innova Crysta, Fortuner, and Tempo Traveller is cleaned and inspected before pickup.</p>
+          <p style="text-align:justify;">Every Dzire, Ertiga, Innova Crysta, Fortuner, and Tempo Traveller is thoroughly cleaned and inspected before pickup.</p>
         </div>
         <div class="feature-card">
           <span class="badge">24/7 Support</span>
           <h3>Direct Human Help</h3>
-          <p>Talk directly to our Bhopal team on +91 92384 34963 for clear package rates and quick confirmation.</p>
+          <p style="text-align:justify;">Talk directly to our Bhopal dispatch team on +91 92384 34963 for clear package rates and instant confirmation.</p>
         </div>
       </div>
     </div>
@@ -145,7 +181,7 @@ const fleet = [
   <section class="section" id="fleet">
     <div class="container">
       <div class="section-head">
-        <h2>Our Taxi Bhopal Fleet &amp; Rental Packages</h2>
+        <h2>Our Bhopal Cab Fleet &amp; Car Rental Packages</h2>
         <p>Pick the car that fits your group. Indicative chauffeur-driven rates (toll, parking &amp; state tax extra as applicable).</p>
       </div>
 
@@ -165,13 +201,13 @@ const fleet = [
               <span style="font-size:0.8rem;color:#fb923c;font-weight:600;">{car.seats}</span>
               <h3>{car.name}</h3>
               <ul class="rate-list">
-                <li><span>Local Package</span><strong>{car.local}</strong></li>
-                <li><span>Outstation</span><strong>{car.outstation}</strong></li>
+                <li><span>Local Car Rental</span><strong>{car.local}</strong></li>
+                <li><span>Outstation Taxi</span><strong>{car.outstation}</strong></li>
                 <li><span>Wedding/Event</span><strong>{car.wedding}</strong></li>
               </ul>
               <div class="card-actions">
                 <a
-                  href={`https://wa.me/919238434963?text=${encodeURIComponent(`Hello Bhopal Journey, I want to book ${car.name} (Taxi Bhopal).`)}`}
+                  href={`https://wa.me/919238434963?text=${encodeURIComponent(`Hello Bhopal Journey, I want to book ${car.name} cab in Bhopal.`)}`}
                   target="_blank" rel="noopener" class="btn btn-wa" style="font-size:0.82rem;padding:9px;"
                 >WhatsApp</a>
                 <button type="button" class="btn btn-outline quote-btn" data-car={car.name} style="font-size:0.82rem;padding:9px;">Select Quote</button>
@@ -179,6 +215,41 @@ const fleet = [
             </div>
           </div>
         ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Outstation Taxi Routes from Bhopal -->
+  <section class="section" id="outstation-routes">
+    <div class="container">
+      <div class="section-head">
+        <h2>Popular Outstation Cab Routes &amp; Approximate Fares</h2>
+        <p>Estimated round-trip chauffeur-driven taxi fares from Bhopal (toll, parking &amp; driver night allowance as applicable).</p>
+      </div>
+
+      <div style="overflow-x:auto;border:1px solid rgba(255,255,255,0.1);border-radius:12px;">
+        <table style="width:100%;border-collapse:collapse;text-align:left;font-size:0.93rem;">
+          <thead>
+            <tr style="background:rgba(255,255,255,0.06);color:#fb923c;">
+              <th style="padding:13px 15px;">Outstation Route</th>
+              <th style="padding:13px 15px;">Approx. Distance</th>
+              <th style="padding:13px 15px;">Sedan (Dzire/Amaze)</th>
+              <th style="padding:13px 15px;">SUV (Ertiga)</th>
+              <th style="padding:13px 15px;">Innova Crysta</th>
+            </tr>
+          </thead>
+          <tbody>
+            {outstationRoutes.map((item) => (
+              <tr style="border-top:1px solid rgba(255,255,255,0.08);">
+                <td style="padding:12px 15px;font-weight:600;color:#fff;">{item.route}</td>
+                <td style="padding:12px 15px;color:#cbd5e1;">{item.distance}</td>
+                <td style="padding:12px 15px;color:#cbd5e1;">{item.dzire}</td>
+                <td style="padding:12px 15px;color:#cbd5e1;">{item.ertiga}</td>
+                <td style="padding:12px 15px;color:#cbd5e1;">{item.crysta}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
@@ -217,8 +288,8 @@ const fleet = [
               <span>Day &amp; night dispatch across Bhopal, MP &amp; all-India trips.</span>
             </div>
             <div class="gmb-stat-card">
-              <strong>Serving Since 2023</strong>
-              <span>Trusted local base at Raj Business Park 3, Minal Gate 02.</span>
+              <strong>Prime Bhopal Hub</strong>
+              <span>Trusted local office at Raj Business Park 3, Minal Gate 02.</span>
             </div>
             <div class="gmb-stat-card">
               <strong>Chauffeur-Driven</strong>
@@ -239,8 +310,8 @@ const fleet = [
   <section class="section" id="areas">
     <div class="container">
       <div class="section-head">
-        <h2>Doorstep Taxi Pickup Across Bhopal</h2>
-        <p>24/7 chauffeur-driven cab service available across all major Bhopal localities, railway stations, and Raja Bhoj Airport.</p>
+        <h2>24/7 Doorstep Taxi &amp; Cab Pickup Across Bhopal</h2>
+        <p>Fast chauffeur-driven car rental and cab pickup available across all major Bhopal localities, railway stations, and Raja Bhoj Airport.</p>
       </div>
 
       <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
@@ -260,12 +331,31 @@ const fleet = [
     </div>
   </section>
 
+  <!-- Homepage FAQs -->
+  <section class="section" id="home-faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Taxi, Cab &amp; Car Rental FAQs in Bhopal</h2>
+        <p>Quick answers about local packages, airport pickup, outstation rates, and wedding car bookings.</p>
+      </div>
+
+      <div style="display:grid;gap:12px;">
+        {homeFaqs.map((faq, idx) => (
+          <details open={idx === 0} style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:15px 18px;">
+            <summary style="font-weight:700;cursor:pointer;color:#fff;font-size:1rem;">{faq.q}</summary>
+            <p style="margin:10px 0 0;color:#cbd5e1;font-size:0.94rem;line-height:1.65;text-align:justify;">{faq.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <!-- Bottom CTA -->
   <section class="section" style="padding-top:10px;">
     <div class="container">
       <div class="cta-banner">
         <div>
-          <h2 style="font-size:1.55rem;margin-bottom:6px;">Ready to Book Your Next Taxi Bhopal Ride?</h2>
+          <h2 style="font-size:1.55rem;margin-bottom:6px;">Ready to Book Your Next Cab or Car Rental in Bhopal?</h2>
           <p style="color:#cbd5e1;font-size:0.95rem;">Call +91 92384 34963 or message us on WhatsApp for transparent trip and wedding car packages.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
@@ -296,7 +386,7 @@ const fleet = [
       btn.addEventListener('click', () => {
         const car = btn.getAttribute('data-car');
         const msg = document.getElementById('message');
-        if (msg) msg.value = `I would like a Taxi Bhopal quote for ${car} (Chauffeur-Driven).`;
+        if (msg) msg.value = `I would like a Bhopal cab / car rental quote for ${car} (Chauffeur-Driven).`;
         document.getElementById('inquiry')?.scrollIntoView({ behavior: 'smooth' });
       });
     });
@@ -306,7 +396,7 @@ const fleet = [
       const name = document.getElementById('name').value;
       const mobile = document.getElementById('mobile').value;
       const message = document.getElementById('message').value;
-      const text = `New Taxi Bhopal Inquiry - Bhopal Journey%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(mobile)}%0AMessage: ${encodeURIComponent(message)}`;
+      const text = `New Cab / Car Rental Inquiry - Bhopal Journey%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(mobile)}%0AMessage: ${encodeURIComponent(message)}`;
       window.open(`https://wa.me/919238434963?text=${text}`, '_blank', 'noopener');
     });
   </script>
