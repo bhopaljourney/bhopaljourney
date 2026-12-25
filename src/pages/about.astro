@@ -1,23 +1,54 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 const aboutImg = "/images/about-bhopal-journey-chauffeur.webp";
+
+const aboutSchema = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "Bhopal Journey — About Us, Fleet & Cab Service in Bhopal",
+  "url": "https://bhopaljourney.com/about",
+  "description": "About Bhopal Journey at Minal Residency, Bhopal. Rated 4.9★ on Google for chauffeur-driven cabs, car rental, airport transfers & weddings.",
+  "mainEntity": {
+    "@type": ["TaxiService", "AutoRental", "LocalBusiness"],
+    "name": "Bhopal Journey",
+    "alternateName": "Bhopal Journey Bhopal",
+    "url": "https://bhopaljourney.com/",
+    "telephone": "+919238434963",
+    "email": "Info.bhopaljourney@gmail.com",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "18"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency",
+      "addressLocality": "Bhopal",
+      "addressRegion": "MP",
+      "postalCode": "462041",
+      "addressCountry": "IN"
+    }
+  }
+};
 ---
 
 <BaseLayout
-  title="About Bhopal Journey | Trusted Taxi Service in Bhopal Since 2023"
-  description="Learn about Bhopal Journey (Est. 2023 at Minal Residency, Bhopal). A 4.9★ rated chauffeur-driven taxi service in Bhopal offering clean AC cars for local packages, outstation round trips, select one-way routes, and weddings."
-  keywords="Bhopal Journey, about Bhopal Journey, taxi service in Bhopal, Bhopal taxi, chauffeur driven car rental Bhopal, Minal Residency taxi Bhopal, best cab service in Bhopal"
+  title="Bhopal Journey | About Us, Fleet & Cab Service in Bhopal"
+  description="About Bhopal Journey at Minal Residency, Bhopal. Rated 4.9★ on Google for chauffeur-driven cabs, car rental, airport transfers & weddings. Call 9238434963."
+  keywords="Bhopal Journey, about Bhopal Journey, Bhopal Journey Bhopal, Bhopal Journey cab service, Bhopal Journey car rental, Minal Residency taxi Bhopal, Bhopal Journey reviews"
   lang="en-IN"
   image={aboutImg}
 >
+  <script type="application/ld+json" set:html={JSON.stringify(aboutSchema)} />
+
   <div class="container">
     <article class="prose">
-      <span class="badge prose-badge">Bhopal Journey • Serving Bhopal Since 2023</span>
-      <h1>About Bhopal Journey — A Local Taxi Service in Bhopal Built on Trust</h1>
+      <span class="badge prose-badge">Bhopal Journey • 4.9★ Rated Local Cab &amp; Car Rental</span>
+      <h1>Bhopal Journey – About Our Chauffeur-Driven Cab &amp; Car Rental in Bhopal</h1>
       <img
         src={aboutImg}
-        alt="Uniformed Bhopal Journey Chauffeur Welcoming Passenger by Upper Lake Bhopal - Taxi Service in Bhopal"
-        title="About Bhopal Journey — Trusted Chauffeur-Driven Taxi Service in Bhopal"
+        alt="Bhopal Journey Chauffeur Welcoming Passenger by Upper Lake Bhopal"
+        title="Bhopal Journey — About Our Cab & Car Rental Service in Bhopal"
         class="featured-img"
         width="960"
         height="540"
@@ -27,28 +58,46 @@ const aboutImg = "/images/about-bhopal-journey-chauffeur.webp";
       />
 
       <p style="text-align: justify;">
-        Booking a reliable <strong>taxi service in Bhopal</strong> should feel straightforward, safe, and personal. When we started <strong>Bhopal Journey</strong> in 2023 from our office at Raj Business Park 3, Minal Gate 02 (near Ayodhya Bypass, Minal Residency), our goal was simple: give families, tourists, and corporate guests clean air-conditioned cars with courteous local drivers who value punctuality over rushing from one fare to the next.
+        <strong>Bhopal Journey</strong> is a dedicated local <a href="/" style="color: #fb923c; font-weight: 600;">taxi &amp; cab service in Bhopal</a> headquartered at Raj Business Park 3, Minal Gate 02 (near Ayodhya Bypass, Minal Residency). Built for families, corporate travelers, tourists, and wedding guests, <strong>Bhopal Journey</strong> delivers well-maintained air-conditioned vehicles paired with courteous, verified local chauffeurs who prioritize punctuality and comfort on every trip.
       </p>
 
       <p style="text-align: justify;">
-        Unlike impersonal aggregator apps where drivers frequently cancel or treat long trips like short city hops, <strong>Bhopal Journey</strong> is run by a dedicated local dispatch team. We specialize in <strong>chauffeur-driven round trips, hourly Bhopal local packages, corporate travel, and decorated wedding cars</strong>, while also accommodating point-to-point local drops and outstation one-way rides depending on route and vehicle availability.
+        Unlike automated app aggregators where rides are frequently canceled at the last minute or priced unpredictably during peak hours, <strong>Bhopal Journey</strong> is managed directly by an on-ground Bhopal dispatch team. Whether a traveler needs an early-morning pickup for Raja Bhoj Airport, a full-day local car rental for city meetings, a decorated luxury car for a wedding baraat, or a multi-day family tour across Madhya Pradesh, every booking is coordinated personally from start to finish.
       </p>
 
-      <h2>Why Travelers &amp; Families Trust Bhopal Journey</h2>
+      <h2>How Bhopal Journey Plans Every Ride</h2>
       <p style="text-align: justify;">
-        Over the years, guests across Bhopal and Madhya Pradesh have rated us <strong>4.9★ on Google</strong> because we keep every promise simple and transparent. Whether you are planning a peaceful morning drive along Bhojtal (Upper Lake), a same-day family darshan to Ujjain Mahakaleshwar or Sanchi, or baraat logistics for a wedding in Bhopal, your trip is planned around your schedule.
+        Driving across Bhopal requires genuine local familiarity—from navigating busy commercial stretches around <a href="/taxi-in/mp-nagar/" style="color: #fb923c;">MP Nagar</a>, <a href="/taxi-in/new-market-tt-nagar/" style="color: #fb923c;">New Market</a>, and Old Bhopal to timing departures smoothly for <a href="/taxi-in/habibganj-rani-kamlapati/" style="color: #fb923c;">Rani Kamlapati Railway Station</a>, <a href="/taxi-in/bhopal-junction-hamidia-road/" style="color: #fb923c;">Bhopal Junction</a>, and <a href="/taxi-in/airport-lalghati/" style="color: #fb923c;">Raja Bhoj Airport</a>. At <strong>Bhopal Journey</strong>, we follow a straightforward, accountable dispatch workflow for every customer:
       </p>
 
       <ul>
-        <li style="text-align: justify;"><strong>Inspected, Clean Fleet:</strong> From fuel-efficient Swift Dzire and Honda Amaze sedans to spacious Maruti Ertiga, Toyota Innova Crysta, Fortuner, and 12/17-seater Tempo Travellers, every car is washed, sanitized, and checked before pickup.</li>
-        <li style="text-align: justify;"><strong>Experienced Local Chauffeurs:</strong> Our drivers are background-verified, polite, and well-versed with Bhopal city lanes as well as NH-52, Pachmarhi ghats, and interstate highways.</li>
-        <li style="text-align: justify;"><strong>Clear, Honest Pricing:</strong> You get a direct quote on <strong>+91 92384 34963</strong> before your journey begins—with transparent per-km or hourly package slabs and actual toll, state tax, and parking terms.</li>
-        <li style="text-align: justify;"><strong>24/7 Human Support from Bhopal:</strong> Need an early-morning Raja Bhoj Airport pickup or a last-minute itinerary adjustment? You speak directly to our Bhopal team, never an automated call center.</li>
+        <li style="text-align: justify;"><strong>Direct Route &amp; Fare Consultation:</strong> When you call <strong>+91 92384 34963</strong> or send a WhatsApp inquiry, our team listens to your exact itinerary—number of passengers, luggage count, pickup locality, and halts—and shares a clear per-kilometer or hourly package quote with no hidden surprises.</li>
+        <li style="text-align: justify;"><strong>Right Vehicle Allocation:</strong> Based on your group size, we assign the right car from our <a href="/#fleet" style="color: #fb923c; font-weight: 600;">Bhopal cab fleet</a>—compact AC sedans (Swift Dzire, Honda Amaze) for solo executives and couples, 7-seater Maruti Ertiga and Toyota Innova Crysta MUVs/SUVs for family comfort, Toyota Fortuner and luxury sedans (Audi, BMW, Mercedes) for VIP guests, and 12/17-seater Tempo Travellers for group tours.</li>
+        <li style="text-align: justify;"><strong>Advance Chauffeur Details:</strong> Before your scheduled pickup time, you receive the assigned chauffeur’s name, mobile number, and vehicle registration number so there is zero waiting or confusion at your doorstep, hotel, or arrival gate.</li>
+        <li style="text-align: justify;"><strong>Transparent Trip Billing &amp; GST Invoices:</strong> Local packages (8 Hrs / 80 Km) and outstation round-trip readings are tracked clearly from garage/pickup to drop, with proper GST invoices available for corporate offices and industrial travelers.</li>
       </ul>
 
-      <h2>Our Office &amp; Direct Booking Desk</h2>
+      <h2>What Sets Bhopal Journey Apart</h2>
       <p style="text-align: justify;">
-        Visit or contact us anytime at <strong>Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, Madhya Pradesh 462041</strong>. Call <strong>+91 92384 34963</strong> or message us on WhatsApp to plan your next local ride, outstation round trip, or wedding car booking.
+        Guests across Bhopal and neighboring cities have rated <strong>Bhopal Journey 4.9★ on Google</strong> because we treat every booking—whether a short station drop or a 1,000-kilometer outstation journey—with the same discipline:
+      </p>
+
+      <ul>
+        <li style="text-align: justify;"><strong>Inspected, Clean AC Fleet:</strong> Every car goes through interior cleaning, AC cooling checks, tire inspection, and fuel readiness before heading out for pickup, ensuring comfortable travel even during peak Madhya Pradesh summers.</li>
+        <li style="text-align: justify;"><strong>Highway-Experienced Local Chauffeurs:</strong> Our drivers are background-verified, polite, and experienced on both city roads—covering <a href="/taxi-in/arera-colony/" style="color: #fb923c;">Arera Colony</a>, <a href="/taxi-in/kolar-road/" style="color: #fb923c;">Kolar Road</a>, <a href="/taxi-in/minal-residency/" style="color: #fb923c;">Minal Residency</a>, and <a href="/taxi-in/hoshangabad-road/" style="color: #fb923c;">Hoshangabad Road</a>—and major outstation routes to Ujjain Mahakaleshwar, Indore, Pachmarhi ghats, Sanchi Stupa, Bhojpur, and Omkareshwar.</li>
+        <li style="text-align: justify;"><strong>Dedicated Corporate &amp; Industrial Support:</strong> We regularly assist business visitors, consultants, and teams commuting between Bhopal city hotels and industrial hubs in Mandideep and Govindpura with punctual full-day car rentals and GST-compliant billing.</li>
+        <li style="text-align: justify;"><strong>Complete Wedding &amp; Event Fleet Coordination:</strong> From flower-decorated bridal cars to multiple guest shuttles and baraat Tempo Travellers, our team coordinates vehicle arrival timings with wedding planners and venues across Bhopal.</li>
+        <li style="text-align: justify;"><strong>24/7 Human Assistance from Bhopal:</strong> Flight delayed at Raja Bhoj Airport or train arriving late at night? You speak directly to our local Bhopal coordinator on <strong>+91 92384 34963</strong> rather than waiting in an automated IVR queue.</li>
+      </ul>
+
+      <h2>Explore Bhopal &amp; Madhya Pradesh With Us</h2>
+      <p style="text-align: justify;">
+        Beyond everyday city rides, <strong>Bhopal Journey</strong> helps visitors and local families plan curated day trips and weekend getaways. You can browse our <a href="/travelogue" style="color: #fb923c; font-weight: 600;">Bhopal Travelogue &amp; Route Guides</a> for practical distance, timing, and sightseeing tips—including our detailed <a href="/blog/bhopal-to-ujjain-taxi-guide" style="color: #fb923c;">Bhopal to Ujjain Taxi Guide</a> and <a href="/blog/wedding-car-rental-bhopal" style="color: #fb923c;">Wedding Car Rental Bhopal Guide</a>—or check all our <a href="/services" style="color: #fb923c; font-weight: 600;">cab &amp; car rental services</a>.
+      </p>
+
+      <h2>Bhopal Journey Office &amp; Direct Booking Desk</h2>
+      <p style="text-align: justify;">
+        Visit or contact <strong>Bhopal Journey</strong> anytime at <strong>Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, Madhya Pradesh 462041</strong>. Call <strong>+91 92384 34963</strong>, email <strong>Info.bhopaljourney@gmail.com</strong>, or message us on WhatsApp to confirm your cab in minutes.
       </p>
 
       <div class="prose-cta-box">
