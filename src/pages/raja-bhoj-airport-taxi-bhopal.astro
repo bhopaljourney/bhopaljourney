@@ -1,0 +1,643 @@
+---
+const pageUrl = "https://bhopaljourney.com/raja-bhoj-airport-taxi-bhopal";
+const pageTitle = "Raja Bhoj Airport Taxi Bhopal | 24/7 Pickup & Drop — Bhopal Journey";
+const pageDesc = "Book 24/7 Raja Bhoj Airport (BHO) taxi in Bhopal with Bhopal Journey. Punctual flight-tracked pickups, clean AC Dzire, Ertiga & Innova Crysta cabs, and GST billing. Call 9238434963.";
+const ogImage = "https://bhopaljourney.com/images/services-bhopal-airport-fleet.webp";
+
+const airportFaqs = [
+  {
+    q: "How do I book a 24/7 taxi from Raja Bhoj Airport (BHO) Bhopal?",
+    a: "Call or WhatsApp Bhopal Journey anytime on +91 92384 34963 with your flight number, arrival time, and drop locality in Bhopal. Our dispatch desk shares the chauffeur name, mobile number, and vehicle registration details in advance so your cab is ready before you exit arrivals."
+  },
+  {
+    q: "What is the taxi fare from Raja Bhoj Airport to MP Nagar, Arera Colony, or Kolar Road?",
+    a: "Airport transfers in Bhopal depend on pickup/drop distance and vehicle category (Swift Dzire/Honda Amaze sedan, Maruti Ertiga, or Toyota Innova Crysta). Use our instant quote form above or WhatsApp +91 92384 34963 for an upfront fixed transfer quote with no surge pricing."
+  },
+  {
+    q: "What happens if my flight to Bhopal is delayed?",
+    a: "We track live arrival schedules for IndiGo and Air India flights at Raja Bhoj Airport. If your flight is delayed, our Bhopal dispatch team adjusts your chauffeur pickup timing smoothly without last-minute cancellations."
+  },
+  {
+    q: "Can I book an outstation cab directly from Raja Bhoj Airport to Ujjain, Sanchi, or Pachmarhi?",
+    a: "Yes. You can book a direct chauffeur-driven cab from Raja Bhoj Airport (BHO) to Ujjain Mahakaleshwar, Sanchi Stupa, Indore, Pachmarhi, or Mandideep industrial area with transparent per-km round-trip or custom itinerary billing."
+  },
+  {
+    q: "Do you provide corporate airport transfers with GST invoices in Bhopal?",
+    a: "Yes. Bhopal Journey provides punctual executive pickups and drops at Raja Bhoj Airport for corporate guests, hotel transfers, and Mandideep/Govindpura visitors with proper GST billing."
+  }
+];
+
+const structuredData = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Taxi Service in Bhopal",
+        "item": "https://bhopaljourney.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Raja Bhoj Airport Taxi Bhopal",
+        "item": pageUrl
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Raja Bhoj Airport Taxi & Cab Transfer in Bhopal",
+    "serviceType": "Airport Taxi Transfer",
+    "url": pageUrl,
+    "provider": {
+      "@type": ["TaxiService", "AutoRental", "LocalBusiness"],
+      "name": "Bhopal Journey",
+      "url": "https://bhopaljourney.com/",
+      "telephone": "+919238434963",
+      "email": "Info.bhopaljourney@gmail.com",
+      "priceRange": "₹₹",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "18"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency",
+        "addressLocality": "Bhopal",
+        "addressRegion": "MP",
+        "postalCode": "462041",
+        "addressCountry": "IN"
+      }
+    },
+    "areaServed": {
+      "@type": "Airport",
+      "name": "Raja Bhoj International Airport (BHO), Bhopal"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": airportFaqs.map((item) => ({
+      "@type": "Question",
+      "name": item.q,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": item.a
+      }
+    }))
+  }
+];
+---
+
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={pageDesc} />
+  <meta name="keywords" content="Raja Bhoj Airport taxi Bhopal, Bhopal airport cab booking, BHO airport pickup and drop, Bhopal airport to Ujjain taxi, Bhopal airport to MP Nagar cab, Bhopal Journey airport taxi" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href={pageUrl} />
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bhopal Journey" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={pageDesc} />
+  <meta property="og:url" content={pageUrl} />
+  <meta property="og:image" content={ogImage} />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={pageDesc} />
+  <meta name="twitter:image" content={ogImage} />
+
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  <style>
+    :root {
+      --bg: #071124;
+      --surface: #0e1c38;
+      --surface-2: #14264b;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #f97316;
+      --accent-hover: #ea580c;
+      --wa: #16a34a;
+      --wa-hover: #15803d;
+      --radius: 14px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-bottom: 68px;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 18px; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(7, 17, 36, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; min-height: 64px;
+    }
+    .brand {
+      font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a:hover { color: #ffffff; }
+    .nav-home-pill {
+      color: #fdba74 !important; font-weight: 700;
+    }
+    .header-phone {
+      background: var(--accent); color: #ffffff; font-weight: 700;
+      padding: 8px 14px; border-radius: 999px; font-size: 0.88rem; white-space: nowrap;
+    }
+    .header-phone:hover { background: var(--accent-hover); }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      font-size: 0.84rem; color: #94a3b8; margin-bottom: 14px;
+      display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+    }
+    .breadcrumb a { color: #fb923c; font-weight: 700; }
+    .breadcrumb a:hover { text-decoration: underline; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem;
+      border: 1px solid transparent; cursor: pointer; transition: 0.18s ease;
+    }
+    .btn-accent { background: var(--accent); color: #ffffff; }
+    .btn-accent:hover { background: var(--accent-hover); }
+    .btn-wa { background: var(--wa); color: #ffffff; }
+    .btn-wa:hover { background: var(--wa-hover); }
+    .btn-outline { background: rgba(255, 255, 255, 0.04); border-color: var(--border); color: #ffffff; }
+    .btn-outline:hover { border-color: var(--accent); color: #fb923c; }
+
+    /* Hero */
+    .hero {
+      padding: 30px 0 46px;
+      background: radial-gradient(circle at top right, rgba(249, 115, 22, 0.16), transparent 55%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center;
+    }
+    .badge {
+      display: inline-block; background: rgba(249, 115, 22, 0.16); color: #fdba74;
+      border: 1px solid rgba(249, 115, 22, 0.35);
+      padding: 5px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .hero-tagline {
+      font-size: 0.78rem; letter-spacing: 0.08em; color: #94a3b8;
+      font-weight: 700; margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.4vw, 2.55rem);
+      line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 14px;
+    }
+    .hero-desc { color: var(--muted); font-size: 1.02rem; text-align: justify; margin-bottom: 22px; }
+    .hero-cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    /* Homepage Hub Bar */
+    .home-hub-strip {
+      background: var(--surface-2);
+      border-bottom: 1px solid rgba(249, 115, 22, 0.3);
+      padding: 14px 0;
+    }
+    .home-hub-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 14px; flex-wrap: wrap;
+    }
+    .home-hub-text { font-size: 0.93rem; color: #f1f5f9; }
+    .home-hub-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(249, 115, 22, 0.18); border: 1px solid rgba(249, 115, 22, 0.45);
+      color: #fdba74; font-weight: 700; font-size: 0.88rem;
+      padding: 7px 14px; border-radius: 999px;
+    }
+    .home-hub-link:hover { background: var(--accent); color: #ffffff; }
+
+    /* Form Card */
+    .form-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 22px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    .form-card h2 { font-size: 1.22rem; margin-bottom: 14px; }
+    .form-group { display: flex; flex-direction: column; gap: 11px; }
+    .form-group input, .form-group select {
+      width: 100%; padding: 11px 13px; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--bg);
+      color: #ffffff; font-size: 0.94rem;
+    }
+    .form-group input:focus, .form-group select:focus {
+      outline: 2px solid var(--accent); border-color: transparent;
+    }
+    .form-submit-btn { width: 100%; margin-top: 2px; }
+    .form-note { font-size: 0.78rem; color: var(--muted); text-align: center; }
+
+    /* Sections */
+    .section { padding: 48px 0; border-bottom: 1px solid var(--border); }
+    .section-head { margin-bottom: 24px; }
+    .section-head h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); margin-bottom: 8px; }
+    .section-head p { color: var(--muted); max-width: 820px; }
+
+    /* Table */
+    .table-wrap {
+      width: 100%; overflow-x: auto; background: var(--surface);
+      border: 1px solid var(--border); border-radius: var(--radius);
+    }
+    .fare-table { width: 100%; border-collapse: collapse; min-width: 580px; font-size: 0.94rem; }
+    .fare-table th, .fare-table td {
+      padding: 13px 16px; text-align: left; border-bottom: 1px solid var(--border);
+    }
+    .fare-table th { background: var(--surface-2); color: #ffffff; font-weight: 700; }
+    .fare-table tr:last-child td { border-bottom: none; }
+    .link-orange { color: #fb923c; font-weight: 600; }
+    .link-orange:hover { text-decoration: underline; }
+    .table-btn { padding: 6px 12px; font-size: 0.82rem; border-radius: 8px; }
+
+    /* Cards Grid */
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .feature-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 18px;
+    }
+    .feature-card h3 { font-size: 1.05rem; margin-bottom: 8px; color: #ffffff; }
+    .feature-card p { font-size: 0.92rem; color: var(--muted); text-align: justify; }
+
+    /* Homepage Pillar Card */
+    .pillar-card {
+      margin-top: 26px;
+      background: linear-gradient(135deg, var(--surface-2), var(--surface));
+      border: 1px solid rgba(249, 115, 22, 0.35);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .pillar-card h3 { font-size: 1.18rem; margin-bottom: 6px; color: #ffffff; }
+    .pillar-card p { font-size: 0.93rem; color: var(--muted); max-width: 660px; }
+
+    /* FAQ */
+    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+    .faq-item {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px 18px;
+    }
+    .faq-item summary { cursor: pointer; font-weight: 700; font-size: 1.01rem; color: #ffffff; }
+    .faq-ans { margin-top: 10px; color: var(--muted); font-size: 0.94rem; text-align: justify; }
+
+    /* CTA Banner */
+    .cta-banner {
+      margin-top: 32px; background: linear-gradient(135deg, var(--surface-2), var(--surface));
+      border: 1px solid rgba(249, 115, 22, 0.35); border-radius: var(--radius);
+      padding: 24px; display: flex; align-items: center; justify-content: space-between;
+      gap: 18px; flex-wrap: wrap;
+    }
+    .cta-banner h2 { font-size: 1.3rem; margin-bottom: 4px; }
+    .cta-sub { color: var(--muted); font-size: 0.94rem; }
+    .cta-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    /* Footer */
+    footer { padding: 34px 0 24px; color: var(--muted); font-size: 0.88rem; }
+    .footer-grid {
+      display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+      padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
+    .footer-links a:hover { color: #fb923c; }
+    .copyright { margin-top: 14px; font-size: 0.82rem; color: #94a3b8; }
+
+    /* Sticky Mobile Bar */
+    .sticky-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      display: none; grid-template-columns: 1fr 1fr;
+      background: var(--bg); border-top: 1px solid var(--border);
+    }
+    .sticky-bar a {
+      padding: 13px 10px; text-align: center; font-weight: 800; font-size: 0.95rem;
+    }
+    .sticky-call { background: var(--accent); color: #ffffff; }
+    .sticky-wa { background: var(--wa); color: #ffffff; }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 600px) {
+      .grid-4 { grid-template-columns: 1fr; }
+      .sticky-bar { display: grid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand" title="Bhopal Journey — Taxi Service in Bhopal">Bhopal <span>Journey</span></a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/" class="nav-home-pill">Taxi Service in Bhopal (Home)</a>
+        <a href="/#fleet">Fleet &amp; Tariff</a>
+        <a href="/services">Services</a>
+        <a href="/about">About</a>
+        <a href="/faq">FAQ</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a href="tel:+919238434963" class="header-phone">📞 +91 92384 34963</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + Instant Airport Booking Form -->
+    <section class="hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">← Back to Bhopal Journey Home (Taxi Service in Bhopal)</a>
+          <span>/</span>
+          <span>Raja Bhoj Airport Taxi Bhopal</span>
+        </nav>
+
+        <div class="hero-grid">
+          <div>
+            <span class="badge">24/7 Raja Bhoj Airport (BHO) Cab Desk • 4.9★ Rated</span>
+            <p class="hero-tagline">FLIGHT-TRACKED PICKUPS • ZERO SURGE • VERIFIED CHAUFFEURS</p>
+            <h1>Raja Bhoj Airport Taxi in Bhopal – 24/7 Pickup &amp; Drop</h1>
+            <p class="hero-desc">
+              Arriving at or departing from <strong>Raja Bhoj Airport (BHO), Gandhi Nagar, Bhopal</strong>? Operated by <a href="/" class="link-orange">Bhopal Journey — Taxi Service in Bhopal</a> from Minal Residency, our airport cab desk delivers punctual, chauffeur-driven pickups and drops across MP Nagar, Arera Colony, Kolar Road, Hoshangabad Road, and direct outstation trips to Ujjain, Sanchi, and Pachmarhi.
+            </p>
+            <div class="hero-cta-row">
+              <a href="tel:+919238434963" class="btn btn-accent">📞 Call +91 92384 34963</a>
+              <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20want%20to%20book%20a%20Raja%20Bhoj%20Airport%20taxi%20in%20Bhopal." target="_blank" rel="noopener noreferrer" class="btn btn-wa">💬 Instant WhatsApp Booking</a>
+              <a href="/" class="btn btn-outline">🚖 Full Bhopal Cab Tariff</a>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h2>Book Airport Cab in 30 Seconds</h2>
+            <form id="airportBookingForm" class="form-group">
+              <label for="abType" class="sr-only">Trip Direction</label>
+              <select id="abType" required>
+                <option value="Pickup from Raja Bhoj Airport (BHO)">Pickup from Raja Bhoj Airport (BHO)</option>
+                <option value="Drop to Raja Bhoj Airport (BHO)">Drop to Raja Bhoj Airport (BHO)</option>
+                <option value="Airport to Outstation (Ujjain / Sanchi / Indore)">Airport to Outstation (Ujjain / Sanchi / Indore)</option>
+              </select>
+
+              <label for="abLocality" class="sr-only">Bhopal Locality or Destination</label>
+              <input type="text" id="abLocality" placeholder="Pickup / Drop Area (e.g., MP Nagar, Arera, Minal)" required />
+
+              <label for="abDateTime" class="sr-only">Date & Flight Time</label>
+              <input type="text" id="abDateTime" placeholder="Date, Flight Time & Flight No. (Optional)" required />
+
+              <label for="abCar" class="sr-only">Preferred Car</label>
+              <select id="abCar" required>
+                <option value="Sedan (Swift Dzire / Honda Amaze — 4 Seater)">Sedan (Swift Dzire / Honda Amaze — 4 Seater)</option>
+                <option value="MUV (Maruti Ertiga — 6/7 Seater)">MUV (Maruti Ertiga — 6/7 Seater)</option>
+                <option value="SUV (Toyota Innova Crysta — 7 Seater)">SUV (Toyota Innova Crysta — 7 Seater)</option>
+                <option value="Luxury / Group (Fortuner / Tempo Traveller)">Luxury / Group (Fortuner / Tempo Traveller)</option>
+              </select>
+
+              <label for="abPhone" class="sr-only">Your Name & Mobile Number</label>
+              <input type="tel" id="abPhone" placeholder="Your Name & Mobile / WhatsApp Number" required />
+
+              <button type="submit" class="btn btn-accent form-submit-btn">Get Instant Fare on WhatsApp</button>
+              <p class="form-note">Direct Minal Residency desk • Driver &amp; cab details shared before flight</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Strip to Main Homepage -->
+    <div class="home-hub-strip">
+      <div class="container home-hub-inner">
+        <p class="home-hub-text">
+          <strong>Need more than an airport transfer?</strong> Explore 8-hour Bhopal local packages, ₹11/km outstation round trips &amp; wedding cars on our main page.
+        </p>
+        <a href="/" class="home-hub-link">Visit Bhopal Journey Homepage →</a>
+      </div>
+    </div>
+
+    <!-- Distance & Time Guide -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Raja Bhoj Airport (BHO) Distance &amp; Travel Time Across Bhopal</h2>
+          <p>
+            Approximate road distance and typical drive duration from Raja Bhoj Airport via VIP Road and main city corridors. For full-day sightseeing or business meetings after landing, check our <a href="/" class="link-orange">Bhopal local car rental &amp; cab tariff</a>.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="fare-table">
+            <thead>
+              <tr>
+                <th>Bhopal Locality / Hub</th>
+                <th>Approx. Distance</th>
+                <th>Typical Drive Time</th>
+                <th>Quick Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="/taxi-in/airport-lalghati/" class="link-orange">Lalghati &amp; Koh-e-Fiza</a></td>
+                <td>~6 – 8 km</td>
+                <td>15 – 20 mins</td>
+                <td><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20need%20Raja%20Bhoj%20Airport%20cab%20for%20Lalghati%20/%20Koh-e-Fiza." target="_blank" rel="noopener noreferrer" class="btn btn-wa table-btn">Book Cab</a></td>
+              </tr>
+              <tr>
+                <td><a href="/taxi-in/bhopal-junction-hamidia-road/" class="link-orange">Bhopal Junction &amp; New Market</a></td>
+                <td>~12 – 14 km</td>
+                <td>25 – 35 mins</td>
+                <td><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20need%20Raja%20Bhoj%20Airport%20cab%20for%20Bhopal%20Junction%20/%20New%20Market." target="_blank" rel="noopener noreferrer" class="btn btn-wa table-btn">Book Cab</a></td>
+              </tr>
+              <tr>
+                <td><a href="/taxi-in/mp-nagar/" class="link-orange">MP Nagar &amp; Rani Kamlapati Station</a></td>
+                <td>~17 – 19 km</td>
+                <td>35 – 45 mins</td>
+                <td><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20need%20Raja%20Bhoj%20Airport%20cab%20for%20MP%20Nagar%20/%20Rani%20Kamlapati%20Station." target="_blank" rel="noopener noreferrer" class="btn btn-wa table-btn">Book Cab</a></td>
+              </tr>
+              <tr>
+                <td><a href="/taxi-in/minal-residency/" class="link-orange">Minal Residency &amp; Ayodhya Bypass</a></td>
+                <td>~18 – 21 km</td>
+                <td>35 – 45 mins</td>
+                <td><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20need%20Raja%20Bhoj%20Airport%20cab%20for%20Minal%20Residency%20/%20Ayodhya%20Bypass." target="_blank" rel="noopener noreferrer" class="btn btn-wa table-btn">Book Cab</a></td>
+              </tr>
+              <tr>
+                <td><a href="/taxi-in/arera-colony/" class="link-orange">Arera Colony &amp; Hoshangabad Road</a></td>
+                <td>~20 – 24 km</td>
+                <td>40 – 50 mins</td>
+                <td><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20need%20Raja%20Bhoj%20Airport%20cab%20for%20Arera%20Colony%20/%20Hoshangabad%20Road." target="_blank" rel="noopener noreferrer" class="btn btn-wa table-btn">Book Cab</a></td>
+              </tr>
+              <tr>
+                <td><a href="/taxi-in/kolar-road/" class="link-orange">Kolar Road &amp; Mandideep Industrial Area</a></td>
+                <td>~25 – 36 km</td>
+                <td>45 – 65 mins</td>
+                <td><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20need%20Raja%20Bhoj%20Airport%20cab%20for%20Kolar%20Road%20/%20Mandideep." target="_blank" rel="noopener noreferrer" class="btn btn-wa table-btn">Book Cab</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Why Flyers Choose Bhopal Journey for Airport Transfers</h2>
+          <p>Reliable door-to-terminal cab service designed for early-morning and late-night flights.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="feature-card">
+            <h3>✈️ Flight Schedule Tracking</h3>
+            <p>Share your flight number while booking; our team monitors arrival updates so your chauffeur reaches on time even if flights reschedule.</p>
+          </div>
+          <div class="feature-card">
+            <h3>🧳 Clean, Luggage-Ready Fleet</h3>
+            <p>Choose from AC Swift Dzire, Honda Amaze, Maruti Ertiga, or spacious Toyota Innova Crysta on our <a href="/" class="link-orange">Bhopal cab &amp; car rental homepage</a> with ample boot space.</p>
+          </div>
+          <div class="feature-card">
+            <h3>🧾 Transparent &amp; GST Billing</h3>
+            <p>Clear upfront transfer quotes with zero surge pricing, plus GST invoices for corporate executives and hotel guests.</p>
+          </div>
+          <div class="feature-card">
+            <h3>🛕 Direct Airport-to-Ujjain / Sanchi</h3>
+            <p>Land in Bhopal and head straight toward Ujjain Mahakaleshwar (<a href="/blog/bhopal-to-ujjain-taxi-guide" class="link-orange">Ujjain guide</a>), Sanchi, or Pachmarhi in the same cab.</p>
+          </div>
+        </div>
+
+        <!-- Dedicated Homepage Pillar Card -->
+        <div class="pillar-card">
+          <div>
+            <h3>Compare All Bhopal Taxi Rates, Fleet &amp; Outstation Routes</h3>
+            <p>
+              Visit the main <strong>Bhopal Journey</strong> homepage to check per-km tariffs for Dzire, Ertiga, Innova Crysta, Fortuner, and Tempo Travellers, plus 8-hour local packages and decorated wedding cars.
+            </p>
+          </div>
+          <a href="/" class="btn btn-accent">Explore Bhopal Journey Home →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Raja Bhoj Airport Taxi — Frequently Asked Questions</h2>
+          <p>Quick answers about airport pickup points, flight delays, and outstation connections.</p>
+        </div>
+
+        <div class="faq-list">
+          {airportFaqs.map((item, idx) => (
+            <details class="faq-item" open={idx === 0}>
+              <summary>{item.q}</summary>
+              <div class="faq-ans">{item.a}</div>
+            </details>
+          ))}
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <h2>Need an Immediate Cab at Raja Bhoj Airport?</h2>
+            <p class="cta-sub">
+              Call our 24/7 Bhopal dispatch desk or return to <a href="/" class="link-orange">Bhopal Journey — Taxi Service in Bhopal</a> for complete local &amp; outstation packages.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a href="tel:+919238434963" class="btn btn-accent">📞 Call +91 92384 34963</a>
+            <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20need%20an%20urgent%20Raja%20Bhoj%20Airport%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-wa">💬 WhatsApp Now</a>
+            <a href="/" class="btn btn-outline">🏠 Main Homepage</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="/" style="color:#ffffff;font-size:1.05rem;font-weight:800;">Bhopal Journey — Taxi Service in Bhopal</a>
+          <p style="margin-top:4px;max-width:460px;">
+            Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, MP 462041
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="/" style="color:#fb923c;font-weight:700;">Home (Taxi in Bhopal)</a>
+          <a href="/services">Services</a>
+          <a href="/about">About Us</a>
+          <a href="/faq">FAQs</a>
+          <a href="/contact">Contact</a>
+          <a href="/travelogue">Travelogue</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Bhopal Journey • 24/7 Chauffeur-Driven Cab &amp; Car Rental in Bhopal • +91 92384 34963</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Call & WhatsApp Bar -->
+  <div class="sticky-bar">
+    <a href="tel:+919238434963" class="sticky-call">📞 Call Now</a>
+    <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20need%20a%20Raja%20Bhoj%20Airport%20cab." target="_blank" rel="noopener noreferrer" class="sticky-wa">💬 WhatsApp</a>
+  </div>
+
+  <script>
+    const abForm = document.getElementById('airportBookingForm');
+    if (abForm) {
+      abForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const type = (document.getElementById('abType') as HTMLSelectElement | null)?.value || '';
+        const locality = (document.getElementById('abLocality') as HTMLInputElement | null)?.value.trim() || '';
+        const dateTime = (document.getElementById('abDateTime') as HTMLInputElement | null)?.value.trim() || '';
+        const car = (document.getElementById('abCar') as HTMLSelectElement | null)?.value || '';
+        const phone = (document.getElementById('abPhone') as HTMLInputElement | null)?.value.trim() || '';
+
+        const lines = [
+          'Raja Bhoj Airport Cab Inquiry - Bhopal Journey',
+          'Trip: ' + type,
+          'Area / Destination: ' + locality,
+          'Flight / Time: ' + dateTime,
+          'Vehicle: ' + car,
+          'Passenger: ' + phone
+        ];
+        const url = 'https://wa.me/919238434963?text=' + encodeURIComponent(lines.join('\n'));
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+    }
+  </script>
+</body>
+</html>

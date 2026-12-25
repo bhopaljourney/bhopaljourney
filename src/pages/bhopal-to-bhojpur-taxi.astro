@@ -1,0 +1,631 @@
+---
+const pageUrl = "https://bhopaljourney.com/bhopal-to-bhojpur-taxi";
+const pageTitle = "Bhopal to Bhojpur Taxi | Bhojeshwar Temple & Bhimbetka Cab — Bhopal Journey";
+const pageDesc = "Book Bhopal to Bhojpur Temple taxi with Bhopal Journey. Chauffeur-driven AC Dzire, Ertiga & Innova Crysta cabs for Bhojpur darshan, Bhimbetka caves & Sanchi round trips. Call 9238434963.";
+const ogImage = "https://bhopaljourney.com/images/hero-bhopal-lake-taxi.webp";
+
+const bhojpurFaqs = [
+  {
+    q: "What is the distance and travel time from Bhopal to Bhojpur Temple by taxi?",
+    a: "Bhojeshwar Mahadev Temple in Bhojpur is about 28 to 32 km from central Bhopal (via Hoshangabad Road and Mandideep) and typically takes 45 to 60 minutes by chauffeur-driven cab depending on your pickup locality."
+  },
+  {
+    q: "What is the taxi fare from Bhopal to Bhojpur for a round trip?",
+    a: "At Bhopal Journey, an 8-hour / 80-km Bhopal local and Bhojpur round-trip cab package starts at ₹1,800 for a Swift Dzire or Honda Amaze sedan, ₹2,400 for a Maruti Ertiga, ₹3,200 for a Toyota Innova Crysta, and ₹4,500 for a 12-seater Tempo Traveller (toll and parking at actuals)."
+  },
+  {
+    q: "Can we combine Bhojpur Temple and Bhimbetka Rock Shelters in one taxi trip?",
+    a: "Yes. Bhojpur and Bhimbetka (~45 km from Bhopal along the same Hoshangabad Road / NH-46 corridor) are most commonly booked together as a single half-day or full-day round-trip cab package with waiting included at both heritage sites."
+  },
+  {
+    q: "Can we also cover Sanchi Stupa on the same day with Bhojpur and Bhimbetka?",
+    a: "Yes. Many families and tourists book a full-day Bhopal – Bhojpur – Bhimbetka – Sanchi Stupa round-trip cab (~190 km total circuit) with Bhopal Journey for a comfortable same-day heritage and temple tour."
+  },
+  {
+    q: "Do you provide pickups from Rani Kamlapati Station, Bhopal Junction, or Raja Bhoj Airport for Bhojpur?",
+    a: "Yes. Our verified local chauffeurs pick you up directly from Rani Kamlapati Railway Station, Bhopal Junction, Raja Bhoj Airport, or any hotel/home in Bhopal and drop you back after your Bhojpur darshan."
+  }
+];
+
+const structuredData = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Taxi Service in Bhopal",
+        "item": "https://bhopaljourney.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Bhopal to Bhojpur Taxi",
+        "item": pageUrl
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Bhopal to Bhojpur Temple & Bhimbetka Cab Service",
+    "serviceType": "Outstation & Heritage Sightseeing Taxi",
+    "url": pageUrl,
+    "provider": {
+      "@type": ["TaxiService", "AutoRental", "LocalBusiness"],
+      "name": "Bhopal Journey",
+      "url": "https://bhopaljourney.com/",
+      "telephone": "+919238434963",
+      "email": "Info.bhopaljourney@gmail.com",
+      "priceRange": "₹₹",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "18"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency",
+        "addressLocality": "Bhopal",
+        "addressRegion": "MP",
+        "postalCode": "462041",
+        "addressCountry": "IN"
+      }
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Bhopal, Madhya Pradesh" },
+      { "@type": "Place", "name": "Bhojeshwar Temple, Bhojpur, Madhya Pradesh" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": bhojpurFaqs.map((item) => ({
+      "@type": "Question",
+      "name": item.q,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": item.a
+      }
+    }))
+  }
+];
+---
+
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={pageDesc} />
+  <meta name="keywords" content="Bhopal to Bhojpur taxi, Bhojpur temple cab from Bhopal, Bhopal Bhojpur Bhimbetka taxi package, Bhojpur taxi fare Bhopal, car rental Bhopal to Bhojpur, Bhopal Journey" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href={pageUrl} />
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bhopal Journey" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={pageDesc} />
+  <meta property="og:url" content={pageUrl} />
+  <meta property="og:image" content={ogImage} />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={pageDesc} />
+  <meta name="twitter:image" content={ogImage} />
+
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+
+  <style>
+    :root {
+      --bg: #071124;
+      --surface: #0e1c38;
+      --surface-2: #14264b;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #f97316;
+      --accent-hover: #ea580c;
+      --wa: #16a34a;
+      --wa-hover: #15803d;
+      --radius: 14px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-bottom: 68px;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 18px; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(7, 17, 36, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; min-height: 64px;
+    }
+    .brand {
+      font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a:hover { color: #ffffff; }
+    .nav-home-pill { color: #fdba74 !important; font-weight: 700; }
+    .header-phone {
+      background: var(--accent); color: #ffffff; font-weight: 700;
+      padding: 8px 14px; border-radius: 999px; font-size: 0.88rem; white-space: nowrap;
+    }
+    .header-phone:hover { background: var(--accent-hover); }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      font-size: 0.84rem; color: #94a3b8; margin-bottom: 14px;
+      display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+    }
+    .breadcrumb a { color: #fb923c; font-weight: 700; }
+    .breadcrumb a:hover { text-decoration: underline; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem;
+      border: 1px solid transparent; cursor: pointer; transition: 0.18s ease;
+    }
+    .btn-accent { background: var(--accent); color: #ffffff; }
+    .btn-accent:hover { background: var(--accent-hover); }
+    .btn-wa { background: var(--wa); color: #ffffff; }
+    .btn-wa:hover { background: var(--wa-hover); }
+    .btn-outline { background: rgba(255, 255, 255, 0.04); border-color: var(--border); color: #ffffff; }
+    .btn-outline:hover { border-color: var(--accent); color: #fb923c; }
+
+    /* Hero */
+    .hero {
+      padding: 30px 0 46px;
+      background: radial-gradient(circle at top right, rgba(249, 115, 22, 0.16), transparent 55%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center;
+    }
+    .badge {
+      display: inline-block; background: rgba(249, 115, 22, 0.16); color: #fdba74;
+      border: 1px solid rgba(249, 115, 22, 0.35);
+      padding: 5px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .hero-tagline {
+      font-size: 0.78rem; letter-spacing: 0.08em; color: #94a3b8;
+      font-weight: 700; margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.4vw, 2.55rem);
+      line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 14px;
+    }
+    .hero-desc { color: var(--muted); font-size: 1.02rem; text-align: justify; margin-bottom: 22px; }
+    .hero-cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    /* Homepage Hub Bar */
+    .home-hub-strip {
+      background: var(--surface-2);
+      border-bottom: 1px solid rgba(249, 115, 22, 0.3);
+      padding: 14px 0;
+    }
+    .home-hub-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 14px; flex-wrap: wrap;
+    }
+    .home-hub-text { font-size: 0.93rem; color: #f1f5f9; }
+    .home-hub-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(249, 115, 22, 0.18); border: 1px solid rgba(249, 115, 22, 0.45);
+      color: #fdba74; font-weight: 700; font-size: 0.88rem;
+      padding: 7px 14px; border-radius: 999px;
+    }
+    .home-hub-link:hover { background: var(--accent); color: #ffffff; }
+
+    /* Form Card */
+    .form-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 22px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    .form-card h2 { font-size: 1.22rem; margin-bottom: 14px; }
+    .form-group { display: flex; flex-direction: column; gap: 11px; }
+    .form-group input, .form-group select {
+      width: 100%; padding: 11px 13px; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--bg);
+      color: #ffffff; font-size: 0.94rem;
+    }
+    .form-group input:focus, .form-group select:focus {
+      outline: 2px solid var(--accent); border-color: transparent;
+    }
+    .form-submit-btn { width: 100%; margin-top: 2px; }
+    .form-note { font-size: 0.78rem; color: var(--muted); text-align: center; }
+
+    /* Sections */
+    .section { padding: 48px 0; border-bottom: 1px solid var(--border); }
+    .section-head { margin-bottom: 24px; }
+    .section-head h2 { font-size: clamp(1.4rem, 2.5vw, 1.9rem); margin-bottom: 8px; }
+    .section-head p { color: var(--muted); max-width: 820px; }
+
+    /* Table */
+    .table-wrap {
+      width: 100%; overflow-x: auto; background: var(--surface);
+      border: 1px solid var(--border); border-radius: var(--radius);
+    }
+    .fare-table { width: 100%; border-collapse: collapse; min-width: 600px; font-size: 0.94rem; }
+    .fare-table th, .fare-table td {
+      padding: 13px 16px; text-align: left; border-bottom: 1px solid var(--border);
+    }
+    .fare-table th { background: var(--surface-2); color: #ffffff; font-weight: 700; }
+    .fare-table tr:last-child td { border-bottom: none; }
+    .link-orange { color: #fb923c; font-weight: 600; }
+    .link-orange:hover { text-decoration: underline; }
+    .table-btn { padding: 6px 12px; font-size: 0.82rem; border-radius: 8px; }
+
+    /* Cards Grid */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 24px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .feature-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 18px;
+    }
+    .feature-card h3 { font-size: 1.05rem; margin-bottom: 8px; color: #ffffff; }
+    .feature-card p { font-size: 0.92rem; color: var(--muted); text-align: justify; }
+
+    /* Homepage Pillar Card */
+    .pillar-card {
+      margin-top: 26px;
+      background: linear-gradient(135deg, var(--surface-2), var(--surface));
+      border: 1px solid rgba(249, 115, 22, 0.35);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .pillar-card h3 { font-size: 1.18rem; margin-bottom: 6px; color: #ffffff; }
+    .pillar-card p { font-size: 0.93rem; color: var(--muted); max-width: 660px; }
+
+    /* FAQ */
+    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+    .faq-item {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px 18px;
+    }
+    .faq-item summary { cursor: pointer; font-weight: 700; font-size: 1.01rem; color: #ffffff; }
+    .faq-ans { margin-top: 10px; color: var(--muted); font-size: 0.94rem; text-align: justify; }
+
+    /* CTA Banner */
+    .cta-banner {
+      margin-top: 32px; background: linear-gradient(135deg, var(--surface-2), var(--surface));
+      border: 1px solid rgba(249, 115, 22, 0.35); border-radius: var(--radius);
+      padding: 24px; display: flex; align-items: center; justify-content: space-between;
+      gap: 18px; flex-wrap: wrap;
+    }
+    .cta-banner h2 { font-size: 1.3rem; margin-bottom: 4px; }
+    .cta-sub { color: var(--muted); font-size: 0.94rem; }
+    .cta-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    /* Footer */
+    footer { padding: 34px 0 24px; color: var(--muted); font-size: 0.88rem; }
+    .footer-grid {
+      display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+      padding-bottom: 18px; border-bottom: 1px solid var(--border);
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
+    .footer-links a:hover { color: #fb923c; }
+    .copyright { margin-top: 14px; font-size: 0.82rem; color: #94a3b8; }
+
+    /* Sticky Mobile Bar */
+    .sticky-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      display: none; grid-template-columns: 1fr 1fr;
+      background: var(--bg); border-top: 1px solid var(--border);
+    }
+    .sticky-bar a {
+      padding: 13px 10px; text-align: center; font-weight: 800; font-size: 0.95rem;
+    }
+    .sticky-call { background: var(--accent); color: #ffffff; }
+    .sticky-wa { background: var(--wa); color: #ffffff; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-3 { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 600px) {
+      .grid-4 { grid-template-columns: 1fr; }
+      .sticky-bar { display: grid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand" title="Bhopal Journey — Taxi Service in Bhopal">Bhopal <span>Journey</span></a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/" class="nav-home-pill">Taxi Service in Bhopal (Home)</a>
+        <a href="/raja-bhoj-airport-taxi-bhopal">Airport Taxi</a>
+        <a href="/tempo-traveller-rental-bhopal">Tempo Traveller</a>
+        <a href="/services">Services</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a href="tel:+919238434963" class="header-phone">📞 +91 92384 34963</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + Instant Bhojpur Booking Form -->
+    <section class="hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">← Back to Bhopal Journey Home (Taxi Service in Bhopal)</a>
+          <span>/</span>
+          <span>Bhopal to Bhojpur Taxi</span>
+        </nav>
+
+        <div class="hero-grid">
+          <div>
+            <span class="badge">Bhojeshwar Mahadev Temple &amp; Bhimbetka Cab • 4.9★ Rated</span>
+            <p class="hero-tagline">~30 KM FROM BHOPAL • HALF-DAY &amp; FULL-DAY ROUND TRIPS • CLEAN AC FLEET</p>
+            <h1>Bhopal to Bhojpur Taxi – Bhojeshwar Temple &amp; Heritage Cab</h1>
+            <p class="hero-desc">
+              Planning a peaceful darshan at the historic <strong>Bhojeshwar Shiva Temple (Bhojpur)</strong> or a combined heritage trip with <strong>Bhimbetka Rock Shelters</strong> and <strong>Sanchi Stupa</strong>? Operated by <a href="/" class="link-orange">Bhopal Journey — Taxi Service in Bhopal</a>, our chauffeur-driven AC cabs offer doorstep pickups across Bhopal with unhurried waiting time at every monument.
+            </p>
+            <div class="hero-cta-row">
+              <a href="tel:+919238434963" class="btn btn-accent">📞 Call +91 92384 34963</a>
+              <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20want%20to%20book%20a%20Bhopal%20to%20Bhojpur%20taxi." target="_blank" rel="noopener noreferrer" class="btn btn-wa">💬 Book Bhojpur Cab on WhatsApp</a>
+              <a href="/" class="btn btn-outline">🚖 Full Bhopal Cab Tariff</a>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h2>Book Bhopal to Bhojpur Cab</h2>
+            <form id="bhojpurBookingForm" class="form-group">
+              <label for="bjPlan" class="sr-only">Select Tour Circuit</label>
+              <select id="bjPlan" required>
+                <option value="Bhopal to Bhojpur Temple Round Trip (8 Hr / 80 Km)">Bhopal to Bhojpur Temple Round Trip (8 Hr / 80 Km)</option>
+                <option value="Bhopal – Bhojpur Temple + Bhimbetka Caves Round Trip">Bhopal – Bhojpur Temple + Bhimbetka Caves Round Trip</option>
+                <option value="Full-Day Circuit: Bhojpur + Bhimbetka + Sanchi Stupa">Full-Day Circuit: Bhojpur + Bhimbetka + Sanchi Stupa</option>
+              </select>
+
+              <label for="bjPickup" class="sr-only">Pickup Area or Station in Bhopal</label>
+              <input type="text" id="bjPickup" placeholder="Pickup Area (e.g., MP Nagar, Rani Kamlapati, Airport)" required />
+
+              <label for="bjDate" class="sr-only">Travel Date & Pickup Time</label>
+              <input type="text" id="bjDate" placeholder="Travel Date & Preferred Pickup Time" required />
+
+              <label for="bjCar" class="sr-only">Preferred Vehicle</label>
+              <select id="bjCar" required>
+                <option value="Sedan (Swift Dzire / Honda Amaze — ₹1,800 Pkg)">Sedan (Swift Dzire / Honda Amaze — ₹1,800 Pkg)</option>
+                <option value="MUV (Maruti Ertiga — ₹2,400 Pkg)">MUV (Maruti Ertiga — ₹2,400 Pkg)</option>
+                <option value="SUV (Toyota Innova Crysta — ₹3,200 Pkg)">SUV (Toyota Innova Crysta — ₹3,200 Pkg)</option>
+                <option value="12/17 Seater Tempo Traveller (₹4,500 Pkg)">12/17 Seater Tempo Traveller (₹4,500 Pkg)</option>
+              </select>
+
+              <label for="bjPhone" class="sr-only">Your Name & Mobile Number</label>
+              <input type="tel" id="bjPhone" placeholder="Your Name & Mobile / WhatsApp Number" required />
+
+              <button type="submit" class="btn btn-accent form-submit-btn">Get Instant Quote on WhatsApp</button>
+              <p class="form-note">Direct Minal Residency desk • Waiting time at temple included</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Strip to Main Homepage -->
+    <div class="home-hub-strip">
+      <div class="container home-hub-inner">
+        <p class="home-hub-text">
+          <strong>Planning Ujjain, Pachmarhi, or multi-day Madhya Pradesh tours too?</strong> Check complete per-km rates and all vehicles on our main page.
+        </p>
+        <a href="/" class="home-hub-link">Visit Bhopal Journey Homepage →</a>
+      </div>
+    </div>
+
+    <!-- Fare & Circuit Comparison Table -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bhopal to Bhojpur Taxi Tariff &amp; Popular Sightseeing Circuits</h2>
+          <p>
+            Transparent round-trip cab packages from Bhopal with waiting included for temple darshan and photography. See complete fleet tariffs on our <a href="/" class="link-orange">Bhopal car rental &amp; cab service homepage</a>.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="fare-table">
+            <thead>
+              <tr>
+                <th>Vehicle Category</th>
+                <th>Seating</th>
+                <th>Bhojpur Package (8 Hr / 80 Km)</th>
+                <th>Bhojpur + Bhimbetka + Sanchi</th>
+                <th>Quick Booking</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Swift Dzire / Honda Amaze</strong> (AC Sedan)</td>
+                <td>4 + Driver</td>
+                <td><strong>₹1,800</strong> + Toll/Parking</td>
+                <td>₹11/km Outstation Slab</td>
+                <td><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20need%20AC%20Sedan%20for%20Bhopal%20to%20Bhojpur%20trip." target="_blank" rel="noopener noreferrer" class="btn btn-wa table-btn">Book Sedan</a></td>
+              </tr>
+              <tr>
+                <td><strong>Maruti Ertiga</strong> (AC Family MUV)</td>
+                <td>6/7 + Driver</td>
+                <td><strong>₹2,400</strong> + Toll/Parking</td>
+                <td>₹14/km Outstation Slab</td>
+                <td><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20need%20Maruti%20Ertiga%20for%20Bhopal%20to%20Bhojpur%20trip." target="_blank" rel="noopener noreferrer" class="btn btn-wa table-btn">Book Ertiga</a></td>
+              </tr>
+              <tr>
+                <td><strong>Toyota Innova Crysta</strong> (Premium SUV)</td>
+                <td>6/7 + Driver</td>
+                <td><strong>₹3,200</strong> + Toll/Parking</td>
+                <td>₹18/km Outstation Slab</td>
+                <td><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20need%20Innova%20Crysta%20for%20Bhopal%20to%20Bhojpur%20trip." target="_blank" rel="noopener noreferrer" class="btn btn-wa table-btn">Book Crysta</a></td>
+              </tr>
+              <tr>
+                <td><strong>Force Tempo Traveller</strong> (<a href="/tempo-traveller-rental-bhopal" class="link-orange">12/17 Seater</a>)</td>
+                <td>12–17 + Driver</td>
+                <td><strong>₹4,500</strong> + Toll/Parking</td>
+                <td>Custom Group Slab</td>
+                <td><a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20need%20Tempo%20Traveller%20for%20Bhopal%20to%20Bhojpur%20group%20trip." target="_blank" rel="noopener noreferrer" class="btn btn-wa table-btn">Book Coach</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Suggested Route Ideas -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>3 Best Ways to Plan Your Bhojpur Cab Trip From Bhopal</h2>
+          <p>Flexible chauffeur-driven itineraries tailored to your schedule and pickup point.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="feature-card">
+            <h3>🛕 1. Morning Bhojpur Darshan (Half-Day)</h3>
+            <p>Start around 7:30 AM from <a href="/taxi-in/mp-nagar/" class="link-orange">MP Nagar</a>, <a href="/taxi-in/arera-colony/" class="link-orange">Arera Colony</a>, or <a href="/taxi-in/kolar-road/" class="link-orange">Kolar Road</a>, reach Bhojeshwar Temple in ~50 minutes, enjoy peaceful darshan by the Betwa river, and return by afternoon.</p>
+          </div>
+          <div class="feature-card">
+            <h3>🪨 2. Bhojpur + Bhimbetka Caves</h3>
+            <p>Continue ~20 km past Bhojpur along NH-46 to explore the UNESCO World Heritage Bhimbetka Rock Shelters—an ideal 5–6 hour cultural trip for families and visiting guests.</p>
+          </div>
+          <div class="feature-card">
+            <h3>🏛️ 3. Full-Day Heritage Triangle</h3>
+            <p>Cover Bhojpur Temple, Bhimbetka Caves, and Sanchi Stupa in a single full-day round-trip cab with pickup/drop from <a href="/raja-bhoj-airport-taxi-bhopal" class="link-orange">Raja Bhoj Airport</a> or Rani Kamlapati Railway Station.</p>
+          </div>
+        </div>
+
+        <!-- Dedicated Homepage Pillar Card -->
+        <div class="pillar-card">
+          <div>
+            <h3>Explore All Bhopal Sightseeing, Airport &amp; Outstation Cab Packages</h3>
+            <p>
+              Visit the main <strong>Bhopal Journey</strong> homepage to view complete local packages, Ujjain Mahakaleshwar &amp; Pachmarhi round trips, and wedding car rentals across Bhopal.
+            </p>
+          </div>
+          <a href="/" class="btn btn-accent">Explore Bhopal Journey Home →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Bhopal to Bhojpur Taxi — Frequently Asked Questions</h2>
+          <p>Answers on distance, waiting time, and combined Bhimbetka/Sanchi cab packages.</p>
+        </div>
+
+        <div class="faq-list">
+          {bhojpurFaqs.map((item, idx) => (
+            <details class="faq-item" open={idx === 0}>
+              <summary>{item.q}</summary>
+              <div class="faq-ans">{item.a}</div>
+            </details>
+          ))}
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <h2>Book Your Bhopal to Bhojpur Temple Cab Today</h2>
+            <p class="cta-sub">
+              Call our 24/7 Bhopal dispatch desk or return to <a href="/" class="link-orange">Bhopal Journey — Taxi Service in Bhopal</a> for full fleet rates.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a href="tel:+919238434963" class="btn btn-accent">📞 Call +91 92384 34963</a>
+            <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20want%20to%20book%20a%20Bhopal%20to%20Bhojpur%20cab." target="_blank" rel="noopener noreferrer" class="btn btn-wa">💬 WhatsApp Now</a>
+            <a href="/" class="btn btn-outline">🏠 Main Homepage</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="/" style="color:#ffffff;font-size:1.05rem;font-weight:800;">Bhopal Journey — Taxi Service in Bhopal</a>
+          <p style="margin-top:4px;max-width:460px;">
+            Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, MP 462041
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="/" style="color:#fb923c;font-weight:700;">Home (Taxi in Bhopal)</a>
+          <a href="/raja-bhoj-airport-taxi-bhopal">Airport Taxi</a>
+          <a href="/tempo-traveller-rental-bhopal">Tempo Traveller</a>
+          <a href="/services">Services</a>
+          <a href="/about">About Us</a>
+          <a href="/contact">Contact</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Bhopal Journey • 24/7 Chauffeur-Driven Cab &amp; Car Rental in Bhopal • +91 92384 34963</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Call & WhatsApp Bar -->
+  <div class="sticky-bar">
+    <a href="tel:+919238434963" class="sticky-call">📞 Call Now</a>
+    <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20want%20to%20book%20a%20Bhopal%20to%20Bhojpur%20cab." target="_blank" rel="noopener noreferrer" class="sticky-wa">💬 WhatsApp</a>
+  </div>
+
+  <script>
+    const bjForm = document.getElementById('bhojpurBookingForm');
+    if (bjForm) {
+      bjForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const plan = (document.getElementById('bjPlan') as HTMLSelectElement | null)?.value || '';
+        const pickup = (document.getElementById('bjPickup') as HTMLInputElement | null)?.value.trim() || '';
+        const date = (document.getElementById('bjDate') as HTMLInputElement | null)?.value.trim() || '';
+        const car = (document.getElementById('bjCar') as HTMLSelectElement | null)?.value || '';
+        const phone = (document.getElementById('bjPhone') as HTMLInputElement | null)?.value.trim() || '';
+
+        const lines = [
+          'Bhopal to Bhojpur Cab Booking - Bhopal Journey',
+          'Tour Plan: ' + plan,
+          'Pickup Area: ' + pickup,
+          'Date & Time: ' + date,
+          'Vehicle: ' + car,
+          'Passenger: ' + phone
+        ];
+        const url = 'https://wa.me/919238434963?text=' + encodeURIComponent(lines.join('\n'));
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+    }
+  </script>
+</body>
+</html>
