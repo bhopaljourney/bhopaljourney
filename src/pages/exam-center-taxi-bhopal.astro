@@ -89,13 +89,15 @@ const schemaData = {
 ---
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonicalURL} />
+  <link rel="icon" type="image/webp" href="/favicon.webp" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
 
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
@@ -115,10 +117,11 @@ const schemaData = {
       --wa: #22c55e;
       --text: #f8fafc;
       --muted: #cbd5e1;
-      --border: rgba(255, 255, 255, 0.12);
+      --border: rgba(255, 255, 255, 0.14);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { overflow-x: clip; }
 
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -131,85 +134,128 @@ const schemaData = {
     a { color: inherit; text-decoration: none; }
 
     .container {
+      width: 100%;
       max-width: 1160px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 16px;
     }
 
+    /* Top Trust Strip */
     .topbar {
+      background: #050d1d;
       border-bottom: 1px solid var(--border);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--muted);
-      padding: 6px 0;
-      text-align: right;
+      padding: 5px 0;
+      text-align: center;
     }
 
+    @media (min-width: 768px) {
+      .topbar { text-align: right; font-size: 0.78rem; }
+    }
+
+    /* Clean Single-Row Sticky Header */
     header {
       position: sticky;
       top: 0;
-      z-index: 40;
-      background: rgba(7, 17, 36, 0.96);
+      z-index: 100;
+      width: 100%;
+      background: rgba(7, 17, 36, 0.97);
       border-bottom: 1px solid var(--border);
-      padding: 12px 0;
     }
 
     .nav-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
+      min-height: 60px;
+      gap: 8px;
     }
 
-    .brand-wrap { display: flex; flex-direction: column; }
-    .brand { font-size: 1.15rem; font-weight: 800; letter-spacing: 0.5px; }
-    .tagline {
-      display: inline-block;
-      margin-top: 2px;
-      font-size: 0.65rem;
-      font-weight: 700;
-      letter-spacing: 0.8px;
-      background: var(--accent);
-      color: #071124;
-      padding: 1px 6px;
-      border-radius: 3px;
-      width: fit-content;
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: clamp(0.9rem, 3.6vw, 1.15rem);
+      white-space: nowrap;
+      min-width: 0;
     }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand span { color: var(--accent); }
 
     .nav-links {
-      display: flex;
+      display: none;
       align-items: center;
-      gap: 18px;
-      font-size: 0.88rem;
+      gap: 20px;
+      font-size: 0.9rem;
       color: var(--muted);
-      flex-wrap: wrap;
     }
 
     .nav-links a:hover { color: #fff; }
+
+    .header-btns {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .num-hide { display: none; }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 7px;
-      padding: 10px 16px;
-      border-radius: 7px;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 8px;
       font-weight: 700;
-      font-size: 0.88rem;
+      font-size: 0.82rem;
       border: none;
       cursor: pointer;
+      white-space: nowrap;
     }
 
-    .btn-call { background: var(--accent); color: #fff; }
-    .btn-call:hover { background: var(--accent-hover); }
+    .btn-call { background: var(--accent); color: #071124; }
+    .btn-call:hover { background: var(--accent-hover); color: #fff; }
     .btn-wa { background: var(--wa); color: #052e16; }
 
+    @media (min-width: 640px) {
+      .nav-row { min-height: 64px; gap: 12px; }
+      .brand img { width: 40px; height: 40px; }
+      .header-btns { gap: 8px; }
+      .btn { padding: 10px 16px; font-size: 0.9rem; }
+      .num-hide { display: inline; }
+    }
+
+    @media (min-width: 920px) {
+      .nav-links { display: flex; }
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding: 12px 0 0;
+    }
+    .breadcrumb a { color: #fdba74; }
+
+    /* Hero */
     .hero {
       background:
         radial-gradient(circle at 75% 45%, rgba(249, 115, 22, 0.14), transparent 45%),
         linear-gradient(135deg, #09162d 0%, #0d1f3d 60%, #081326 100%);
       border-bottom: 1px solid var(--border);
-      padding: 44px 0;
+      padding: 26px 0 40px;
     }
 
     .hero-grid {
@@ -217,23 +263,23 @@ const schemaData = {
       grid-template-columns: 1.15fr 0.85fr;
       gap: 28px;
       align-items: center;
+      margin-top: 12px;
     }
 
     .pill {
       display: inline-block;
-      background: var(--accent);
-      color: #fff;
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.6px;
+      background: rgba(249, 115, 22, 0.18);
+      color: #fdba74;
+      border: 1px solid rgba(249, 115, 22, 0.55);
+      font-size: 0.75rem;
+      font-weight: 700;
       padding: 5px 12px;
-      border-radius: 5px;
-      text-transform: uppercase;
-      margin-bottom: 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
     }
 
     h1 {
-      font-size: clamp(1.85rem, 3.4vw, 2.55rem);
+      font-size: clamp(1.75rem, 3.6vw, 2.55rem);
       line-height: 1.18;
       font-weight: 800;
       margin-bottom: 14px;
@@ -242,25 +288,24 @@ const schemaData = {
     .hero p {
       color: var(--muted);
       font-size: 0.98rem;
-      max-width: 560px;
-      margin-bottom: 22px;
-      text-align: justify;
+      max-width: 580px;
+      margin-bottom: 20px;
     }
 
-    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
 
     .visual-card {
       background: linear-gradient(160deg, #122647, #091426);
       border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: 14px;
-      padding: 20px;
+      padding: 18px;
     }
 
     .route-nodes {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .node {
@@ -272,12 +317,12 @@ const schemaData = {
     }
 
     .node strong { display: block; color: #fff; }
-    .node span { color: var(--accent); font-size: 0.7rem; }
+    .node span { color: var(--accent); font-size: 0.7rem; font-weight: 700; }
 
     .fleet-preview {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      gap: 10px;
     }
 
     .car-box {
@@ -288,7 +333,7 @@ const schemaData = {
       border-bottom: 4px solid #facc15;
     }
 
-    .car-box .model { font-weight: 800; font-size: 0.92rem; }
+    .car-box .model { font-weight: 800; font-size: 0.9rem; }
     .car-box .meta { font-size: 0.75rem; color: #334155; }
 
     section.block { padding: 30px 0; }
@@ -323,7 +368,6 @@ const schemaData = {
     .body-text {
       color: var(--muted);
       font-size: 0.95rem;
-      text-align: justify;
       margin-bottom: 12px;
     }
 
@@ -387,7 +431,6 @@ const schemaData = {
       margin-top: 10px;
       color: var(--muted);
       font-size: 0.92rem;
-      text-align: justify;
     }
 
     .trust-strip {
@@ -433,11 +476,15 @@ const schemaData = {
       right: 0;
       display: grid;
       grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      padding: 10px 12px;
+      background: #071124;
+      border-top: 1px solid var(--border);
       z-index: 60;
     }
 
-    .sticky-bar a { padding: 14px; text-align: center; font-weight: 800; font-size: 0.95rem; }
-    .sticky-call { background: var(--accent); color: #fff; }
+    .sticky-bar a { padding: 11px; text-align: center; font-weight: 800; font-size: 0.9rem; border-radius: 8px; }
+    .sticky-call { background: var(--accent); color: #071124; }
     .sticky-wa { background: var(--wa); color: #052e16; }
 
     @media (max-width: 860px) {
@@ -454,55 +501,65 @@ const schemaData = {
 <body>
 
   <div class="topbar">
-    <div class="container">★ 4.9 Rated on Google (18 Reviews) • Open 24/7</div>
+    <div class="container">★ 4.9 Rated on Google (18 Reviews) • 24/7 Early Morning Dispatch</div>
   </div>
 
   <header>
     <div class="container nav-row">
-      <div class="brand-wrap">
-        <a href="/" class="brand">BHOPAL JOURNEY</a>
-        <span class="tagline">EXPLORE • EXPERIENCE • ENJOY</span>
-      </div>
-      <nav class="nav-links">
+      <a href="/" class="brand" title="Bhopal Journey Home">
+        <img src="/images/bhopal-journey-crest.webp" alt="Bhopal Journey Logo" width="40" height="40" />
+        <span>BHOPAL<span>JOURNEY</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
         <a href="/">Home</a>
         <a href="/#fleet">Fleet &amp; Packages</a>
-        <a href="/#areas">Service Areas</a>
-        <a href="/contact/">Contact Us</a>
-        <a href={phoneHref} class="btn btn-call">Call {phoneDisplay}</a>
-        <a href={waHref} class="btn btn-wa">WhatsApp Booking</a>
+        <a href="/services">Services</a>
+        <a href="/contact">Contact Us</a>
       </nav>
+
+      <div class="header-btns">
+        <a href={phoneHref} class="btn btn-call">Call<span class="num-hide"> {phoneDisplay}</span></a>
+        <a href={waHref} target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp</a>
+      </div>
     </div>
   </header>
 
   <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <span class="pill">Punctual Exam Day Taxi Service in Bhopal | 5:00 AM Early Morning Assured Pickup</span>
-        <h1>Exam Center Taxi Service in Bhopal – Early Morning &amp; Assured Cab for Students</h1>
-        <p>
-          Reliable, pre-scheduled chauffeur-driven cabs from Rani Kamlapati (Habibganj), Bhopal Junction, hotels, and MP Nagar directly to TCS iON Ayodhya Bypass, Kokta, Raisen Road &amp; Kolar exam centers.
-        </p>
-        <div class="cta-row">
-          <a href={phoneHref} class="btn btn-call">📞 Book Early Morning Cab ({phoneDisplay})</a>
-          <a href={waHref} class="btn btn-wa">WhatsApp Exam Center Location</a>
-        </div>
-      </div>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo; <a href="/services">Services</a> &rsaquo; <span>Exam Center Taxi Bhopal</span>
+      </nav>
 
-      <div class="visual-card" aria-hidden="true">
-        <div class="route-nodes">
-          <div class="node"><span>PICKUP HUB</span><strong>Rani Kamlapati Station</strong></div>
-          <div class="node"><span>PICKUP HUB</span><strong>Bhopal Junction</strong></div>
-          <div class="node"><span>EXAM ZONE</span><strong>TCS iON Ayodhya Bypass</strong></div>
-          <div class="node"><span>EXAM ZONE</span><strong>Kokta &amp; Kolar Road</strong></div>
-        </div>
-        <div class="fleet-preview">
-          <div class="car-box">
-            <div class="model">AC Sedan (Dzire / Amaze)</div>
-            <div class="meta">Clean AC • Boot space for bags</div>
+      <div class="hero-grid">
+        <div>
+          <span class="pill">5:00 AM Early Morning Assured Pickup • Serving Bhopal Since 2023</span>
+          <h1>Exam Center Taxi Service in Bhopal – Early Morning &amp; Assured Cab for Students</h1>
+          <p>
+            Reliable, pre-scheduled chauffeur-driven cabs from Rani Kamlapati (Habibganj), Bhopal Junction, hotels, and MP Nagar directly to TCS iON Ayodhya Bypass, Kokta, Raisen Road &amp; Kolar exam centers.
+          </p>
+          <div class="cta-row">
+            <a href={phoneHref} class="btn btn-call">Call {phoneDisplay}</a>
+            <a href={waHref} target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Exam Location</a>
           </div>
-          <div class="car-box">
-            <div class="model">Family MUV (Ertiga)</div>
-            <div class="meta">6+1 Seater • Batch sharing</div>
+        </div>
+
+        <div class="visual-card" aria-hidden="true">
+          <div class="route-nodes">
+            <div class="node"><span>PICKUP HUB</span><strong>Rani Kamlapati Station</strong></div>
+            <div class="node"><span>PICKUP HUB</span><strong>Bhopal Junction</strong></div>
+            <div class="node"><span>EXAM ZONE</span><strong>TCS iON Ayodhya Bypass</strong></div>
+            <div class="node"><span>EXAM ZONE</span><strong>Kokta &amp; Kolar Road</strong></div>
+          </div>
+          <div class="fleet-preview">
+            <div class="car-box">
+              <div class="model">AC Sedan (Dzire / Amaze)</div>
+              <div class="meta">Clean AC • Boot space for bags</div>
+            </div>
+            <div class="car-box">
+              <div class="model">Family MUV (Ertiga)</div>
+              <div class="meta">6+1 Seater • Batch sharing</div>
+            </div>
           </div>
         </div>
       </div>
@@ -671,20 +728,21 @@ const schemaData = {
     <div class="container">
       <div class="footer-links">
         <a href="/">Home</a>
-        <a href="/taxi-in/bhopal-junction/">Bhopal Junction</a>
-        <a href="/taxi-in/habibganj/">Rani Kamlapati</a>
+        <a href="/services">Services</a>
+        <a href="/taxi-in/bhopal-junction-hamidia-road/">Bhopal Junction</a>
+        <a href="/taxi-in/habibganj-rani-kamlapati/">Rani Kamlapati</a>
         <a href="/taxi-in/mp-nagar/">MP Nagar</a>
         <a href="/taxi-in/kolar-road/">Kolar Road</a>
-        <a href="/contact/">Contact</a>
+        <a href="/contact">Contact</a>
       </div>
       <p>Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency, Bhopal, MP 462041</p>
-      <p>{phoneDisplay} • Info.bhopaljourney@gmail.com • © 2026 Bhopal Journey</p>
+      <p>{phoneDisplay} • Info.bhopaljourney@gmail.com • © 2023–2026 Bhopal Journey</p>
     </div>
   </footer>
 
   <div class="sticky-bar">
-    <a href={phoneHref} class="sticky-call">📞 Call Now</a>
-    <a href={waHref} class="sticky-wa">💬 WhatsApp</a>
+    <a href={phoneHref} class="sticky-call">Call +91 92384 34963</a>
+    <a href={waHref} target="_blank" rel="noopener noreferrer" class="sticky-wa">WhatsApp Booking</a>
   </div>
 
 </body>
