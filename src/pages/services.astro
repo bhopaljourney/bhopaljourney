@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 const serviceList = [
   {
     badge: "City & Sightseeing",
-    title: "Bhopal Local Sightseeing & Hourly Cab Packages",
+    title: "Local Sightseeing & Hourly Cab Packages",
     desc: "Need a clean car for half-day work, hospital visits, shopping, or relaxed sightseeing around Bhopal? Book flexible 8 Hr / 80 Km or 12 Hr / 120 Km chauffeur-driven packages—or point-to-point local drops depending on route availability.",
     points: [
       { label: "Sightseeing Coverage", value: "Bhojtal, Van Vihar, Tribal Museum & Kerwa" },
@@ -16,7 +16,7 @@ const serviceList = [
   },
   {
     badge: "Round-Trip & Select One-Way",
-    title: "Madhya Pradesh & All-India Outstation Taxi",
+    title: "Madhya Pradesh & All-India Outstation Packages",
     desc: "Plan family temple trips, weekend hill-station breaks, or multi-city tours from Bhopal with experienced highway drivers. While dedicated round-trip packages are our core specialty, one-way drops are also available on select routes subject to route and vehicle availability.",
     points: [
       { label: "Popular Routes", value: "Ujjain, Omkareshwar, Pachmarhi & Sanchi" },
@@ -28,7 +28,7 @@ const serviceList = [
   },
   {
     badge: "Shaadi & VIP Fleet",
-    title: "Decorated Wedding & Event Car Rental in Bhopal",
+    title: "Decorated Wedding & Event Car Rental",
     desc: "Make baraat entries, bridal pickups, and guest logistics effortless with well-kept luxury cars and uniformed chauffeurs. Choose fresh marigold and rose floral decoration or sleek ribbon styling.",
     points: [
       { label: "VIP & Bridal Cars", value: "Fortuner, Audi, BMW & Mercedes" },
@@ -52,7 +52,7 @@ const serviceList = [
   },
   {
     badge: "5 AM Student Dispatch",
-    title: "Exam Center Taxi Service in Bhopal",
+    title: "Exam Center Cab & Return Dispatch",
     desc: "Avoid last-minute app waiting and cancellations on exam mornings. Pre-book punctual pickups from Rani Kamlapati, Bhopal Junction, hotels, and MP Nagar directly to TCS iON Ayodhya Bypass, Kokta, Raisen Road, and Kolar exam centers—plus return pickup after your shift.",
     points: [
       { label: "Exam Hubs Covered", value: "TCS iON Ayodhya Bypass, Kokta & Kolar" },
@@ -70,16 +70,16 @@ const areaZones = [
   {
     zone: "Central & Commercial Bhopal",
     areas: [
-      { name: "Taxi in MP Nagar", href: "/taxi-in/mp-nagar/" },
-      { name: "Taxi in Arera Colony", href: "/taxi-in/arera-colony/" },
-      { name: "Taxi in New Market & TT Nagar", href: "/taxi-in/new-market-tt-nagar/" },
-      { name: "Taxi in Ashoka Garden", href: "/taxi-in/ashoka-garden/" }
+      { name: "MP Nagar Pickup", href: "/taxi-in/mp-nagar/" },
+      { name: "Arera Colony Pickup", href: "/taxi-in/arera-colony/" },
+      { name: "New Market & TT Nagar", href: "/taxi-in/new-market-tt-nagar/" },
+      { name: "Ashoka Garden", href: "/taxi-in/ashoka-garden/" }
     ]
   },
   {
     zone: "East & Bypass Corridors",
     areas: [
-      { name: "Taxi in Minal Residency", href: "/taxi-in/minal-residency/" },
+      { name: "Minal Residency", href: "/taxi-in/minal-residency/" },
       { name: "Ayodhya Bypass & Anand Nagar", href: "/taxi-in/ayodhya-bypass-anand-nagar/" },
       { name: "Berkheda & BHEL", href: "/taxi-in/berkheda-bhel/" },
       { name: "AIIMS Bhopal, Saket Nagar & Govindpura", href: "/taxi-in/aiims-saket-nagar-govindpura/" }
@@ -88,7 +88,7 @@ const areaZones = [
   {
     zone: "South & Hoshangabad Road",
     areas: [
-      { name: "Taxi in Kolar Road", href: "/taxi-in/kolar-road/" },
+      { name: "Kolar Road", href: "/taxi-in/kolar-road/" },
       { name: "Danish Kunj & Chuna Bhatti", href: "/taxi-in/danish-kunj-chuna-bhatti/" },
       { name: "Shahpura & Gulmohar", href: "/taxi-in/shahpura-gulmohar/" },
       { name: "Hoshangabad Road & Misrod", href: "/taxi-in/hoshangabad-road/" }
@@ -143,9 +143,9 @@ const localBusinessSchema = {
 ---
 
 <BaseLayout
-  title="Bhopal Journey Services | Bhopal Taxi, Outstation & Wedding Cars"
-  description="Explore chauffeur-driven taxi services in Bhopal by Bhopal Journey (Est. 2023): local packages, MP & All-India round trips, route-dependent one-way drops, airport transfers & decorated wedding cars."
-  keywords="Bhopal Journey services, Bhopal taxi, taxi service in Bhopal, exam center taxi Bhopal, Bhopal local cab package, outstation taxi Bhopal, one way taxi Bhopal, wedding car rental Bhopal, Raja Bhoj airport taxi Bhopal"
+  title="Bhopal Cab Packages: Local, Outstation, Exam & Wedding Fleet | Bhopal Journey"
+  description="Compare Bhopal Journey cab packages (Est. 2023): 8Hr/80Km local slabs, MP & All-India round trips, select one-way drops, airport transfers, exam dispatch & decorated wedding cars."
+  keywords="Bhopal cab packages, Bhopal local cab package, outstation taxi packages MP, one way cab Bhopal, wedding car rental Bhopal, exam center cab Bhopal, Raja Bhoj airport transfer"
   lang="en-IN"
   image="/images/services-bhopal-airport-fleet.webp"
 >
@@ -155,9 +155,12 @@ const localBusinessSchema = {
     <div class="container">
       <div class="section-head">
         <span class="badge prose-badge">Serving Bhopal Since 2023 • 100% Chauffeur-Driven</span>
-        <h1>Taxi Services in Bhopal — Local, Outstation &amp; Wedding Fleet</h1>
+        <h1>Bhopal Cab Packages: Local, Outstation, Exam &amp; Wedding Fleet</h1>
         <p class="service-intro">
-          At <strong>Bhopal Journey</strong>, every ride is handled by a polite, route-experienced local driver in a clean, inspected AC vehicle. Whether you need an hourly city cab, a multi-day Madhya Pradesh round trip, a route-based one-way drop, or a decorated wedding car, we keep pricing clear and pickups punctual.
+          Compare chauffeur-driven packages from <strong>Bhopal Journey</strong> across hourly city slabs, multi-day Madhya Pradesh circuits, route-based one-way drops, wedding cars, and early-morning exam dispatch.
+        </p>
+        <p class="service-intro" style="margin-top: 10px;">
+          If you are looking for full city-wide availability, complete tariff tables, and instant 24/7 dispatch across all colonies, stations, and Raja Bhoj Airport, explore our main <a href="/" style="color: var(--accent-soft); font-weight: 700; text-decoration: underline;">taxi service in Bhopal</a> hub for live vehicle options and direct booking.
         </p>
       </div>
 
@@ -169,7 +172,7 @@ const localBusinessSchema = {
         </div>
         <div class="cta-actions">
           <a href="tel:+919238434963" class="btn btn-accent">Call +91 92384 34963</a>
-          <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20want%20to%20check%20taxi%20availability." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Dispatch</a>
+          <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20want%20to%20check%20package%20availability." target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp Dispatch</a>
         </div>
       </div>
 
@@ -232,7 +235,7 @@ const localBusinessSchema = {
       <!-- Complete 21-Area Bhopal Directory -->
       <div id="bhopal-areas" class="feature-card" style="border-color: var(--border-strong);">
         <div class="section-head" style="margin-bottom:18px;">
-          <h2 style="font-size:1.5rem;">All 21 Taxi Pickup Areas &amp; Transit Hubs in Bhopal</h2>
+          <h2 style="font-size:1.5rem;">All 21 Pickup Zones &amp; Transit Hubs in Bhopal</h2>
           <p>Select your locality, railway station, or airport corridor for doorstep cab tariff details and instant WhatsApp booking.</p>
         </div>
 

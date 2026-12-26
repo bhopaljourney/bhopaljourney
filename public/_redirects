@@ -1,0 +1,8 @@
+﻿# Consolidate duplicate/legacy taxi-in slug to Homepage
+/taxi-in/bhopal-journey / 301
+/taxi-in/bhopal-journey/ / 301
+
+# Enforce non-www canonical domain
+https://www.bhopaljourney.com/* https://bhopaljourney.com/:splat 301
+http://bhopaljourney.com/* https://bhopaljourney.com/:splat 301
+http://www.bhopaljourney.com/* https://bhopaljourney.com/:splat 301
