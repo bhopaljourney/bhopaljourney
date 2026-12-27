@@ -1,0 +1,563 @@
+---
+const pageTitle = "Taxi Service for VIT Bhopal University | Kothri Kalan Airport & Station Cab";
+const pageDescription = "Book chauffeur-driven taxi service for VIT Bhopal University (Kothri Kalan, Sehore). Pre-booked Raja Bhoj Airport, RKMP & Bhopal Junction transfers, hostel pickups, and NH-46 round trips. Call +91 92384 34963.";
+const canonicalUrl = "https://bhopaljourney.com/taxi-in/vit-bhopal/";
+const lastUpdated = "2026-12-27";
+
+const corridors = [
+  {
+    id: "bho",
+    label: "Raja Bhoj Airport (BHO)",
+    distance: "~70 km",
+    duration: "75–90 min",
+    route: "Kothri Kalan → Sehore Bypass → Bairagarh → VIP Road",
+    note: "Best for 3:30 AM–6:30 AM flights where app cabs cancel. Share flight timing for early gate staging.",
+    wa: "Hello%20Bhopal%20Journey,%20need%20Raja%20Bhoj%20Airport%20to%20VIT%20Bhopal%20taxi%20quote."
+  },
+  {
+    id: "rkmp",
+    label: "Rani Kamlapati Station (RKMP)",
+    distance: "~77 km",
+    duration: "90–105 min",
+    route: "Kothri Kalan → NH-46 → Bhadbhada / Link Road → Habibganj",
+    note: "Ideal for Vande Bharat & Shatabdi arrivals with family luggage or group split Ertiga/Crysta.",
+    wa: "Hello%20Bhopal%20Journey,%20need%20RKMP%20Station%20to%20VIT%20Bhopal%20cab%20quote."
+  },
+  {
+    id: "bpl",
+    label: "Bhopal Junction (BPL)",
+    distance: "~74 km",
+    duration: "85–100 min",
+    route: "Kothri Kalan → NH-46 → Lalghati → Hamidia / Platform Side",
+    note: "Direct long-distance train pickups for parents coming for admissions, VITEEE counselling, or convocation.",
+    wa: "Hello%20Bhopal%20Journey,%20need%20Bhopal%20Junction%20to%20VIT%20Bhopal%20cab%20quote."
+  },
+  {
+    id: "ujjain",
+    label: "Ujjain / Indore NH-46 Loop",
+    distance: "Varies (NH-46)",
+    duration: "Same-Day / Multi-Day",
+    route: "VIT Bhopal → Ashta / Sehore → Dewas Corridor",
+    note: "Convenient weekend Mahakal darshan, Indore Airport drop, or parent hotel-to-campus round trips.",
+    wa: "Hello%20Bhopal%20Journey,%20need%20VIT%20Bhopal%20to%20Ujjain%20%2F%20Indore%20cab%20quote."
+  }
+];
+---
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="content-language" content="en-IN" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={pageDescription} />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="Bhopal Journey" />
+  <link rel="canonical" href={canonicalUrl} />
+  <link rel="icon" type="image/webp" href="/favicon.webp" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon.webp" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:site_name" content="Bhopal Journey" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={pageDescription} />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:image" content="https://bhopaljourney.com/images/hero-bhopal-lake-taxi.webp" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={pageDescription} />
+  <meta name="twitter:image" content="https://bhopaljourney.com/images/hero-bhopal-lake-taxi.webp" />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${canonicalUrl}#webpage`,
+        "url": canonicalUrl,
+        "name": pageTitle,
+        "description": pageDescription,
+        "dateModified": lastUpdated,
+        "inLanguage": "en-IN",
+        "about": {
+          "@type": "CollegeOrUniversity",
+          "name": "VIT Bhopal University",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Bhopal-Indore Highway, Kothri Kalan",
+            "addressLocality": "Sehore",
+            "addressRegion": "MP",
+            "postalCode": "466114",
+            "addressCountry": "IN"
+          }
+        }
+      },
+      {
+        "@type": "TaxiService",
+        "@id": `${canonicalUrl}#service`,
+        "name": "Bhopal Journey — VIT Bhopal University Taxi Service",
+        "url": canonicalUrl,
+        "telephone": "+919238434963",
+        "email": "Info.bhopaljourney@gmail.com",
+        "priceRange": "₹1,800 - ₹18,000",
+        "areaServed": [
+          "VIT Bhopal University, Kothri Kalan, Sehore",
+          "Raja Bhoj Airport (BHO)",
+          "Rani Kamlapati Station (RKMP)",
+          "Bhopal Junction (BPL)",
+          "Sant Hirdaram Nagar (Bairagarh)",
+          "Sehore & Ashta",
+          "Ujjain & Indore Corridor"
+        ],
+        "provider": {
+          "@type": "LocalBusiness",
+          "name": "Bhopal Journey",
+          "foundingDate": "2023",
+          "telephone": "+919238434963",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Narela Shankri, Minal Residency",
+            "addressLocality": "Bhopal",
+            "addressRegion": "MP",
+            "postalCode": "462041",
+            "addressCountry": "IN"
+          }
+        }
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Book a Pre-Booked Cab for VIT Bhopal University",
+        "step": [
+          { "@type": "HowToStep", "text": "Select your corridor (Raja Bhoj Airport, RKMP, Bhopal Junction, or Hostel Gate) and share travel date, luggage count, and pass time via Call or WhatsApp." },
+          { "@type": "HowToStep", "text": "Receive chauffeur name, vehicle category (Dzire/Amaze, Ertiga, or Innova Crysta), and dispatch confirmation before departure." },
+          { "@type": "HowToStep", "text": "Lock campus waiting for VITEEE, admissions, or convocation so your return ride is already staged." }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How reliable is a Bhopal to VIT Bhopal taxi for early-morning flights?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pre-booked chauffeur transfers eliminate the 70 km highway cancellation risk common on ride-hailing apps. Our dispatch assigns a vehicle in advance for Raja Bhoj Airport, Rani Kamlapati, and Bhopal Junction runs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can parents book a cab with waiting for VIT Bhopal admissions, VITEEE, or convocation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We offer round-trip Dzire, Ertiga, and Innova Crysta bookings with campus waiting at Kothri Kalan so families do not have to hunt for return transport on NH-46."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which cab works best for 4–5 VIT Bhopal students with semester trolley bags?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A 6+1 seater Maruti Ertiga or Toyota Innova Crysta gives enough cabin and boot space to split fares comfortably during semester breaks."
+            }
+          }
+        ]
+      }
+    ]
+  })} />
+
+  <style>
+    :root {
+      --bg: #071124;
+      --surface: #0c1a33;
+      --surface-2: #122547;
+      --border: rgba(148, 163, 184, 0.24);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #f97316;
+      --accent-soft: #fdba74;
+      --green: #22c55e;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { overflow-x: clip; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 85% 0%, rgba(249, 115, 22, 0.14), transparent 42%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-bottom: 76px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+    .inline-link { color: var(--accent-soft); text-decoration: underline; font-weight: 600; }
+    .inline-link:hover { color: var(--accent); }
+
+    /* Header */
+    .hdr { position: sticky; top: 0; z-index: 90; background: rgba(7, 17, 36, 0.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .hdr-in { display: flex; align-items: center; justify-content: space-between; min-height: 62px; gap: 10px; }
+    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 800; font-size: 1.05rem; white-space: nowrap; }
+    .brand img { width: 36px; height: 36px; border-radius: 50%; border: 1.5px solid var(--accent); }
+    .brand span { color: var(--accent); }
+    .hdr-actions { display: flex; gap: 8px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 9px 14px; border-radius: 9px; font-weight: 700; font-size: 0.86rem; cursor: pointer; border: none; white-space: nowrap; }
+    .btn-or { background: var(--accent); color: #071124; }
+    .btn-gn { background: var(--green); color: #071124; }
+    .btn-gh { background: rgba(255,255,255,0.05); color: #fff; border: 1px solid var(--border); }
+    .num-hide { display: none; }
+    @media (min-width: 640px) { .num-hide { display: inline; } }
+
+    /* Asymmetric Split Hero */
+    .crumb { padding: 14px 0 0; font-size: 0.84rem; color: var(--muted); }
+    .crumb a { color: var(--accent-soft); }
+    .split-hero { padding: 26px 0 42px; display: grid; grid-template-columns: 1fr; gap: 22px; align-items: start; }
+    @media (min-width: 900px) { .split-hero { grid-template-columns: 1.2fr 0.88fr; gap: 28px; } }
+    .kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 0.78rem; font-weight: 700; color: var(--accent-soft); background: rgba(249,115,22,0.14); border: 1px solid rgba(249,115,22,0.45); padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+    h1 { font-size: clamp(1.85rem, 4.1vw, 2.9rem); line-height: 1.12; letter-spacing: -0.02em; margin-bottom: 14px; }
+    .lead { color: #e2e8f0; font-size: 1.02rem; margin-bottom: 20px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .hero-note { margin-top: 16px; font-size: 0.9rem; color: var(--muted); border-left: 3px solid var(--accent); padding-left: 12px; }
+
+    /* Corridor Switcher Card */
+    .planner { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px; }
+    .planner-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .planner-top strong { font-size: 0.95rem; color: var(--accent-soft); }
+    .planner-top span { font-size: 0.76rem; color: var(--muted); }
+    .corridor-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: 14px; }
+    .c-tab { text-align: left; padding: 9px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); color: var(--muted); font-size: 0.8rem; font-weight: 700; cursor: pointer; }
+    .c-tab.active { background: var(--accent); color: #071124; border-color: var(--accent); }
+    .planner-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+    .stat-box { background: rgba(7,17,36,0.65); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+    .stat-box small { display: block; color: var(--muted); font-size: 0.74rem; }
+    .stat-box strong { font-size: 1.05rem; color: #fff; }
+    .planner-route { font-size: 0.85rem; color: var(--accent-soft); margin-bottom: 8px; font-weight: 600; }
+    .planner-desc { font-size: 0.88rem; color: var(--muted); margin-bottom: 14px; }
+
+    /* Sections */
+    .sec { padding: 38px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: clamp(1.38rem, 2.7vw, 1.95rem); margin-bottom: 8px; letter-spacing: -0.015em; }
+    .sec-sub { color: var(--muted); max-width: 780px; margin-bottom: 20px; }
+
+    /* 3-Step Dispatch Rail */
+    .rail { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; }
+    .step { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; position: relative; }
+    .step-num { font-size: 0.78rem; font-weight: 800; color: #071124; background: var(--accent); display: inline-block; padding: 2px 9px; border-radius: 999px; margin-bottom: 10px; }
+    .step h3 { font-size: 1.06rem; margin-bottom: 6px; }
+    .step p { color: var(--muted); font-size: 0.92rem; }
+
+    /* Comparison Table */
+    .tbl-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; min-width: 620px; font-size: 0.92rem; }
+    th, td { padding: 13px 15px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: var(--surface-2); color: var(--accent-soft); font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+
+    /* Fleet Cards */
+    .fleet-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+    .f-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; }
+    .f-tag { font-size: 0.76rem; color: var(--accent-soft); font-weight: 700; margin-bottom: 4px; display: block; }
+    .f-card h3 { font-size: 1.12rem; margin-bottom: 10px; }
+    .f-rows { list-style: none; font-size: 0.9rem; color: var(--muted); margin-bottom: 16px; }
+    .f-rows li { display: flex; justify-content: space-between; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--border); }
+    .f-rows strong { color: #fff; }
+    .f-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+    /* Field Notes */
+    .notes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; list-style: none; }
+    .notes-grid li { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; font-size: 0.92rem; color: #e2e8f0; }
+
+    /* FAQ & Links */
+    details { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin-top: 10px; color: var(--muted); font-size: 0.94rem; }
+    .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 10px; list-style: none; }
+    .links a { display: block; background: var(--surface-2); border: 1px solid var(--border); padding: 10px 14px; border-radius: 9px; font-size: 0.9rem; }
+    .links a:hover { border-color: var(--accent); color: var(--accent-soft); }
+
+    .ftr { border-top: 1px solid var(--border); background: #040a16; padding: 28px 0; font-size: 0.88rem; color: var(--muted); }
+    .ftr-links { display: flex; flex-wrap: wrap; gap: 14px; margin: 10px 0; }
+    .ftr-links a { color: var(--accent-soft); }
+    .sticky { position: fixed; bottom: 0; left: 0; right: 0; z-index: 70; background: #071124; border-top: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px 12px; }
+    @media (min-width: 768px) { .sticky { display: none; } }
+  </style>
+</head>
+<body>
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <a href="/" class="brand" title="Bhopal Journey Home">
+        <img src="/images/bhopal-journey-crest.webp" alt="Bhopal Journey Logo" width="36" height="36" />
+        <span>BHOPAL<span>JOURNEY</span></span>
+      </a>
+      <div class="hdr-actions">
+        <a href="tel:+919238434963" class="btn btn-or">Call<span class="num-hide"> +91 92384 34963</span></a>
+        <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20I%20need%20a%20taxi%20for%20VIT%20Bhopal%20University." target="_blank" rel="noopener noreferrer" class="btn btn-gn">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="/">Home</a> &rsaquo; <a href="/services">Services</a> &rsaquo; <span>VIT Bhopal University Taxi</span>
+      </nav>
+
+      <section class="split-hero">
+        <div>
+          <span class="kicker">NH-46 Corridor Desk • Kothri Kalan, Sehore</span>
+          <h1>Taxi Service for VIT Bhopal University</h1>
+          <p class="lead">
+            <strong>Bhopal to VIT Bhopal taxi</strong> bookings shouldn't depend on last-minute app luck. From Minal Residency, Bhopal Journey runs pre-booked chauffeur transfers linking <strong>Raja Bhoj Airport (BHO)</strong>, <strong>Rani Kamlapati Station (RKMP)</strong>, <strong>Bhopal Junction</strong>, and <strong>Bairagarh</strong> directly with VIT Bhopal hostel gates, admission visits, and <strong>Ujjain/Indore highway</strong> loops.
+          </p>
+          <div class="cta-row">
+            <a href="tel:+919238434963" class="btn btn-or">Call +91 92384 34963</a>
+            <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20VIT%20Bhopal%20cab%20booking%20(Pickup%2C%20Luggage%2C%20Date%20%26%20Time):" target="_blank" rel="noopener noreferrer" class="btn btn-gn">WhatsApp Dispatch</a>
+            <a href="/#fleet" class="btn btn-gh">Fleet Specs</a>
+          </div>
+          <p class="hero-note">
+            While on-demand ride-hailing apps frequently cancel early-morning 70 km highway pickups at Kothri Kalan and leave parents stranded without a return cab after VITEEE or semester exams, Bhopal Journey assigns a dedicated chauffeur 15 minutes early with confirmed campus waiting and full hostel luggage space.
+          </p>
+        </div>
+
+        <aside class="planner" aria-label="VIT Bhopal Corridor Selector">
+          <div class="planner-top">
+            <strong>Corridor &amp; Timing Check</strong>
+            <span>Updated Dec 2026</span>
+          </div>
+          <div class="corridor-tabs" role="tablist">
+            {corridors.map((c, i) => (
+              <button
+                type="button"
+                class={`c-tab ${i === 0 ? "active" : ""}`}
+                data-idx={i}
+              >
+                {c.label}
+              </button>
+            ))}
+          </div>
+          <div class="planner-stats">
+            <div class="stat-box">
+              <small>Approx. Distance</small>
+              <strong id="pDist">{corridors[0].distance}</strong>
+            </div>
+            <div class="stat-box">
+              <small>Typical Window</small>
+              <strong id="pTime">{corridors[0].duration}</strong>
+            </div>
+          </div>
+          <div class="planner-route" id="pRoute">{corridors[0].route}</div>
+          <p class="planner-desc" id="pNote">{corridors[0].note}</p>
+          <a id="pWa" href={`https://wa.me/919238434963?text=${corridors[0].wa}`} target="_blank" rel="noopener noreferrer" class="btn btn-gn" style="width:100%;">
+            Lock This Route on WhatsApp
+          </a>
+        </aside>
+      </section>
+    </div>
+
+    <section class="sec">
+      <div class="wrap">
+        <h2>How Our Kothri Kalan Dispatch Works</h2>
+        <p class="sec-sub">Built for early-morning hostel exits, semester trolley luggage, and parent campus visits without highway guesswork.</p>
+        <div class="rail">
+          <article class="step">
+            <span class="step-num">01 • MATCH</span>
+            <h3>Luggage-First Vehicle Allocation</h3>
+            <p>Solo flyers take a Dzire/Amaze; 4–5 batchmates with hostel suitcases lock a 7-seater Ertiga or Innova Crysta so bags stay inside the boot.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">02 • STAGE</span>
+            <h3>Gate &amp; Flight/Train Sync</h3>
+            <p>Driver name and cab number go out before pickup. For VIT Bhopal hostel pickups, the car stages early near the Kothri Kalan gate.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">03 • RETURN</span>
+            <h3>Campus Waiting for Parents</h3>
+            <p>During VITEEE counselling, admissions, or convocation, your cab waits on standby so you return to Bhopal or head toward Ujjain/Indore on schedule.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <h2>Why Relying on On-Demand Ride-Hailing Apps on Exam Day Is Risky</h2>
+        <p class="sec-sub">On 70 km inter-district runs between Bhopal and Sehore, app incentives often fail right when exam shifts or flights leave zero margin.</p>
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Checkpoint</th>
+                <th>On-Demand Ride-Hailing Apps</th>
+                <th>Bhopal Journey Pre-Booked Desk</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>3:30 AM – 6:30 AM Runs</strong></td>
+                <td>High cancellation risk near Kothri Kalan &amp; Bairagarh</td>
+                <td>Confirmed driver &amp; cab number shared prior to pickup</td>
+              </tr>
+              <tr>
+                <td><strong>Post-Exam / VITEEE Return</strong></td>
+                <td>No guaranteed standby cab on NH-46 after reporting</td>
+                <td>Dedicated campus waiting round-trip option for parents</td>
+              </tr>
+              <tr>
+                <td><strong>Semester Trolley Bags</strong></td>
+                <td>Compact hatchback boot limits multi-student splits</td>
+                <td>Confirmed Ertiga or Innova Crysta cabin/boot capacity</td>
+              </tr>
+              <tr>
+                <td><strong>Highway Detours</strong></td>
+                <td>Surge pricing during admissions &amp; convocation peaks</td>
+                <td>Transparent pre-agreed tariff; tolls &amp; parking actuals</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <h2>Fleet Options for Students, Parents &amp; Faculty</h2>
+        <div class="fleet-grid">
+          <article class="f-card">
+            <div>
+              <span class="f-tag">1–3 Riders • Light/Medium Bags</span>
+              <h3>Swift Dzire / Honda Amaze</h3>
+              <ul class="f-rows">
+                <li><span>Airport / Station ↔ VIT</span><strong>Fixed Slab</strong></li>
+                <li><span>Parent Round Trip</span><strong>₹11 / km</strong></li>
+                <li><span>Bhopal Local (8 Hr/80 Km)</span><strong>₹1,800</strong></li>
+              </ul>
+            </div>
+            <div class="f-btns">
+              <a href="tel:+919238434963" class="btn btn-or">Call Sedan</a>
+              <a href="https://wa.me/919238434963?text=Book%20Dzire%2FAmaze%20for%20VIT%20Bhopal." target="_blank" rel="noopener noreferrer" class="btn btn-gn">WhatsApp</a>
+            </div>
+          </article>
+          <article class="f-card">
+            <div>
+              <span class="f-tag">4–5 Students • Group Split</span>
+              <h3>Maruti Ertiga (6+1 MUV)</h3>
+              <ul class="f-rows">
+                <li><span>Semester Break Split</span><strong>Best Value</strong></li>
+                <li><span>Family Round Trip</span><strong>₹14 / km</strong></li>
+                <li><span>Bhopal Local (8 Hr/80 Km)</span><strong>₹2,400</strong></li>
+              </ul>
+            </div>
+            <div class="f-btns">
+              <a href="tel:+919238434963" class="btn btn-or">Call Ertiga</a>
+              <a href="https://wa.me/919238434963?text=Book%20Ertiga%20for%20VIT%20Bhopal." target="_blank" rel="noopener noreferrer" class="btn btn-gn">WhatsApp</a>
+            </div>
+          </article>
+          <article class="f-card">
+            <div>
+              <span class="f-tag">Parents, VIP &amp; Long Loops</span>
+              <h3>Toyota Innova Crysta</h3>
+              <ul class="f-rows">
+                <li><span>Convocation &amp; Faculty</span><strong>Premium SUV</strong></li>
+                <li><span>NH-46 / Ujjain / Indore</span><strong>₹18 / km</strong></li>
+                <li><span>Bhopal Local (8 Hr/80 Km)</span><strong>₹3,200</strong></li>
+              </ul>
+            </div>
+            <div class="f-btns">
+              <a href="tel:+919238434963" class="btn btn-or">Call Crysta</a>
+              <a href="https://wa.me/919238434963?text=Book%20Innova%20Crysta%20for%20VIT%20Bhopal." target="_blank" rel="noopener noreferrer" class="btn btn-gn">WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <h2>Practical Notes for VIT Bhopal Transfers</h2>
+        <ul class="notes-grid">
+          <li><strong>Buffer Rule:</strong> Allow 3.5 hours before Raja Bhoj Airport flights and 3 hours before trains at RKMP or Bhopal Junction.</li>
+          <li><strong>Bairagarh Shortcut:</strong> Trains halting at Sant Hirdaram Nagar cut city congestion on the Sehore–Indore road.</li>
+          <li><strong>Sehore &amp; Ashta Hotels:</strong> Doorstep pickups available for parents staying near campus during counselling weeks.</li>
+          <li><strong>Beyond Campus:</strong> Compare all vehicles on our <a href="/" class="inline-link">taxi service in Bhopal</a> homepage for city &amp; MP tours.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <h2>VIT Bhopal Taxi FAQs</h2>
+        <details open>
+          <summary>How reliable is a Bhopal to VIT Bhopal taxi for early-morning flights?</summary>
+          <p>Pre-booked chauffeur transfers eliminate the 70 km highway cancellation risk common on ride-hailing apps. Our dispatch assigns a vehicle in advance for Raja Bhoj Airport, Rani Kamlapati, and Bhopal Junction runs.</p>
+        </details>
+        <details>
+          <summary>Can parents book a cab with waiting for VIT Bhopal admissions, VITEEE, or convocation?</summary>
+          <p>Yes. We offer round-trip Dzire, Ertiga, and Innova Crysta bookings with campus waiting at Kothri Kalan so families do not have to hunt for return transport on NH-46.</p>
+        </details>
+        <details>
+          <summary>Which cab works best for 4–5 VIT Bhopal students with semester trolley bags?</summary>
+          <p>A 6+1 seater Maruti Ertiga or Toyota Innova Crysta gives enough cabin and boot space to split fares comfortably during semester breaks.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <h2>Connected Bhopal Hubs &amp; Guides</h2>
+        <ul class="links">
+          <li><a href="/">Bhopal Journey Home</a></li>
+          <li><a href="/taxi-in/airport-lalghati/">Raja Bhoj Airport &amp; Lalghati Taxi</a></li>
+          <li><a href="/taxi-in/kohefiza-idgah-hills/">Kohefiza &amp; Bairagarh Highway Taxi</a></li>
+          <li><a href="/exam-center-taxi-bhopal/">Exam Center Taxi Bhopal</a></li>
+          <li><a href="/blog/bhopal-to-ujjain-taxi-guide">Bhopal to Ujjain Cab Guide</a></li>
+          <li><a href="/contact">Minal Residency Office Contact</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap">
+      <strong>Bhopal Journey</strong> — Shop No 181, Raj Business Park 3, Minal Gate 02, Near Ayodhya Bypass, Minal Residency, Bhopal, MP 462041<br />
+      Phone: <a href="tel:+919238434963" style="color:#fff;font-weight:700;">+91 92384 34963</a> | Email: Info.bhopaljourney@gmail.com
+      <div class="ftr-links">
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/travelogue">Travel Blog</a>
+        <a href="/faq">FAQ</a>
+        <a href="/contact">Contact</a>
+        <a href="/sitemap-index.xml">Sitemap</a>
+      </div>
+      <div>&copy; 2023–2026 Bhopal Journey. Chauffeur-Driven Taxi Service in Bhopal.</div>
+    </div>
+  </footer>
+
+  <div class="sticky">
+    <a href="tel:+919238434963" class="btn btn-or">Call +91 92384 34963</a>
+    <a href="https://wa.me/919238434963?text=Hello%20Bhopal%20Journey,%20VIT%20Bhopal%20cab%20booking." target="_blank" rel="noopener noreferrer" class="btn btn-gn">WhatsApp Booking</a>
+  </div>
+
+  <script is:inline define:vars={{ corridors }}>
+    const tabs = document.querySelectorAll('.c-tab');
+    const pDist = document.getElementById('pDist');
+    const pTime = document.getElementById('pTime');
+    const pRoute = document.getElementById('pRoute');
+    const pNote = document.getElementById('pNote');
+    const pWa = document.getElementById('pWa');
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const c = corridors[Number(tab.dataset.idx)];
+        if (!c) return;
+        tabs.forEach((t) => t.classList.toggle('active', t === tab));
+        pDist.textContent = c.distance;
+        pTime.textContent = c.duration;
+        pRoute.textContent = c.route;
+        pNote.textContent = c.note;
+        pWa.href = `https://wa.me/919238434963?text=${c.wa}`;
+      });
+    });
+  </script>
+</body>
+</html>
